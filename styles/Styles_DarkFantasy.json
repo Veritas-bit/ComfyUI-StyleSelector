@@ -1,0 +1,46 @@
+{
+  "categories": {
+    "DarkFantasy": [
+      {
+        "name": "Victorian Gothic",
+        "prompt": "victorian gothic style, intricate lace and velvet texture details, candlelit mansion interior, foggy moorland atmosphere, crimson peak penny dreadful aesthetic, deep crimson-black color palette, dramatic chiaroscuro lighting, romantic melancholic mood"
+      },
+      {
+        "name": "Dark Medieval",
+        "prompt": "dark medieval fantasy, ruined cathedral architecture, armored knight silhouette details, blood moon sky backdrop, berserk dark souls aesthetic influence, grimdark atmospheric depth, muted desaturated color palette, oppressive moody lighting"
+      },
+      {
+        "name": "Romantic Gothic",
+        "prompt": "romantic gothic fantasy, pale vampire aesthetic details, moonlit graveyard atmosphere, flowing cape silhouette elements, anne rice castlevania aesthetic, elegant dark beauty composition, silver-crimson color palette, soft moonlight rim lighting"
+      },
+      {
+        "name": "Eldritch Gothic",
+        "prompt": "eldritch gothic horror, lovecraftian architecture details, tentacle shadow elements, cosmic void background, zdzisław beksinski h.p. lovecraft influence, dark purple-crimson-black palette, surreal atmospheric lighting, unsettling cosmic mood"
+      },
+      {
+        "name": "Steampunk Gothic",
+        "prompt": "steampunk gothic aesthetic, brass machinery with gothic ornamentation, gas lamp lighting details, victorian horror costume elements, van helsing bloodborne influence, copper-crimson-black color palette, dramatic volumetric fog lighting"
+      },
+      {
+        "name": "Celtic Dark",
+        "prompt": "celtic dark fantasy, ancient rune carving details, misty forest atmosphere, sidhe creature design elements, the hounds of the morrigan aesthetic, emerald-obsidian-silver palette, soft atmospheric fog lighting, mystical melancholic mood"
+      },
+      {
+        "name": "Baroque Horror",
+        "prompt": "baroque dark fantasy, opulent decay architectural details, golden filigree ornamentation, demonic cherub motif elements, guillermo del toro crimson peak influence, gold-crimson-black palette, dramatic theatrical lighting, luxurious horror mood"
+      },
+      {
+        "name": "Witchcraft Gothic",
+        "prompt": "witchcraft gothic style, cauldron and grimoire prop details, moonlit ritual circle atmosphere, black cat familiar elements, the witch suspiria aesthetic, deep forest green-crimson palette, soft moonlight with candle accent lighting, mystical ritual mood"
+      },
+      {
+        "name": "Grimdark War",
+        "prompt": "grimdark gothic fantasy, war-torn landscape details, bloodied armor texture elements, despairing hero composition, warhammer fantasy berserk influence, desaturated brown-crimson-gray palette, harsh directional lighting, bleak epic mood"
+      },
+      {
+        "name": "Noir Gothic",
+        "prompt": "noir gothic fantasy, rain-slicked cobblestone street details, trench coat silhouette elements, shadowy figure composition, sin city dracula aesthetic fusion, black-white-crimson accent palette, dramatic high-contrast lighting, mysterious suspenseful mood"
+      }
+    ]
+  }
+}

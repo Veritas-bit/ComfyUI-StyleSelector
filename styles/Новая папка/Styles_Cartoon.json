@@ -1,0 +1,46 @@
+{
+  "categories": {
+    "Cartoons": [
+      {
+        "name": "Disney Classic",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, disney classic animation style, hand-drawn 2d look, vibrant saturated colors, soft cel shading, expressive big eyes, fluid lineart, warm magical glow, in the style of disney golden age and frozen, detailed character expressions, whimsical fairy tale atmosphere"
+      },
+      {
+        "name": "Disney 3D Modern",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, disney 3d modern style, cgi disney animation, glossy smooth surfaces, vibrant tropical colors, soft rim lighting, expressive stylized faces, detailed hair physics, cinematic depth of field, in the style of frozen 2 and encanto, magical warm palette"
+      },
+      {
+        "name": "Pixar",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, pixar style, high quality 3d animation, detailed realistic textures on toys and objects, warm cinematic lighting, expressive squash and stretch, vibrant emotional colors, subsurface scattering skin, in the style of inside out 2 and coco, masterpiece pixar render"
+      },
+      {
+        "name": "DreamWorks",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, dreamworks animation style, stylized 3d with bold outlines, dramatic dynamic lighting, detailed fur and scales, expressive exaggerated faces, epic adventure palette, in the style of how to train your dragon and puss in boots the last wish, cinematic action composition"
+      },
+      {
+        "name": "Illumination",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, illumination style, bright saturated cartoon colors, glossy plastic-like textures, exaggerated proportions, comedic expressive faces, yellow-blue dominant palette, in the style of minions and super mario bros movie, fun vibrant lighting, high energy animation"
+      },
+      {
+        "name": "Sony Pictures Animation",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, sony pictures animation style, spider-verse aesthetic, comic book lineart mixed with 3d, dynamic motion blur, vibrant neon colors, detailed comic shading, expressive stylized poses, in the style of across the spider-verse, groundbreaking visual effects"
+      },
+      {
+        "name": "Laika Stop-Motion",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, laika stop-motion style, detailed handmade puppet textures, realistic fabric and clay surfaces, moody atmospheric lighting, intricate miniature sets, slightly grainy film look, in the style of coraline and kubo and the two strings, dark whimsical fantasy"
+      },
+      {
+        "name": "Blue Sky Studios",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, blue sky studios style, warm sunny colors, detailed fur and feather textures, expressive animal designs, comedic timing lighting, in the style of ice age and rio, vibrant tropical or prehistoric palette, soft cinematic depth"
+      },
+      {
+        "name": "Warner Animation Group",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, warner animation group style, lego movie aesthetic, plastic brick textures, bright primary colors, dynamic camera angles, meta humor lighting, in the style of the lego movie 2 and scoob, high energy blocky animation"
+      },
+      {
+        "name": "Studio Ghibli 3D",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, ghibli-inspired 3d style, soft painterly textures, detailed natural environments, warm magical lighting, gentle wind effects on hair and leaves, in the style of spirited away and howls moving castle in 3d, dreamy atmospheric colors"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "categories": {
+    "Cartoons": [
+      {
+        "name": "Disney Classic",
+        "prompt": "disney classic 2d animation style, hand-drawn cel animation aesthetic, vibrant saturated color palette, soft cel shading technique, expressive large eye design, fluid organic lineart, warm magical ambient glow, detailed character expression rendering, whimsical fairy tale atmosphere"
+      },
+      {
+        "name": "Disney 3D Modern",
+        "prompt": "disney modern 3d cgi style, glossy smooth surface rendering, vibrant tropical color palette, soft rim lighting accent, expressive stylized facial design, detailed hair physics simulation, cinematic depth of field bokeh, magical warm color grading, polished animation aesthetic"
+      },
+      {
+        "name": "Pixar",
+        "prompt": "pixar style 3d animation, high-quality cgi rendering, detailed realistic texture on props and environments, warm cinematic three-point lighting, expressive squash-and-stretch principle, vibrant emotional color storytelling, subsurface scattering skin rendering, masterpiece pixar polish"
+      },
+      {
+        "name": "DreamWorks",
+        "prompt": "dreamworks animation style, stylized 3d with bold outline accent, dramatic dynamic lighting setup, detailed fur and scale texture rendering, expressive exaggerated facial design, epic adventure color palette, cinematic action composition, bold heroic framing"
+      },
+      {
+        "name": "Illumination",
+        "prompt": "illumination style animation, bright saturated cartoon color palette, glossy plastic-like surface texture, exaggerated proportion design, comedic expressive facial timing, yellow-blue dominant color scheme, fun vibrant lighting setup, high-energy animation aesthetic"
+      },
+      {
+        "name": "Sony Spider-Verse",
+        "prompt": "sony pictures animation spider-verse style, comic book lineart mixed with 3d rendering, dynamic motion blur effect, vibrant neon color accents, detailed comic-style halftone shading, expressive stylized pose composition, pop-art framing, groundbreaking visual effects aesthetic"
+      },
+      {
+        "name": "Laika Stop-Motion",
+        "prompt": "laika stop-motion style, detailed handmade puppet texture rendering, realistic fabric and clay surface detail, moody atmospheric lighting setup, intricate miniature set design, subtle film grain texture, dark whimsical fantasy aesthetic, tactile handmade feel"
+      },
+      {
+        "name": "Blue Sky",
+        "prompt": "blue sky studios style, warm sunny color palette, detailed fur and feather texture rendering, expressive animal character design, comedic timing lighting accent, vibrant tropical or prehistoric color scheme, soft cinematic depth of field, cheerful adventure mood"
+      },
+      {
+        "name": "Warner Lego",
+        "prompt": "warner animation group lego style, plastic brick texture rendering, bright primary color palette, dynamic camera angle composition, meta humor lighting accent, high-energy blocky animation aesthetic, playful self-aware framing, vibrant cartoon polish"
+      },
+      {
+        "name": "Ghibli 3D Soft",
+        "prompt": "ghibli-inspired 3d animation style, soft painterly texture rendering, detailed natural environment design, warm magical ambient lighting, gentle wind effect on hair and foliage, dreamy atmospheric color palette, peaceful contemplative mood, ethereal soft focus"
+      }
+    ]
+  }
+}

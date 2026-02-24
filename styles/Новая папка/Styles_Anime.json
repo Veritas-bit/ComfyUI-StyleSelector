@@ -1,0 +1,46 @@
+{
+  "categories": {
+    "Anime": [
+      {
+        "name": "90s Ghibli",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, studio ghibli style, hayao miyazaki aesthetic, whimsical detailed backgrounds, soft pastel colors, magical atmosphere, hand-painted cel animation"
+      },
+      {
+        "name": "90s Madhouse",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, madhouse style 90s, sharp detailed lineart, cinematic composition, retro anime aesthetic, bold outlines, vibrant 90s palette"
+      },
+      {
+        "name": "90s Gainax",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, gainax style 90s, evangelion aesthetic, surreal angles, bold colors, cel-shaded retro, dynamic exaggerated expressions"
+      },
+      {
+        "name": "2000s KyoAni",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, kyoto animation style, soft lighting, detailed hair flow, expressive emotional eyes, pastel colors, 2000s clean anime"
+      },
+      {
+        "name": "2000s Bones",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, bones studio style 2000s, fluid action animation, vibrant energy, detailed fight scenes, bold outlines, full color saturation"
+      },
+      {
+        "name": "2010s Ufotable",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, ufotable style, demon slayer aesthetic, god rays, particle effects, cinematic lighting, ultra detailed shading"
+      },
+      {
+        "name": "2010s Wit Studio",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, wit studio style, attack on titan aesthetic, gritty detailed, dramatic shadows, epic composition, 2010s high budget"
+      },
+      {
+        "name": "2010s Trigger",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, studio trigger style, kill la kill aesthetic, exaggerated proportions, explosive vibrant colors, high energy animation"
+      },
+      {
+        "name": "2020s MAPPA",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, mappa style, jujutsu kaisen aesthetic, intense action, detailed shading, dark vibrant colors, modern high detail"
+      },
+      {
+        "name": "2020s CloverWorks",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, cloverworks style, solo leveling aesthetic, clean modern anime, expressive faces, dynamic posing, 2020s crisp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "categories": {
+    "Horror": [
+      {
+        "name": "Soft",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, soft horror atmosphere, eerie subtle dread, psychological unease, dim shadowy lighting, unsettling silence, creeping fog, pale ghostly tones, distorted reflections, quiet tension, haunting presence, mild paranoia, desaturated colors, slow building fear"
+      },
+      {
+        "name": "Creepy",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, creepy horror style, uncanny valley faces, distorted proportions, lurking shadows, pale skin with unnatural veins, empty staring eyes, subtle body horror hints, flickering lights, grotesque smiles, eerie whispers implied, cold blue-green palette, disturbing close-ups"
+      },
+      {
+        "name": "Dark Gothic",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, dark horror aesthetic, gothic shadows, crimson blood splatters subtle, demonic silhouettes, volumetric fog and god rays inverted, twisted architecture, possessed expressions, heavy desaturated reds and blacks, oppressive atmosphere, nightmarish realism"
+      },
+      {
+        "name": "Intense Visceral",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, intense horror style, visceral body horror, torn flesh details, exposed bones subtle, screaming agony faces, blood dripping thick, chaotic shadows, crimson lighting, grotesque mutations, overwhelming dread, high contrast gore, panicked expressions"
+      },
+      {
+        "name": "Extreme Gore",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, extreme horror aesthetic, grotesque mutilation, torn limbs and organs, eldritch tentacles emerging, pools of blood and viscera, decayed rotting flesh, impossible anatomy, cosmic horror voids, screaming in eternal agony, hyper-detailed gore, pitch black background with glowing red eyes"
+      },
+      {
+        "name": "Psychological",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, psychological horror, distorted reality, mind-bending visuals, subtle paranoia, flickering hallucinations, desaturated muted tones, eerie silence, creeping dread, unsettling normalcy"
+      },
+      {
+        "name": "Supernatural",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, supernatural horror, ghostly apparitions, ethereal glows, cursed objects, demonic possession, volumetric mist, pale cold lighting, haunting presence, otherworldly terror"
+      },
+      {
+        "name": "Body Horror",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, body horror style, grotesque mutations, melting flesh, parasitic growths, exposed internals, visceral decay, wet glistening textures, disturbing biology, nightmarish transformation"
+      },
+      {
+        "name": "Cosmic",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, cosmic horror, eldritch abominations, impossible geometry, void stares, infinite blackness, tentacle masses, sanity-shattering visions, incomprehensible terror"
+      },
+      {
+        "name": "Slaughter",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, slaughter horror, brutal violence, arterial spray, dismemberment, blood-soaked scenes, raw carnage, high contrast red-black, visceral gore, unrelenting brutality"
+      }
+    ]
+  }
+}

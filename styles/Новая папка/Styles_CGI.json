@@ -1,0 +1,46 @@
+{
+  "categories": {
+    "CGI": [
+      {
+        "name": "Unreal Engine 5",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, cinematic cgi render, unreal engine 5, octane render, highly detailed 3d model, photorealistic cgi, dramatic cinematic lighting, depth of field, volumetric fog and god rays, keyshot style, vfx movie still, ultra detailed, 8k hdr"
+      },
+      {
+        "name": "Octane High Poly",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, octane render style, high poly detailed, realistic materials, subsurface scattering, global illumination, cinematic composition, unreal engine render, sharp focus, epic scale, 8k resolution"
+      },
+      {
+        "name": "Blender Octane",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, blender octane cgi, photorealistic 3d render, dynamic lighting setup, caustics and reflections, movie vfx aesthetic, ultra realistic textures, high dynamic range, masterpiece render"
+      },
+      {
+        "name": "KeyShot Product",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, keyshot product render, studio lighting, reflective surfaces, sharp product focus, clean white background, ultra detailed materials, professional cgi, 8k sharp"
+      },
+      {
+        "name": "VFX Blockbuster",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, vfx blockbuster style, cinematic explosion, particle effects, dramatic camera, in the style of industrial light & magic, high budget hollywood cgi"
+      },
+      {
+        "name": "Game Render UE5",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, unreal engine 5 game render, lush environments, nanite geometry, lumen global illumination, cinematic game screenshot, ultra detailed world"
+      },
+      {
+        "name": "Sci-Fi CGI",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, sci-fi cgi render, futuristic cityscape, neon holograms, atmospheric fog, in the style of blade runner 2049 vfx, cyberpunk lighting"
+      },
+      {
+        "name": "Fantasy CGI",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, fantasy cgi render, magical creatures, glowing runes, epic landscape, in the style of lord of the rings vfx, volumetric light beams"
+      },
+      {
+        "name": "Character CGI",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, detailed character cgi, realistic skin shaders, expressive facial rig, studio portrait render, subsurface scattering, 8k ultra detailed"
+      },
+      {
+        "name": "Abstract CGI",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, abstract cgi art, geometric forms, neon glows, fluid simulations, in the style of beeple and andrew kudless, futuristic digital art"
+      }
+    ]
+  }
+}

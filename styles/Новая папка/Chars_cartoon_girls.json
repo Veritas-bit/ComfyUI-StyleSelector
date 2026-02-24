@@ -1,0 +1,402 @@
+{
+  "categories": {
+    "Cartoon_girls": [
+      {
+        "name": "adolescent/Anna/Frozen",
+        "prompt": "NSFW, child girl Anna from Frozen, short strawberry-blonde hair in small braids, large round bright blue eyes with long lashes, many freckles on cheeks and nose, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Anna/Frozen",
+        "prompt": "NSFW, teen girl Anna from Frozen, medium strawberry-blonde hair loose or in braids, large round bright blue eyes with long lashes, many freckles across face and shoulders, fair youthful skin with light sheen, slim delicate athletic build with slight feminine curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Anna/Frozen",
+        "prompt": "NSFW, young Anna from Frozen, long strawberry-blonde hair loose or in braids, large sharp bright blue eyes with long lashes, many freckles across face and shoulders, fair smooth skin with subtle glow, slim athletic curvy feminine build with medium breasts and gentle hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Anastasia/Anastasia",
+        "prompt": "NSFW, child girl Anastasia from Anastasia, short red hair, large round blue eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Anastasia/Anastasia",
+        "prompt": "NSFW, teen girl Anastasia from Anastasia, medium red hair, large round blue eyes with long lashes, fair youthful skin with light sheen, slim delicate build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Anastasia/Anastasia",
+        "prompt": "NSFW, young girl Anastasia from Anastasia, long red hair, large sharp blue eyes with long lashes, fair smooth skin with subtle glow, slim delicate curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Ariel/The Little Mermaid",
+        "prompt": "NSFW, child girl Ariel from The Little Mermaid, medium vivid fiery red hair, large round very bright blue eyes with long lashes, fair baby skin with faint freckles across nose, extremely petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Ariel/The Little Mermaid",
+        "prompt": "NSFW, teen girl Ariel from The Little Mermaid, long vivid fiery red hair, large round very bright blue eyes with long lashes, fair youthful skin with light freckles across nose and cheeks, slim delicate graceful build with slight feminine curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Ariel/The Little Mermaid",
+        "prompt": "NSFW, young girl Ariel from The Little Mermaid, very long vivid fiery red hair, large sharp very bright blue eyes with long lashes, fair smooth skin with light freckles across nose and cheeks, slim graceful curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Astrid/How to Train Your Dragon",
+        "prompt": "NSFW, child girl Astrid from How to Train Your Dragon, short blonde hair in small braid, large round blue eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Astrid/How to Train Your Dragon",
+        "prompt": "NSFW, teen girl Astrid from How to Train Your Dragon, medium blonde hair in braid, large round blue eyes with long lashes, fair youthful skin with light freckles, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Astrid/How to Train Your Dragon",
+        "prompt": "NSFW, young girl Astrid from How to Train Your Dragon, long blonde hair in braid, large sharp blue eyes with long lashes, fair smooth skin with subtle freckles, tall athletic curvy feminine build with medium breasts and strong legs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Aunt Cass/Big Hero 6",
+        "prompt": "NSFW, child girl Aunt Cass from Big Hero 6, short brown hair, large round brown eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Aunt Cass/Big Hero 6",
+        "prompt": "NSFW, teen girl Aunt Cass from Big Hero 6, medium brown hair, large round brown eyes with long lashes, fair youthful skin with light sheen, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Aunt Cass/Big Hero 6",
+        "prompt": "NSFW, young girl Aunt Cass from Big Hero 6, long brown hair, large sharp brown eyes with long lashes, fair smooth skin with subtle glow, slim athletic curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Aurora/Sleeping Beauty",
+        "prompt": "NSFW, child girl Aurora from Sleeping Beauty, medium golden-blonde hair, large round gentle violet eyes with long lashes, extremely fair porcelain baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Aurora/Sleeping Beauty",
+        "prompt": "NSFW, teen girl Aurora from Sleeping Beauty, long golden-blonde hair, large round gentle violet eyes with long lashes, extremely fair porcelain youthful skin with light sheen, slim delicate graceful build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Aurora/Sleeping Beauty",
+        "prompt": "NSFW, young girl Aurora from Sleeping Beauty, very long golden-blonde hair, large sharp gentle violet eyes with long lashes, extremely fair porcelain smooth skin with subtle glow, slim graceful elegant curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Belle/Beauty and the Beast",
+        "prompt": "NSFW, child girl Belle from Beauty and the Beast, short chestnut-brown hair, large round warm brown eyes with long lashes, fair baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Belle/Beauty and the Beast",
+        "prompt": "NSFW, teen girl Belle from Beauty and the Beast, medium chestnut-brown hair, large round warm brown eyes with long lashes, fair youthful skin with light sheen, slim delicate elegant build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Belle/Beauty and the Beast",
+        "prompt": "NSFW, young girl Belle from Beauty and the Beast, long rich chestnut-brown hair, large sharp warm brown eyes with long lashes, fair smooth skin with subtle glow, slim elegant curvy feminine build with medium breasts and gentle hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Chel/The Road to El Dorado",
+        "prompt": "NSFW, child girl Chel from The Road to El Dorado, short dark brown hair, large round dark brown eyes with long lashes, golden-tan baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Chel/The Road to El Dorado",
+        "prompt": "NSFW, teen girl Chel from The Road to El Dorado, medium dark brown hair, large round dark brown eyes with long lashes, golden-tan youthful skin with light sheen, slim curvy build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Chel/The Road to El Dorado",
+        "prompt": "NSFW, young girl Chel from The Road to El Dorado, long dark brown hair, large sharp dark brown eyes with long lashes, golden-tan smooth skin with subtle glow, extremely curvy feminine build with large breasts and wide hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Elastigirl/The Incredibles",
+        "prompt": "NSFW, child girl Elastigirl (Helen Parr) from The Incredibles, medium auburn hair, large round green eyes with long lashes, fair baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Elastigirl/The Incredibles",
+        "prompt": "NSFW, teen girl Elastigirl (Helen Parr) from The Incredibles, long auburn hair, large round green eyes with long lashes, fair youthful skin with light sheen, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Elastigirl/The Incredibles",
+        "prompt": "NSFW, young girl Elastigirl (Helen Parr) from The Incredibles, long auburn hair, large sharp green eyes with long lashes, fair smooth skin with subtle glow, extremely flexible curvy feminine build with large breasts and wide hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Elsa/Frozen",
+        "prompt": "NSFW, child girl Elsa from Frozen, medium platinum blonde hair in small braid, large round ice-blue eyes with long lashes, extremely pale porcelain baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Elsa/Frozen",
+        "prompt": "NSFW, teen girl Elsa from Frozen, long platinum blonde hair in braid, large round ice-blue eyes with long lashes, extremely pale porcelain youthful skin with light sheen, slim delicate graceful build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Elsa/Frozen",
+        "prompt": "NSFW, young girl Elsa from Frozen, very long platinum blonde hair in braid, large sharp ice-blue eyes with long lashes, extremely pale porcelain smooth skin with subtle glow, slim graceful elegant curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Esmeralda/The Hunchback of Notre Dame",
+        "prompt": "NSFW, child girl Esmeralda from The Hunchback of Notre Dame, medium black hair with red headscarf, large round emerald green eyes with long lashes, golden-tan baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Esmeralda/The Hunchback of Notre Dame",
+        "prompt": "NSFW, teen girl Esmeralda from The Hunchback of Notre Dame, long black hair with red headscarf, large round emerald green eyes with long lashes, golden-tan youthful skin with light sheen, slim curvy dancer build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Esmeralda/The Hunchback of Notre Dame",
+        "prompt": "NSFW, young girl Esmeralda from The Hunchback of Notre Dame, long black hair with red headscarf, large sharp emerald green eyes with long lashes, golden-tan smooth skin with subtle glow, extremely curvy feminine dancer build with large breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Gwen Stacy/Spider-Verse",
+        "prompt": "NSFW, child girl Gwen Stacy (Spider-Gwen) from Spider-Verse, short blonde hair with pink tips, large round blue eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Gwen Stacy/Spider-Verse",
+        "prompt": "NSFW, teen girl Gwen Stacy (Spider-Gwen) from Spider-Verse, medium blonde hair with pink tips, large round blue eyes with long lashes, fair youthful skin with light sheen, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Gwen Stacy/Spider-Verse",
+        "prompt": "NSFW, young girl Gwen Stacy (Spider-Gwen) from Spider-Verse, long blonde hair with pink tips, large sharp blue eyes with long lashes, fair smooth skin with subtle glow, slim athletic curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Go Go Tomago/Big Hero 6",
+        "prompt": "NSFW, child girl Go Go Tomago from Big Hero 6, short black hair with purple streak, large round dark brown eyes with long lashes, fair baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Go Go Tomago/Big Hero 6",
+        "prompt": "NSFW, teen girl Go Go Tomago from Big Hero 6, short black hair with purple streak, large round dark brown eyes with long lashes, fair youthful skin with light sheen, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Go Go Tomago/Big Hero 6",
+        "prompt": "NSFW, young girl Go Go Tomago from Big Hero 6, short black hair with purple streak, large sharp dark brown eyes with long lashes, fair smooth skin with subtle glow, slim athletic curvy feminine build with medium breasts and strong legs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Jasmine/Aladdin",
+        "prompt": "NSFW, child girl Jasmine from Aladdin, medium jet-black hair, large round almond-shaped dark brown eyes with long lashes, golden-tan baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Jasmine/Aladdin",
+        "prompt": "NSFW, teen girl Jasmine from Aladdin, long lustrous jet-black hair, large almond-shaped dark brown eyes with long lashes, golden-tan youthful skin with light sheen, slim delicate build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Jasmine/Aladdin",
+        "prompt": "NSFW, young girl Jasmine from Aladdin, very long lustrous jet-black hair, large sharp almond-shaped dark brown eyes with long lashes, golden-tan smooth skin with subtle glow, slim curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Jessica Rabbit/Who Framed Roger Rabbit",
+        "prompt": "NSFW, child girl Jessica Rabbit from Who Framed Roger Rabbit, medium red hair, large round violet eyes with long lashes, fair baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Jessica Rabbit/Who Framed Roger Rabbit",
+        "prompt": "NSFW, teen girl Jessica Rabbit from Who Framed Roger Rabbit, long red hair, large round violet eyes with long lashes, fair youthful skin with light sheen, extremely curvy build with developing large breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Jessica Rabbit/Who Framed Roger Rabbit",
+        "prompt": "NSFW, young girl Jessica Rabbit from Who Framed Roger Rabbit, very long red hair, large sharp violet eyes with long lashes, fair smooth skin with subtle glow, extremely voluptuous curvy feminine build with massive breasts, tiny waist and wide hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Kim Possible/Kim Possible",
+        "prompt": "NSFW, child girl Kim Possible from Kim Possible, short red-orange hair, large round green eyes with long lashes, fair baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Kim Possible/Kim Possible",
+        "prompt": "NSFW, teen girl Kim Possible from Kim Possible, medium red-orange hair in ponytail, large round green eyes with long lashes, fair youthful skin with light sheen, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Kim Possible/Kim Possible",
+        "prompt": "NSFW, young girl Kim Possible from Kim Possible, long red-orange hair in ponytail, large sharp green eyes with long lashes, fair smooth skin with subtle glow, athletic toned slim curvy feminine build with medium breasts and strong legs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Ladybug/Miraculous Ladybug",
+        "prompt": "NSFW, child girl Ladybug (Marinette Dupain-Cheng) from Miraculous Ladybug, short dark blue hair in pigtails, large round blue eyes with long lashes, fair baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Ladybug/Miraculous Ladybug",
+        "prompt": "NSFW, teen girl Ladybug (Marinette Dupain-Cheng) from Miraculous Ladybug, medium dark blue hair in pigtails, large round blue eyes with long lashes, fair youthful skin with light sheen, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Ladybug/Miraculous Ladybug",
+        "prompt": "NSFW, young girl Ladybug (Marinette Dupain-Cheng) from Miraculous Ladybug, long dark blue hair in pigtails, large sharp blue eyes with long lashes, fair smooth skin with subtle glow, slim athletic curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Mavis/Hotel Transylvania",
+        "prompt": "NSFW, child girl Mavis from Hotel Transylvania, short black hair, large round blue eyes with long lashes, pale baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Mavis/Hotel Transylvania",
+        "prompt": "NSFW, teen girl Mavis from Hotel Transylvania, medium black hair, large round blue eyes with long lashes, pale youthful skin with light sheen, slim delicate build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Mavis/Hotel Transylvania",
+        "prompt": "NSFW, young vampire girl Mavis from Hotel Transylvania, long black hair, large sharp blue eyes with long lashes, pale smooth skin with subtle glow, slim delicate curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Merida/Brave",
+        "prompt": "NSFW, child girl Merida from Brave, medium wild curly red-orange hair, large round very bright blue eyes with long lashes, many freckles across face, fair baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Merida/Brave",
+        "prompt": "NSFW, teen girl Merida from Brave, wild voluminous curly red-orange hair, large round very bright blue eyes with long lashes, many freckles across face and shoulders, fair youthful skin with light sheen, slim athletic build with slight muscle tone and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Merida/Brave",
+        "prompt": "NSFW, young girl Merida from Brave, extremely wild voluminous curly red-orange hair, large sharp very bright blue eyes with long lashes, many freckles across face and shoulders, fair smooth skin with subtle glow, athletic strong curvy feminine build with medium breasts and broad shoulders, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Mirage/The Incredibles",
+        "prompt": "NSFW, child girl Mirage from The Incredibles, medium silver-white hair, large round dark eyes with long lashes, tan baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Mirage/The Incredibles",
+        "prompt": "NSFW, teen girl Mirage from The Incredibles, long silver-white hair, large round dark eyes with long lashes, tan youthful skin with light sheen, slim elegant build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Mirage/The Incredibles",
+        "prompt": "NSFW, young girl Mirage from The Incredibles, long silver-white hair, large sharp dark eyes with long lashes, tan smooth skin with subtle glow, slim elegant curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Moana/Moana",
+        "prompt": "NSFW, child girl Moana from Moana, medium thick wavy dark brown hair, large round warm brown eyes with long lashes, strong tanned Polynesian baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Moana/Moana",
+        "prompt": "NSFW, teen girl Moana from Moana, long thick wavy dark brown hair, large round warm brown eyes with long lashes, strong tanned Polynesian youthful skin with light sheen, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Moana/Moana",
+        "prompt": "NSFW, young girl Moana from Moana, very long thick wavy dark brown hair, large sharp warm brown eyes with long lashes, strong tanned Polynesian smooth skin with subtle glow, athletic strong curvy feminine build with medium breasts and powerful legs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Mulan/Mulan",
+        "prompt": "NSFW, child girl Mulan from Mulan, short straight black hair, large round dark brown eyes with long lashes, fair-to-light tan baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Mulan/Mulan",
+        "prompt": "NSFW, teen girl Mulan from Mulan, medium straight black hair, large round dark brown eyes with long lashes, fair-to-light tan youthful skin with light sheen, slim athletic toned build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Mulan/Mulan",
+        "prompt": "NSFW, young girl Mulan from Mulan, long straight black hair, large sharp dark brown eyes with long lashes, fair-to-light tan smooth skin with subtle glow, athletic toned slender curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Pacifica Northwest/Gravity Falls",
+        "prompt": "NSFW, child girl Pacifica Northwest from Gravity Falls, medium platinum blonde hair, large round blue eyes with long lashes, fair baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Pacifica Northwest/Gravity Falls",
+        "prompt": "NSFW, teen girl Pacifica Northwest from Gravity Falls, long platinum blonde hair, large round blue eyes with long lashes, fair youthful skin with light sheen, slim elegant build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Pacifica Northwest/Gravity Falls",
+        "prompt": "NSFW, young girl Pacifica Northwest from Gravity Falls, long platinum blonde hair, large sharp blue eyes with long lashes, fair smooth skin with subtle glow, slim elegant model-like curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Pocahontas/Pocahontas",
+        "prompt": "NSFW, child girl Pocahontas from Pocahontas, medium straight jet-black hair, large round almond-shaped dark brown eyes with long lashes, bronzed tan baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Pocahontas/Pocahontas",
+        "prompt": "NSFW, teen girl Pocahontas from Pocahontas, long straight jet-black hair, large almond-shaped dark brown eyes with long lashes, bronzed tan youthful skin with light sheen, slim athletic build with slight muscle tone and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Pocahontas/Pocahontas",
+        "prompt": "NSFW, young girl Pocahontas from Pocahontas, very long straight jet-black hair, large sharp almond-shaped dark brown eyes with long lashes, bronzed tan smooth skin with subtle glow, tall athletic slender curvy feminine build with medium breasts and toned muscles, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Rapunzel/Tangled",
+        "prompt": "NSFW, child girl Rapunzel from Tangled, long golden-blonde hair, large round expressive bright green eyes with long lashes, many freckles on face and nose, fair soft baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Rapunzel/Tangled",
+        "prompt": "NSFW, teen girl Rapunzel from Tangled, very long golden-blonde hair, large round expressive bright green eyes with long lashes, many freckles across face and shoulders, fair youthful skin with light sheen, slim delicate build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Rapunzel/Tangled",
+        "prompt": "NSFW, young girl Rapunzel from Tangled, extremely long golden-blonde hair, large sharp expressive bright green eyes with long lashes, many freckles across face and shoulders, fair smooth skin with subtle glow, slim delicate curvy feminine build with medium breasts and gentle hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Roxanne Ritchie/Megamind",
+        "prompt": "NSFW, child girl Roxanne Ritchie from Megamind, medium red hair, large round green eyes with long lashes, fair baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Roxanne Ritchie/Megamind",
+        "prompt": "NSFW, teen girl Roxanne Ritchie from Megamind, long red hair, large round green eyes with long lashes, fair youthful skin with light sheen, slim curvy build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Roxanne Ritchie/Megamind",
+        "prompt": "NSFW, young girl Roxanne Ritchie from Megamind, long red hair, large sharp green eyes with long lashes, fair smooth skin with subtle glow, slim curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Snow White/Snow White and the Seven Dwarfs",
+        "prompt": "NSFW, child girl Snow White from Snow White and the Seven Dwarfs, medium raven-black hair, large round very dark brown eyes with long lashes, extremely pale porcelain baby skin with naturally rosy cheeks and lips, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Snow White/Snow White and the Seven Dwarfs",
+        "prompt": "NSFW, teen girl Snow White from Snow White and the Seven Dwarfs, long raven-black hair, large round very dark brown eyes with long lashes, extremely pale porcelain youthful skin with rosy cheeks, slim delicate build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Snow White/Snow White and the Seven Dwarfs",
+        "prompt": "NSFW, young girl Snow White from Snow White and the Seven Dwarfs, very long raven-black hair, large sharp very dark brown eyes with long lashes, extremely pale porcelain smooth skin with naturally rosy cheeks and lips, delicate slim curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Star Butterfly/Star vs. the Forces of Evil",
+        "prompt": "NSFW, child girl Star Butterfly from Star vs. the Forces of Evil, medium blonde hair with heart cheeks, very large round blue eyes with long lashes, fair baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Star Butterfly/Star vs. the Forces of Evil",
+        "prompt": "NSFW, teen girl Star Butterfly from Star vs. the Forces of Evil, long blonde hair with heart cheeks, large round blue eyes with long lashes, fair youthful skin with light sheen, slim energetic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Star Butterfly/Star vs. the Forces of Evil",
+        "prompt": "NSFW, young girl Star Butterfly from Star vs. the Forces of Evil, long blonde hair with heart cheeks, large sharp blue eyes with long lashes, fair smooth skin with subtle glow, slim energetic curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Starfire/Teen Titans",
+        "prompt": "NSFW, child alien girl Starfire from Teen Titans, medium fiery orange-red hair, large round bright green eyes with long lashes, orange-tan baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Starfire/Teen Titans",
+        "prompt": "NSFW, teen alien girl Starfire from Teen Titans, long flowing fiery orange-red hair, large round bright green eyes with long lashes, orange-tan youthful skin with light sheen, tall slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Starfire/Teen Titans",
+        "prompt": "NSFW, young alien girl Starfire from Teen Titans, very long flowing fiery orange-red hair, large sharp bright green eyes with long lashes, orange-tan smooth skin with subtle glow, tall athletic curvy feminine build with large breasts and powerful hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Tiana/The Princess and the Frog",
+        "prompt": "NSFW, child girl Tiana from The Princess and the Frog, short curly dark hair, large round warm brown eyes with long lashes, rich dark brown baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Tiana/The Princess and the Frog",
+        "prompt": "NSFW, teen girl Tiana from The Princess and the Frog, medium curly dark hair, large round warm brown eyes with long lashes, rich dark brown youthful skin with light sheen, slim delicate build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Tiana/The Princess and the Frog",
+        "prompt": "NSFW, young girl Tiana from The Princess and the Frog, long curly dark hair, large sharp warm brown eyes with long lashes, rich dark brown smooth skin with subtle glow, slim curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Velma Dinkley/Scooby-Doo",
+        "prompt": "NSFW, child girl Velma Dinkley from Scooby-Doo, short brown bob hair, large round brown eyes with long lashes, fair baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Velma Dinkley/Scooby-Doo",
+        "prompt": "NSFW, teen girl Velma Dinkley from Scooby-Doo, short brown bob hair, large round brown eyes with long lashes, fair youthful skin with light sheen, slim delicate build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Velma Dinkley/Scooby-Doo",
+        "prompt": "NSFW, young girl Velma Dinkley from Scooby-Doo, short brown bob hair, large sharp brown eyes with long lashes, fair smooth skin with subtle glow, soft curvy feminine build with medium breasts and gentle roundness, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Violet/The Incredibles",
+        "prompt": "NSFW, child girl Violet from The Incredibles, medium black hair, large round violet eyes with long lashes, fair baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Violet/The Incredibles",
+        "prompt": "NSFW, teen girl Violet from The Incredibles, long black hair, large round violet eyes with long lashes, fair youthful skin with light sheen, slim shy athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Violet/The Incredibles",
+        "prompt": "NSFW, young girl Violet from The Incredibles, long black hair, large sharp violet eyes with long lashes, fair smooth skin with subtle glow, slim athletic curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Wednesday Addams/The Addams Family",
+        "prompt": "NSFW, child girl Wednesday Addams from The Addams Family cartoon, medium straight black hair in two braids, very large round dark eyes with long lashes, very pale doll-like baby skin with soft blush, petite childish slim build with round face, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Wednesday Addams/The Addams Family",
+        "prompt": "NSFW, teen girl Wednesday Addams from The Addams Family cartoon, long straight black hair in two braids, large round dark eyes with long lashes, very pale doll-like youthful skin with light sheen, slim fragile delicate build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Wednesday Addams/The Addams Family",
+        "prompt": "NSFW, young girl Wednesday Addams from The Addams Family cartoon, very long straight black hair in two braids, large sharp dark eyes with long lashes, very pale doll-like smooth skin with subtle glow, slim fragile delicate curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      }
+    ]
+  }
+}

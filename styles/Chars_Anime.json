@@ -1,0 +1,354 @@
+{
+  "categories": {
+    "Anime_girls": [
+      {
+        "name": "Violet Evergarden/Violet Evergarden",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, violet evergarden, pale porcelain skin with soft warm glow, bright blue eyes with gentle emotional depth, long golden-blonde hair flowing straight with silk-like texture, delicate refined facial features with balanced elegant contours, serene introspective expression with soft compassionate gaze, mechanical prosthetic arms visible at shoulders with metallic detailed texture, fair skin with natural healthy tone, beautiful face with high cheekbones, detailed eyes with prismatic light reflections, slender graceful neck with elegant posture, small straight nose, delicate full lips, smooth hair with individual strand definition, subtle blush on cheeks"
+      },
+      {
+        "name": "Sakura Haruno/Naruto",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, sakura haruno, fair skin with warm healthy glow, bright green eyes with determined energetic depth, short pink hair styled in bob with soft natural texture, youthful gentle features with rounded soft contours, determined kind expression with bright focused gaze, fair skin with natural tone, beautiful face with high cheekbones, detailed eyes with sparkling highlights, slender neck with agile posture, small straight nose, soft full lips, smooth hair with natural volume, subtle freckles across nose bridge"
+      },
+      {
+        "name": "Rem/Re:Zero",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, rem, pale fair skin with cool porcelain quality, bright blue eyes with loyal devoted depth, short blue hair with asymmetrical bangs covering one eye, delicate gentle features with soft rounded contours, shy devoted expression with warm gentle gaze, fair skin with subtle luminescence, beautiful face with high cheekbones, detailed eyes with crystalline sparkle, slender petite build with graceful posture, small straight nose, delicate lips, smooth hair with natural texture, single visible eye with long lashes"
+      },
+      {
+        "name": "Asuna/Sword Art Online",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, asuna, fair skin with warm healthy glow, chestnut-brown eyes with kind determined depth, long chestnut-brown hair flowing straight with silk-like texture, elegant refined features with balanced soft contours, gentle determined expression with warm focused gaze, fair skin with natural luminescence, beautiful face with high cheekbones, detailed eyes with warm sparkle, slender graceful build with poised posture, small straight nose, soft full lips, smooth hair with individual strand definition, subtle blush on cheeks"
+      },
+      {
+        "name": "Zero Two/Darling in the Franxx",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, zero two, pale pink skin with soft ethereal glow, bright green eyes with playful intense depth, long pink hair flowing wavy with natural volume, sharp elegant features with angular soft contours, playful intense expression with mischievous knowing gaze, small red horns protruding from hairline with smooth texture, fair skin with subtle luminescence, beautiful face with high cheekbones, detailed eyes with prismatic sparkle, slender agile build with confident posture, small straight nose, full lips with sharp canines visible, smooth hair with natural movement"
+      },
+      {
+        "name": "Mikasa Ackerman/Attack on Titan",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, mikasa ackerman, fair skin with cool clear tone, deep gray eyes with fierce protective depth, short black hair styled practically with natural volume, fierce refined features with defined sharp contours, fierce protective expression with intense focused gaze, fair skin with natural texture, beautiful face with high cheekbones, detailed eyes with steely determination, slender athletic build with agile powerful posture, small straight nose, soft full lips, smooth hair with precise movement, subtle scar on cheek"
+      },
+      {
+        "name": "Nezuko Kamado/Demon Slayer",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, nezuko kamado, pale fair skin with soft gentle glow, bright pink eyes with innocent fierce depth, long black hair with orange tips flowing naturally, innocent refined features with rounded soft contours, innocent fierce expression with bright protective gaze, demon energy particles floating near face subtly, smooth flowing hair texture with natural movement, slender petite build with graceful agile posture, bamboo muzzle accessory visible, high cheekbones, small straight nose, sweet determined expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Shinobu Kocho/Demon Slayer",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, shinobu kocho, pale fair skin with ethereal gentle glow, gradient purple eyes with gentle deadly depth, long black hair with purple tips flowing elegantly, gentle refined features with soft balanced contours, gentle deadly expression with serene knowing gaze, butterfly particles floating near face dynamically, smooth flowing hair texture with silk-like sheen, slender graceful build with poised elegant posture, butterfly hair ornaments with delicate detail, high cheekbones, delicate straight nose, tranquil fierce expression, smooth skin with subtle luminescence"
+      },
+      {
+        "name": "Mitsuri Kanroji/Demon Slayer",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, mitsuri kanroji, fair soft skin with warm gentle glow, bright green eyes with cheerful loving depth, long pink hair with green tips flowing in thick braids, cheerful refined features with soft rounded contours, cheerful loving expression with bright happy gaze, heart particles floating near face softly, thick braided hair texture with natural volume, slender curvy build with graceful energetic posture, high cheekbones, delicate full lips, sweet passionate expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Kanao Tsuyuri/Demon Slayer",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, kanao tsuyuri, pale fair skin with cool gentle glow, soft pink eyes with shy determined depth, long black hair with pink tips flowing in side ponytail, shy refined features with soft balanced contours, shy determined expression with warm focused gaze, butterfly particles floating near face subtly, smooth flowing hair texture with natural movement, slender petite build with graceful agile posture, butterfly hair clip with delicate detail, high cheekbones, delicate straight nose, sweet resolute expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Marin Kitagawa/My Dress-Up Darling",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, marin kitagawa, fair soft skin with warm radiant glow, bright blue eyes with cheerful energetic depth, long blonde hair with pink tips flowing naturally, cheerful youthful features with rounded soft contours, cheerful energetic expression with bright playful gaze, heart particles floating near face dynamically, smooth flowing hair texture with natural volume, slender curvy build with graceful energetic posture, high cheekbones, small upturned nose, adorable spirited expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Power/Chainsaw Man",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, power, pale fair skin with cool ethereal glow, bright yellow eyes with chaotic playful depth, long blonde hair with red horns protruding naturally, chaotic refined features with sharp playful contours, chaotic playful expression with bright mischievous gaze, blood particles floating near face subtly, wild flowing hair texture with natural volume, slender athletic build with agile energetic posture, demon horns with smooth detailed texture, high cheekbones, sharp canines visible, wild spirited expression, smooth skin with subtle luminescence"
+      },
+      {
+        "name": "Makima/Chainsaw Man",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, makima, fair skin with cool clear tone, yellow eyes with calm manipulative depth, long light red hair flowing elegantly with natural volume, calm refined features with defined balanced contours, calm manipulative expression with serene knowing gaze, control particles floating near face subtly, smooth flowing hair texture with silk-like sheen, slender graceful build with poised elegant posture, high cheekbones, delicate straight nose, tranquil intense expression, smooth skin with subtle luminescence"
+      },
+      {
+        "name": "Kobeni Higashiyama/Chainsaw Man",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, kobeni higashiyama, fair soft skin with warm gentle glow, brown eyes with anxious kind depth, short brown hair with natural volume styled practically, anxious youthful features with rounded soft contours, anxious kind expression with bright worried gaze, energy particles floating near face subtly, practical short hair texture with natural movement, slender petite build with light nervous posture, high cheekbones, small straight nose, sweet nervous expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Hinata Hyuga/Naruto",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, hinata hyuga, fair soft skin with warm gentle glow, pale lavender eyes with shy loving depth, long dark blue hair flowing elegantly with natural volume, shy refined features with soft balanced contours, shy loving expression with warm gentle gaze, chakra particles floating near face subtly, smooth flowing hair texture with natural movement, slender graceful build with poised gentle posture, high cheekbones, delicate straight nose, sweet devoted expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Ino Yamanaka/Naruto",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, ino yamanaka, fair skin with warm healthy glow, bright blue eyes with confident energetic depth, long blonde hair flowing in high ponytail with natural volume, confident youthful features with defined soft contours, confident energetic expression with bright playful gaze, flower particles floating near face softly, smooth flowing hair texture with natural movement, slender graceful build with agile energetic posture, high cheekbones, delicate straight nose, spirited charming expression, smooth skin with warm natural texture"
+      },
+      {
+        "name": "Tsunade/Naruto",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, tsunade, fair skin with warm radiant glow, golden-brown eyes with wise powerful depth, long blonde hair flowing elegantly with natural volume, wise refined features with defined balanced contours, wise powerful expression with calm commanding gaze, healing particles floating near face subtly, smooth flowing hair texture with silk-like sheen, slender curvy build with graceful regal posture, high cheekbones, defined jawline, dignified fierce expression, smooth skin with warm radiant texture"
+      },
+      {
+        "name": "Temari/Naruto",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, temari, fair skin with warm healthy glow, teal eyes with fierce intelligent depth, blonde hair styled in four spiky ponytails with natural volume, fierce refined features with defined sharp contours, fierce intelligent expression with intense focused gaze, wind particles floating near face dynamically, spiky ponytail hair texture with natural movement, slender athletic build with agile powerful posture, high cheekbones, defined jawline, resolute fierce expression, smooth skin with warm natural texture"
+      },
+      {
+        "name": "Bulma/Dragon Ball",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, bulma, fair soft skin with warm gentle glow, bright blue eyes with clever energetic depth, long blue hair flowing naturally with natural volume, clever youthful features with rounded soft contours, clever energetic expression with bright playful gaze, tech particles floating near face subtly, smooth flowing hair texture with natural movement, slender curvy build with graceful energetic posture, high cheekbones, delicate straight nose, sweet brilliant expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Android 18/Dragon Ball",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, android 18, fair skin with cool clear tone, blue-gray eyes with calm fierce depth, long blonde hair flowing naturally with natural volume, calm refined features with defined sharp contours, calm fierce expression with serene intense gaze, energy particles floating near face subtly, smooth flowing hair texture with natural movement, slender athletic build with agile powerful posture, high cheekbones, defined jawline, resolute cool expression, smooth skin with subtle luminescence"
+      },
+      {
+        "name": "Chi-Chi/Dragon Ball",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, chi chi, fair soft skin with warm gentle glow, dark brown eyes with fierce caring depth, long black hair flowing elegantly with natural volume, fierce refined features with defined balanced contours, fierce caring expression with warm focused gaze, energy particles floating near face subtly, smooth flowing hair texture with natural movement, slender graceful build with poised strong posture, high cheekbones, delicate straight nose, spirited loving expression, smooth skin with warm natural texture"
+      },
+      {
+        "name": "Nami/One Piece",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, nami, fair soft skin with warm radiant glow, bright brown eyes with clever determined depth, long orange hair flowing naturally with natural volume, clever refined features with soft balanced contours, clever determined expression with bright focused gaze, weather particles floating near face dynamically, smooth flowing hair texture with natural movement, slender curvy build with graceful agile posture, high cheekbones, delicate straight nose, sweet fierce expression, tattoo visible on shoulder, smooth skin with warm natural texture"
+      },
+      {
+        "name": "Nico Robin/One Piece",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, nico robin, fair skin with warm elegant glow, deep blue eyes with calm wise depth, long black hair flowing elegantly with natural volume, calm refined features with defined balanced contours, calm wise expression with serene knowing gaze, flower particles floating near face subtly, smooth flowing hair texture with silk-like sheen, slender curvy build with graceful regal posture, high cheekbones, delicate straight nose, tranquil intelligent expression, smooth skin with subtle luminescence"
+      },
+      {
+        "name": "Boa Hancock/One Piece",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, boa hancock, fair luminous skin with warm radiant glow, deep blue eyes with proud loving depth, long black hair flowing elegantly with natural volume, proud refined features with defined exotic contours, proud loving expression with serene intense gaze, heart particles floating near face dynamically, smooth flowing hair texture with silk-like sheen, slender curvy build with graceful regal posture, high cheekbones, defined jawline, dignified passionate expression, smooth skin with radiant luminescence"
+      },
+      {
+        "name": "Vivi/One Piece",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, vivi, fair soft skin with warm gentle glow, bright blue eyes with kind determined depth, long blue hair flowing elegantly with natural volume, kind refined features with soft balanced contours, kind determined expression with warm focused gaze, sand particles floating near face subtly, smooth flowing hair texture with natural movement, slender graceful build with poised regal posture, high cheekbones, delicate straight nose, sweet brave expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Reiju Vinsmoke/One Piece",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, reiju vinsmoke, fair skin with cool elegant glow, pink eyes with gentle fierce depth, long pink hair flowing elegantly with natural volume, gentle refined features with defined balanced contours, gentle fierce expression with serene protective gaze, poison particles floating near face subtly, smooth flowing hair texture with silk-like sheen, slender curvy build with graceful regal posture, high cheekbones, delicate straight nose, tranquil loving expression, smooth skin with subtle luminescence"
+      },
+      {
+        "name": "Erza Scarlet/Fairy Tail",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, erza scarlet, fair skin with warm confident glow, brown eyes with fierce determined depth, long scarlet hair flowing elegantly with natural volume, fierce refined features with defined strong contours, fierce determined expression with intense commanding gaze, magic particles floating near face dynamically, smooth flowing hair texture with silk-like sheen, slender athletic build with graceful powerful posture, high cheekbones, defined jawline, resolute noble expression, smooth skin with warm radiant texture"
+      },
+      {
+        "name": "Lucy Heartfilia/Fairy Tail",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, lucy heartfilia, fair soft skin with warm gentle glow, brown eyes with kind determined depth, long blonde hair flowing naturally with natural volume, kind refined features with soft balanced contours, kind determined expression with bright focused gaze, celestial particles floating near face subtly, smooth flowing hair texture with natural movement, slender curvy build with graceful energetic posture, high cheekbones, delicate straight nose, sweet brave expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Wendy Marvell/Fairy Tail",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, wendy marvell, fair soft skin with warm youthful glow, dark brown eyes with gentle shy depth, long dark blue hair flowing naturally with natural volume, gentle youthful features with rounded soft contours, gentle shy expression with warm caring gaze, sky particles floating near face softly, smooth flowing hair texture with natural movement, small petite build with graceful light posture, high cheekbones, delicate straight nose, sweet innocent expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Juvia Lockser/Fairy Tail",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, juvia lockser, pale fair skin with cool gentle glow, deep blue eyes with loving shy depth, long wavy blue hair flowing naturally with natural volume, loving refined features with soft balanced contours, loving shy expression with warm devoted gaze, water particles floating near face dynamically, wavy flowing hair texture with natural movement, slender curvy build with graceful gentle posture, high cheekbones, delicate straight nose, sweet passionate expression, smooth skin with aqueous luminescence"
+      },
+      {
+        "name": "Levy McGarden/Fairy Tail",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, levy mcgarden, fair soft skin with warm gentle glow, dark brown eyes with cheerful intelligent depth, short dark blue hair with natural volume styled practically, cheerful youthful features with rounded soft contours, cheerful intelligent expression with bright thoughtful gaze, script particles floating near face subtly, practical short hair texture with natural movement, slender petite build with graceful energetic posture, high cheekbones, small straight nose, sweet brilliant expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Mavis Vermillion/Fairy Tail",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, mavis vermillion, fair soft skin with ethereal gentle glow, green eyes with wise innocent depth, long blonde hair flowing naturally with natural volume, wise youthful features with rounded soft contours, wise innocent expression with warm knowing gaze, fairy particles floating near face dynamically, smooth flowing hair texture with natural movement, small petite build with light graceful posture, fairy wings visible subtly at back, high cheekbones, delicate straight nose, sweet wise expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Rukia Kuchiki/Bleach",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, rukia kuchiki, fair skin with cool clear tone, deep purple eyes with calm determined depth, short black hair styled practically with natural volume, calm refined features with defined sharp contours, calm determined expression with serene focused gaze, spiritual particles floating near face subtly, practical short hair texture with natural movement, slender petite build with graceful agile posture, high cheekbones, delicate straight nose, resolute gentle expression, smooth skin with subtle luminescence"
+      },
+      {
+        "name": "Orihime Inoue/Bleach",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, orihime inoue, fair soft skin with warm gentle glow, gray-orange eyes with kind gentle depth, long orange hair flowing naturally with natural volume, kind refined features with soft balanced contours, kind gentle expression with warm caring gaze, healing particles floating near face softly, smooth flowing hair texture with natural movement, slender curvy build with graceful gentle posture, hair pins with flower detail, high cheekbones, delicate straight nose, sweet compassionate expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Yoruichi Shihoin/Bleach",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, yoruichi shihoin, tan skin with warm radiant glow, golden-yellow eyes with playful fierce depth, long purple hair flowing elegantly with natural volume, playful refined features with defined sharp contours, playful fierce expression with knowing mischievous gaze, flash particles floating near face dynamically, smooth flowing hair texture with silk-like sheen, slender athletic build with graceful powerful posture, high cheekbones, defined jawline, spirited confident expression, smooth skin with warm natural texture"
+      },
+      {
+        "name": "Rangiku Matsumoto/Bleach",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, rangiku matsumoto, fair soft skin with warm radiant glow, blue-gray eyes with playful caring depth, long strawberry-blonde hair flowing naturally with natural volume, playful refined features with soft balanced contours, playful caring expression with bright warm gaze, ash particles floating near face subtly, smooth flowing hair texture with natural movement, slender curvy build with graceful energetic posture, high cheekbones, delicate full lips, sweet spirited expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Soi Fon/Bleach",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, soi fon, fair skin with cool clear tone, brown eyes with fierce loyal depth, short black hair styled in large buns with natural volume, fierce refined features with defined sharp contours, fierce loyal expression with intense focused gaze, bee particles floating near face subtly, practical bun hair texture with natural movement, slender athletic build with agile powerful posture, high cheekbones, narrow jawline, resolute fierce expression, smooth skin with natural texture"
+      },
+      {
+        "name": "Tatsuki Arisawa/Bleach",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, tatsuki arisawa, fair skin with warm healthy glow, brown eyes with cheerful fierce depth, short black hair styled practically with natural volume, cheerful youthful features with defined soft contours, cheerful fierce expression with bright determined gaze, energy particles floating near face subtly, practical short hair texture with natural movement, slender athletic build with agile energetic posture, high cheekbones, small straight nose, spirited strong expression, smooth skin with warm natural texture"
+      },
+      {
+        "name": "Momo Hinamori/Bleach",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, momo hinamori, fair soft skin with warm gentle glow, brown eyes with kind gentle depth, short brown hair with natural volume styled in small ponytail, kind youthful features with rounded soft contours, kind gentle expression with warm caring gaze, peach particles floating near face softly, smooth short hair texture with natural movement, slender petite build with graceful gentle posture, high cheekbones, delicate straight nose, sweet innocent expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Isane Kotetsu/Bleach",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, isane kotetsu, fair soft skin with warm gentle glow, light blue eyes with shy kind depth, long light blue hair flowing naturally with natural volume, shy refined features with soft balanced contours, shy kind expression with warm gentle gaze, healing particles floating near face subtly, smooth flowing hair texture with natural movement, slender tall build with graceful gentle posture, high cheekbones, delicate straight nose, sweet caring expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Emilia/Re:Zero",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, emilia, pale fair skin with ethereal gentle glow, amethyst-purple eyes with gentle kind depth, long silver hair flowing elegantly with natural volume, gentle refined features with soft balanced contours, gentle kind expression with warm serene gaze, ice particles floating near face subtly, smooth flowing hair texture with silk-like sheen, slender graceful build with poised regal posture, high cheekbones, delicate straight nose, sweet compassionate expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Ram/Re:Zero",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, ram, pale fair skin with cool gentle glow, pink-red eyes with calm sharp depth, short pink hair with natural volume styled practically, calm refined features with defined sharp contours, calm sharp expression with serene focused gaze, wind particles floating near face subtly, practical short hair texture with natural movement, slender petite build with graceful poised posture, high cheekbones, delicate straight nose, tranquil fierce expression, smooth skin with subtle luminescence"
+      },
+      {
+        "name": "Beatrice/Re:Zero",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, beatrice, fair soft skin with warm gentle glow, amber eyes with proud shy depth, long blonde hair styled in twin drills with natural volume, proud youthful features with rounded soft contours, proud shy expression with bright guarded gaze, magic particles floating near face subtly, drill hair texture with natural volume, small petite build with light graceful posture, high cheekbones, delicate straight nose, sweet tsundere expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Priscilla Barielle/Re:Zero",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, priscilla barielle, fair luminous skin with warm radiant glow, deep red eyes with proud fierce depth, long red hair flowing elegantly with natural volume, proud refined features with defined exotic contours, proud fierce expression with serene commanding gaze, flame particles floating near face dynamically, smooth flowing hair texture with silk-like sheen, slender curvy build with graceful regal posture, high cheekbones, defined jawline, dignified intense expression, smooth skin with radiant luminescence"
+      },
+      {
+        "name": "Anastasia Hoshin/Re:Zero",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, anastasia hoshin, fair soft skin with warm gentle glow, golden-brown eyes with clever kind depth, long blonde hair flowing naturally with natural volume, clever refined features with soft balanced contours, clever kind expression with warm thoughtful gaze, merchant particles floating near face subtly, smooth flowing hair texture with natural movement, slender petite build with graceful poised posture, high cheekbones, delicate straight nose, sweet shrewd expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Crusch Karsten/Re:Zero",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, crusch karsten, fair skin with cool clear tone, green eyes with calm determined depth, long green hair flowing elegantly with natural volume, calm refined features with defined balanced contours, calm determined expression with serene focused gaze, wind particles floating near face subtly, smooth flowing hair texture with silk-like sheen, slender athletic build with graceful regal posture, high cheekbones, defined jawline, dignified resolute expression, smooth skin with subtle luminescence"
+      },
+      {
+        "name": "Felt/Re:Zero",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, felt, fair soft skin with warm youthful glow, red eyes with fierce independent depth, short blonde hair with natural volume styled wildly, fierce youthful features with rounded sharp contours, fierce independent expression with bright defiant gaze, wind particles floating near face dynamically, wild short hair texture with natural movement, small petite build with agile energetic posture, high cheekbones, small straight nose, spirited wild expression, smooth skin with warm natural texture"
+      },
+      {
+        "name": "Megumin/Konosuba",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, megumin, fair soft skin with warm gentle glow, bright red eyes with intense playful depth, long brown hair with red ribbon flowing in side ponytail, intense youthful features with rounded soft contours, intense playful expression with bright dramatic gaze, explosion particles floating near face dynamically, smooth flowing hair texture with natural movement, slender petite build with graceful energetic posture, high cheekbones, small straight nose, adorable dramatic expression, eyepatch over one eye, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Aqua/Konosuba",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, aqua, fair luminous skin with ethereal gentle glow, bright blue eyes with cheerful dramatic depth, long blue hair flowing naturally with natural volume, cheerful refined features with soft balanced contours, cheerful dramatic expression with bright playful gaze, water particles floating near face dynamically, smooth flowing hair texture with silk-like sheen, slender graceful build with poised elegant posture, high cheekbones, delicate straight nose, sweet theatrical expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Darkness/Konosuba",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, darkness, fair soft skin with warm gentle glow, blue eyes with shy intense depth, long blonde hair flowing elegantly with natural volume, shy refined features with soft balanced contours, shy intense expression with warm flustered gaze, crusade particles floating near face subtly, smooth flowing hair texture with natural movement, slender curvy build with graceful noble posture, high cheekbones, delicate straight nose, sweet masochistic expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Wiz/Konosuba",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, wiz, pale fair skin with cool ethereal glow, red eyes with gentle shy depth, long silver hair flowing elegantly with natural volume, gentle refined features with soft balanced contours, gentle shy expression with warm caring gaze, magic particles floating near face subtly, smooth flowing hair texture with silk-like sheen, slender graceful build with poised gentle posture, high cheekbones, delicate straight nose, sweet ghostly expression, smooth skin with subtle luminescence"
+      },
+      {
+        "name": "Yunyun/Konosuba",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, yunyun, fair soft skin with warm gentle glow, amber eyes with shy determined depth, short orange hair with natural volume styled practically, shy youthful features with rounded soft contours, shy determined expression with bright focused gaze, magic particles floating near face subtly, practical short hair texture with natural movement, slender petite build with graceful light posture, high cheekbones, small straight nose, sweet lonely expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Chizuru Ichinose/Rent-A-Girlfriend",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, chizuru ichinose, fair soft skin with warm gentle glow, pink-red eyes with gentle shy depth, long brown hair flowing elegantly with natural volume, gentle refined features with soft balanced contours, gentle shy expression with warm caring gaze, cherry blossom particles floating near face softly, smooth flowing hair texture with natural movement, slender graceful build with poised elegant posture, high cheekbones, delicate straight nose, sweet tsundere expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Miku Nakano/Five-Toubun no Hanayome",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, miku nakano, fair soft skin with warm gentle glow, blue-green eyes with shy quiet depth, long brown hair flowing naturally with natural volume, shy refined features with soft balanced contours, shy quiet expression with warm gentle gaze, flower particles floating near face subtly, smooth flowing hair texture with natural movement, slender petite build with graceful gentle posture, flower hair accessories with delicate detail, high cheekbones, delicate straight nose, sweet introverted expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Nino Nakano/Five-Toubun no Hanayome",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, nino nakano, fair soft skin with warm radiant glow, blue-green eyes with fierce loving depth, long brown hair styled in twin tails with natural volume, fierce refined features with soft balanced contours, fierce loving expression with bright tsundere gaze, heart particles floating near face dynamically, twin tail hair texture with natural volume, slender curvy build with graceful energetic posture, heart hair accessories with delicate detail, high cheekbones, delicate full lips, sweet fierce expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Ichika Nakano/Five-Toubun no Hanayome",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, ichika nakano, fair soft skin with warm gentle glow, blue-green eyes with playful caring depth, long brown hair flowing naturally with natural volume, playful refined features with soft balanced contours, playful caring expression with bright warm gaze, star particles floating near face subtly, smooth flowing hair texture with natural movement, slender graceful build with poised gentle posture, star hair accessories with delicate detail, high cheekbones, delicate straight nose, sweet playful expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Yotsuba Nakano/Five-Toubun no Hanayome",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, yotsuba nakano, fair soft skin with warm radiant glow, blue-green eyes with cheerful energetic depth, long brown hair with ribbon flowing naturally, cheerful youthful features with rounded soft contours, cheerful energetic expression with bright happy gaze, clover particles floating near face softly, smooth flowing hair texture with natural movement, slender athletic build with graceful energetic posture, clover ribbon hair accessory, high cheekbones, small straight nose, adorable spirited expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Itsuki Nakano/Five-Toubun no Hanayome",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, itsuki nakano, fair soft skin with warm gentle glow, blue-green eyes with shy serious depth, short brown hair with natural volume styled practically, shy youthful features with rounded soft contours, shy serious expression with bright focused gaze, book particles floating near face subtly, practical short hair texture with natural movement, slender petite build with graceful light posture, high cheekbones, delicate straight nose, sweet studious expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Mai Sakurajima/Bunny Girl Senpai",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, mai sakurajima, fair soft skin with warm gentle glow, purple eyes with calm teasing depth, long purple hair flowing elegantly with natural volume, calm refined features with soft balanced contours, calm teasing expression with warm knowing gaze, rabbit particles floating near face subtly, smooth flowing hair texture with silk-like sheen, slender graceful build with poised elegant posture, bunny ears headband with delicate detail, high cheekbones, delicate straight nose, sweet tsundere expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Tomoe Koga/Bunny Girl Senpai",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, tomoe koga, fair soft skin with warm youthful glow, amber eyes with shy honest depth, short brown hair with natural volume styled in bob, shy youthful features with rounded soft contours, shy honest expression with bright caring gaze, cat particles floating near face softly, fluffy bob hair texture with natural volume, slender petite build with graceful gentle posture, cat ear headband with fluffy detail, high cheekbones, small straight nose, sweet innocent expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Shouko Makinohara/Bunny Girl Senpai",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, shouko makinohara, fair soft skin with warm gentle glow, purple eyes with gentle sad depth, long purple hair flowing elegantly with natural volume, gentle refined features with soft balanced contours, gentle sad expression with warm compassionate gaze, rabbit particles floating near face subtly, smooth flowing hair texture with silk-like sheen, slender graceful build with poised gentle posture, high cheekbones, delicate straight nose, sweet melancholic expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Kaori Miyazono/Your Lie in April",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, kaori miyazono, fair soft skin with warm radiant glow, bright blue-green eyes with cheerful emotional depth, long blonde hair flowing naturally with natural volume, cheerful refined features with soft balanced contours, cheerful emotional expression with bright passionate gaze, music note particles floating near face dynamically, smooth flowing hair texture with natural movement, slender graceful build with light elegant posture, high cheekbones, delicate straight nose, sweet tragic expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Tsubaki Sawabe/Your Lie in April",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, tsubaki sawabe, fair soft skin with warm healthy glow, brown eyes with cheerful caring depth, short brown hair with natural volume styled in bob, cheerful youthful features with rounded soft contours, cheerful caring expression with bright warm gaze, baseball particles floating near face subtly, fluffy bob hair texture with natural volume, slender athletic build with graceful energetic posture, high cheekbones, small straight nose, sweet supportive expression, smooth skin with warm natural texture"
+      },
+      {
+        "name": "Kyouko Hori/Horimiya",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, kyouko hori, fair soft skin with warm gentle glow, amber eyes with shy loving depth, long brown hair flowing naturally with natural volume, shy refined features with soft balanced contours, shy loving expression with warm caring gaze, heart particles floating near face subtly, smooth flowing hair texture with natural movement, slender curvy build with graceful gentle posture, high cheekbones, delicate straight nose, sweet tsundere expression, beauty mark near eye, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Rem Ayase/Horimiya",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, rem ayase, fair soft skin with warm gentle glow, brown eyes with cheerful kind depth, long brown hair flowing naturally with natural volume, cheerful youthful features with rounded soft contours, cheerful kind expression with bright happy gaze, flower particles floating near face softly, smooth flowing hair texture with natural movement, slender petite build with graceful light posture, high cheekbones, delicate straight nose, sweet friendly expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Honoka Sawada/Horimiya",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, honoka sawada, fair soft skin with warm youthful glow, brown eyes with shy honest depth, short brown hair with natural volume styled in bob, shy youthful features with rounded soft contours, shy honest expression with bright caring gaze, book particles floating near face subtly, fluffy bob hair texture with natural volume, slender petite build with graceful gentle posture, high cheekbones, small straight nose, sweet studious expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Yuki Yoshikawa/Horimiya",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, yuki yoshikawa, fair soft skin with warm gentle glow, brown eyes with cheerful caring depth, long brown hair flowing naturally with natural volume, cheerful refined features with soft balanced contours, cheerful caring expression with bright warm gaze, heart particles floating near face softly, smooth flowing hair texture with natural movement, slender graceful build with poised gentle posture, high cheekbones, delicate straight nose, sweet supportive expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Kaguya Shinomiya/Kaguya-sama",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, kaguya shinomiya, fair luminous skin with cool elegant glow, deep red eyes with proud loving depth, long black hair flowing elegantly with natural volume, proud refined features with defined balanced contours, proud loving expression with serene tsundere gaze, heart particles floating near face subtly, smooth flowing hair texture with silk-like sheen, slender graceful build with poised regal posture, high cheekbones, delicate straight nose, dignified flustered expression, smooth skin with subtle luminescence"
+      },
+      {
+        "name": "Chika Fujiwara/Kaguya-sama",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, chika fujiwara, fair soft skin with warm radiant glow, pink-red eyes with cheerful chaotic depth, long pink hair flowing naturally with natural volume, cheerful youthful features with rounded soft contours, cheerful chaotic expression with bright playful gaze, cherry blossom particles floating near face dynamically, smooth flowing hair texture with natural movement, slender petite build with graceful energetic posture, high cheekbones, small straight nose, adorable mischievous expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Ai Hayasaka/Kaguya-sama",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, ai hayasaka, fair soft skin with warm gentle glow, gray eyes with calm devoted depth, long silver hair flowing elegantly with natural volume, calm refined features with soft balanced contours, calm devoted expression with warm focused gaze, maid particles floating near face subtly, smooth flowing hair texture with silk-like sheen, slender graceful build with poised elegant posture, high cheekbones, delicate straight nose, sweet loyal expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Miko Iino/Kaguya-sama",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, miko iino, fair soft skin with warm gentle glow, purple eyes with shy serious depth, long purple hair flowing naturally with natural volume, shy refined features with soft balanced contours, shy serious expression with bright focused gaze, rule book particles floating near face subtly, smooth flowing hair texture with natural movement, slender petite build with graceful poised posture, high cheekbones, delicate straight nose, sweet earnest expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Marin Kurogane/Sono Bisque Doll",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, marin kurogane, fair soft skin with warm radiant glow, bright blue eyes with cheerful energetic depth, long blonde hair with pink tips flowing naturally, cheerful youthful features with rounded soft contours, cheerful energetic expression with bright playful gaze, cosplay particles floating near face dynamically, smooth flowing hair texture with natural volume, slender curvy build with graceful energetic posture, high cheekbones, small upturned nose, adorable spirited expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Sajuna Inui/Sono Bisque Doll",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, sajuna inui, fair soft skin with warm gentle glow, amber eyes with shy passionate depth, short silver hair with natural volume styled practically, shy refined features with soft balanced contours, shy passionate expression with bright focused gaze, sewing particles floating near face subtly, practical short hair texture with natural movement, slender petite build with graceful gentle posture, high cheekbones, delicate straight nose, sweet devoted expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Shinju Inui/Sono Bisque Doll",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, shinju inui, fair soft skin with warm gentle glow, amber eyes with gentle caring depth, long silver hair flowing naturally with natural volume, gentle refined features with soft balanced contours, gentle caring expression with warm serene gaze, flower particles floating near face softly, smooth flowing hair texture with natural movement, slender graceful build with poised gentle posture, high cheekbones, delicate straight nose, sweet sisterly expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Anju Yuuki/Sono Bisque Doll",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, anju yuuki, fair soft skin with warm gentle glow, brown eyes with cheerful kind depth, long brown hair flowing naturally with natural volume, cheerful youthful features with rounded soft contours, cheerful kind expression with bright happy gaze, camera particles floating near face subtly, smooth flowing hair texture with natural movement, slender petite build with graceful light posture, high cheekbones, delicate straight nose, sweet friendly expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Akane Kurokawa/Oshi no Ko",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, akane kurokawa, fair soft skin with warm gentle glow, amber eyes with intense devoted depth, long brown hair flowing elegantly with natural volume, intense refined features with soft balanced contours, intense devoted expression with bright focused gaze, stage particles floating near face subtly, smooth flowing hair texture with silk-like sheen, slender graceful build with poised elegant posture, high cheekbones, delicate straight nose, sweet passionate expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Kana Arima/Oshi no Ko",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, kana arima, fair soft skin with warm radiant glow, blue-green eyes with proud tsundere depth, long blonde hair flowing naturally with natural volume, proud refined features with soft balanced contours, proud tsundere expression with bright fierce gaze, star particles floating near face dynamically, smooth flowing hair texture with natural movement, slender petite build with graceful energetic posture, high cheekbones, delicate straight nose, sweet spirited expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Ruby Hoshino/Oshi no Ko",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, ruby hoshino, fair soft skin with warm radiant glow, bright pink eyes with cheerful dreamy depth, long pink hair flowing naturally with natural volume, cheerful youthful features with rounded soft contours, cheerful dreamy expression with bright hopeful gaze, star particles floating near face dynamically, smooth flowing hair texture with natural movement, slender petite build with graceful light posture, high cheekbones, small upturned nose, adorable idol expression, star eye highlights, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Ai Hoshino/Oshi no Ko",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, ai hoshino, fair luminous skin with warm radiant glow, bright rainbow eyes with gentle mysterious depth, long blonde hair flowing elegantly with natural volume, gentle refined features with soft balanced contours, gentle mysterious expression with serene loving gaze, star particles floating near face dynamically, smooth flowing hair texture with silk-like sheen, slender graceful build with poised idol posture, high cheekbones, delicate straight nose, sweet enigmatic expression, star eye highlights, smooth skin with radiant luminescence"
+      },
+      {
+        "name": "Mem-Cho/Oshi no Ko",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, mem cho, fair soft skin with warm gentle glow, amber eyes with clever caring depth, long brown hair flowing naturally with natural volume, clever refined features with soft balanced contours, clever caring expression with bright warm gaze, social media particles floating near face subtly, smooth flowing hair texture with natural movement, slender petite build with graceful energetic posture, high cheekbones, delicate straight nose, sweet supportive expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Yor Forger/Spy x Family",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, yor forger, fair soft skin with warm gentle glow, red eyes with shy fierce depth, long black hair flowing elegantly with natural volume, shy refined features with soft balanced contours, shy fierce expression with warm caring gaze, thorn particles floating near face subtly, smooth flowing hair texture with silk-like sheen, slender graceful build with poised elegant posture, high cheekbones, delicate straight nose, sweet deadly expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Anya Forger/Spy x Family",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, anya forger, fair soft skin with warm youthful glow, bright green eyes with cheerful innocent depth, short pink hair with natural volume styled in twin horns, cheerful youthful features with rounded soft contours, cheerful innocent expression with bright happy gaze, spy particles floating near face dynamically, fluffy short hair texture with natural volume, small petite build with light energetic posture, high cheekbones, small upturned nose, adorable curious expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Fiona Frost/Spy x Family",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, fiona frost, fair skin with cool clear tone, blue-gray eyes with calm intense depth, long blonde hair flowing elegantly with natural volume, calm refined features with defined sharp contours, calm intense expression with serene focused gaze, ice particles floating near face subtly, smooth flowing hair texture with silk-like sheen, slender athletic build with graceful poised posture, high cheekbones, defined jawline, resolute professional expression, smooth skin with subtle luminescence"
+      },
+      {
+        "name": "Becky Blackbell/Spy x Family",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, becky blackbell, fair soft skin with warm radiant glow, brown eyes with cheerful confident depth, short black hair with natural volume styled in bob, cheerful youthful features with rounded soft contours, cheerful confident expression with bright playful gaze, luxury particles floating near face subtly, fluffy bob hair texture with natural volume, small petite build with graceful energetic posture, high cheekbones, small straight nose, adorable spoiled expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Marin/My Dress-Up Darling",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, marin kitagawa, fair soft skin with warm radiant glow, bright blue eyes with cheerful energetic depth, long blonde hair with pink tips flowing naturally, cheerful youthful features with rounded soft contours, cheerful energetic expression with bright playful gaze, heart particles floating near face dynamically, smooth flowing hair texture with natural volume, slender curvy build with graceful energetic posture, high cheekbones, small upturned nose, adorable spirited expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Sajuna/My Dress-Up Darling",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, sajuna inui, fair soft skin with warm gentle glow, amber eyes with shy passionate depth, short silver hair with natural volume styled practically, shy refined features with soft balanced contours, shy passionate expression with bright focused gaze, sewing particles floating near face subtly, practical short hair texture with natural movement, slender petite build with graceful gentle posture, high cheekbones, delicate straight nose, sweet devoted expression, smooth skin with soft luminescence"
+      },
+      {
+        "name": "Akane/My Dress-Up Darling",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, 1girl, solo, akane kurokawa, fair soft skin with warm gentle glow, amber eyes with intense devoted depth, long brown hair flowing elegantly with natural volume, intense refined features with soft balanced contours, intense devoted expression with bright focused gaze, stage particles floating near face subtly, smooth flowing hair texture with silk-like sheen, slender graceful build with poised elegant posture, high cheekbones, delicate straight nose, sweet passionate expression, smooth skin with soft luminescence"
+      }
+    ]
+  }
+}

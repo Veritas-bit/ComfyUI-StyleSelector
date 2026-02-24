@@ -1,0 +1,46 @@
+{
+  "categories": {
+    "Realism": [
+      {
+        "name": "Raw DSLR",
+        "prompt": "photorealistic dslr photography, canon eos 50mm f/1.8 lens, sharp focus on subject, detailed skin pores and natural textures, realistic natural daylight, subtle film grain, cinematic color grading neutral, 8k resolution"
+      },
+      {
+        "name": "Hyperreal Portrait",
+        "prompt": "hyperrealistic portrait photography, lifelike skin detail with pores and fine hairs, soft diffused studio lighting, realistic shadow falloff, professional color calibration, shallow depth of field bokeh, 8k hdr dynamic range"
+      },
+      {
+        "name": "Candid Documentary",
+        "prompt": "raw candid documentary style, natural unposed moment, available daylight lighting, slight lens flare organic, realistic fabric and skin textures, high contrast subtle, no filter aesthetic, authentic mood"
+      },
+      {
+        "name": "Professional Studio",
+        "prompt": "professional studio photography, controlled three-point lighting setup, sharp focus on subject, detailed skin and hair texture, high dynamic range capture, clean background, 8k ultra-sharp resolution"
+      },
+      {
+        "name": "Natural Overcast",
+        "prompt": "natural overcast photography, soft diffused daylight, subtle film grain texture, realistic fabric and skin rendering, documentary color palette muted, even lighting no harsh shadows, authentic atmospheric mood"
+      },
+      {
+        "name": "Cinematic Film",
+        "prompt": "cinematic photorealism, dramatic rim light separation, detailed texture rendering, shallow depth of field, movie-style color grading teal-orange, subtle lens flares, 8k hyperdetailed, filmic atmosphere"
+      },
+      {
+        "name": "Street Photography",
+        "prompt": "street photography realism, candid urban moment, natural mixed lighting, slight motion blur dynamic, authentic texture details, documentary composition, high resolution capture, gritty atmospheric vibe"
+      },
+      {
+        "name": "Macro Detail",
+        "prompt": "macro photography realism, extreme close-up detail focus, visible pores and individual hair strands, soft background bokeh, ultra-sharp subject focus, lifelike texture rendering, shallow depth of field"
+      },
+      {
+        "name": "Golden Hour",
+        "prompt": "golden hour photography, warm sunset directional lighting, long dramatic shadows, glowing skin highlights, cinematic warmth color grade, detailed environment context, soft atmospheric haze, romantic mood"
+      },
+      {
+        "name": "Moody Low Light",
+        "prompt": "moody low light photography, dramatic high-contrast shadows, subtle highlight detail preservation, film noir aesthetic influence, high contrast monochrome-leaning, ultra-detailed texture in shadows, mysterious atmospheric mood"
+      }
+    ]
+  }
+}

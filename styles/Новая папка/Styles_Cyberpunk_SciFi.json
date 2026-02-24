@@ -1,0 +1,46 @@
+{
+  "categories": {
+    "Cyberpunk / Sci-Fi": [
+      {
+        "name": "Neon Cyberpunk",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, neon cyberpunk style, rainy night city, holographic ads, reflective puddles, pink-blue neon glow, in the style of blade runner 2049 and cyberpunk 2077, high contrast, atmospheric fog"
+      },
+      {
+        "name": "Retro-Futurism",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, retro-futurism sci-fi, 80s synthwave aesthetic, vaporwave colors, chrome surfaces, grid lines, in the style of stranger things and drive, magenta-cyan palette"
+      },
+      {
+        "name": "High-Tech Low-Life",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, high-tech low-life cyberpunk, crowded slums, flying cars, augmented reality overlays, in the style of akira and ghost in the shell, gritty urban decay"
+      },
+      {
+        "name": "Space Opera",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, space opera sci-fi, massive starships, nebulae backgrounds, dramatic lens flares, in the style of star wars and guardians of the galaxy, epic cinematic scale"
+      },
+      {
+        "name": "Dystopian Future",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, dystopian sci-fi, ruined megacities, oppressive surveillance, dark muted tones, in the style of children of men and elysium, gritty realism"
+      },
+      {
+        "name": "Solarpunk",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, solarpunk sci-fi, lush green cities, solar panels, utopian eco-tech, in the style of nausicaä and studio ghibli futurism, warm optimistic colors"
+      },
+      {
+        "name": "Biomechanical",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, biomechanical sci-fi, h.r. giger style, organic machinery, alien fusion, dark metallic textures, eerie atmosphere"
+      },
+      {
+        "name": "Post-Apocalyptic Sci-Fi",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, post-apocalyptic sci-fi, wasteland tech, rusted robots, dusty orange tones, in the style of mad max fury road and fallout"
+      },
+      {
+        "name": "Hard Sci-Fi",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, hard sci-fi realism, accurate spacecraft, scientific detail, cold metallic lighting, in the style of the martian and interstellar"
+      },
+      {
+        "name": "Neon Noir",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, neon noir cyberpunk, rainy streets, detective aesthetic, dramatic shadows, pink-purple neon, in the style of cyberpunk edgerunners"
+      }
+    ]
+  }
+}

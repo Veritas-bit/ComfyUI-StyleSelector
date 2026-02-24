@@ -1,0 +1,46 @@
+{
+  "categories": {
+    "CGI": [
+      {
+        "name": "Unreal Engine 5",
+        "prompt": "cinematic cgi render, unreal engine 5, octane render engine, highly detailed 3d model, photorealistic cgi, dramatic cinematic lighting, depth of field bokeh, volumetric fog and god rays, vfx movie still aesthetic, ultra detailed 8k hdr"
+      },
+      {
+        "name": "Octane High Poly",
+        "prompt": "octane render style, high poly detailed model, realistic pbr materials, subsurface scattering skin, global illumination, cinematic composition framing, unreal engine render quality, sharp focus subject, epic scale environment, 8k resolution"
+      },
+      {
+        "name": "Blender Octane",
+        "prompt": "blender octane cgi, photorealistic 3d render, dynamic three-point lighting setup, caustics and reflections, movie vfx aesthetic, ultra realistic texture rendering, high dynamic range, masterpiece render quality"
+      },
+      {
+        "name": "KeyShot Product",
+        "prompt": "keyshot product render style, studio lighting setup, reflective metallic surfaces, sharp product focus, clean white seamless background, ultra detailed material shaders, professional cgi aesthetic, 8k sharp resolution"
+      },
+      {
+        "name": "VFX Blockbuster",
+        "prompt": "vfx blockbuster style, cinematic particle effects, dramatic low-angle camera framing, industrial light & magic aesthetic, high-budget cgi polish, atmospheric haze, dynamic motion blur subtle"
+      },
+      {
+        "name": "Game Render UE5",
+        "prompt": "unreal engine 5 game render, lush environment rendering, nanite micro-geometry detail, lumen real-time global illumination, cinematic camera framing, character focus with background bokeh, ultra-detailed world building"
+      },
+      {
+        "name": "Sci-Fi CGI",
+        "prompt": "sci-fi cgi render, futuristic architecture design, neon holographic elements, atmospheric volumetric fog, blade runner 2049 lighting aesthetic, cyan-magenta color grade, cyberpunk mood, high contrast rim lighting"
+      },
+      {
+        "name": "Fantasy CGI",
+        "prompt": "fantasy cgi render, magical particle effects, glowing rune details, epic landscape composition, lord of the rings vfx aesthetic, volumetric light beams through mist, golden hour warmth, ethereal atmosphere"
+      },
+      {
+        "name": "Character CGI",
+        "prompt": "detailed character cgi render, realistic skin shaders with subsurface scattering, expressive facial micro-details, studio portrait lighting setup, soft key light with fill and rim accent, 8k ultra-detailed texture"
+      },
+      {
+        "name": "Abstract CGI",
+        "prompt": "abstract cgi art, geometric form composition, neon glow accents, fluid simulation elements, beeple digital art aesthetic, futuristic minimalist design, high contrast color blocking, clean vector-like edges"
+      }
+    ]
+  }
+}

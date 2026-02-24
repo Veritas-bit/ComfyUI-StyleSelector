@@ -1,0 +1,12 @@
+{
+  "name": "ComfyUI-StyleSelector",
+  "version": "1.0.0",
+  "author": "Veritas",
+  "description": "Style selector with dynamic dropdowns",
+  "nodes": [
+    "style_selector.py"
+  ],
+  "scripts": [
+    "js/style_selector.js"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "categories": {
+    "Hentai": [
+      {
+        "name": "Fantasy Elf Sensual",
+        "prompt": "fantasy elf aesthetic, ethereal bioluminescent forest atmosphere, soft moonlight filtering through ancient trees, glowing magical particle effects, delicate pointed ears, porcelain skin with subtle luminescence, flowing silver hair with floral accents, romantic intimate mood, painterly fantasy art style"
+      },
+      {
+        "name": "Dark Succubus Gothic",
+        "prompt": "dark succubus fantasy, gothic cathedral ruins atmosphere, crimson moonlight through stained glass, shadowy wing silhouettes, pale skin with subtle horn details, smoky eyeshadow aesthetic, flowing dark hair with crimson accents, seductive mysterious mood, dramatic chiaroscuro lighting"
+      },
+      {
+        "name": "Celestial Angel Divine",
+        "prompt": "celestial angel fantasy, heavenly cloud realm atmosphere, soft golden divine lighting, ethereal feather wing details, luminous skin with subtle glow, flowing platinum hair with halo accent, pure romantic intimate mood, renaissance painting aesthetic influence"
+      },
+      {
+        "name": "Dragon Shifter Primal",
+        "prompt": "dragon shifter fantasy, volcanic mountain lair atmosphere, warm ember glow lighting, subtle scale texture on skin, glowing reptilian eye details, wild flowing hair with horn accents, primal passionate intimate mood, epic fantasy art style"
+      },
+      {
+        "name": "Fae Forest Enchanted",
+        "prompt": "fae forest fantasy, enchanted glade atmosphere, soft bioluminescent flora glow, delicate butterfly wing details, dewdrop skin texture, flowing pastel hair with flower accents, whimsical romantic intimate mood, storybook illustration aesthetic"
+      },
+      {
+        "name": "Necromancer Dark Ritual",
+        "prompt": "necromancer fantasy, ancient crypt atmosphere, flickering candlelight with purple accents, subtle rune glow on skin, pale gothic aesthetic, flowing black hair with bone accents, intense mysterious intimate mood, dark fantasy art style"
+      },
+      {
+        "name": "Mermaid Ocean Mystical",
+        "prompt": "mermaid fantasy, underwater grotto atmosphere, soft aqueous light filtering through water, subtle scale texture on skin, flowing wet hair with seashell accents, luminous eyes with ocean depth, sensual aquatic intimate mood, dreamy painterly aesthetic"
+      },
+      {
+        "name": "Demoness Infernal Passion",
+        "prompt": "demoness fantasy, infernal realm atmosphere, dramatic crimson-orange lighting, subtle horn and tail details, warm glowing skin texture, flowing dark hair with flame accents, intense passionate intimate mood, epic dark fantasy art style"
+      },
+      {
+        "name": "Spirit Medium Ethereal",
+        "prompt": "spirit medium fantasy, ethereal plane atmosphere, soft translucent lighting effects, subtle ghostly aura details, pale luminous skin, flowing semi-transparent hair, gentle mystical intimate mood, watercolor fantasy illustration aesthetic"
+      },
+      {
+        "name": "Warrior Queen Epic",
+        "prompt": "warrior queen fantasy, battlefield aftermath atmosphere, dramatic sunset lighting, subtle armor details on skin, flowing wind-swept hair with crown accent, strong confident intimate mood, heroic fantasy painting aesthetic"
+      }
+    ]
+  }
+}

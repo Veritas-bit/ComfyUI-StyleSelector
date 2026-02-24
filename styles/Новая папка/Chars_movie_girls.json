@@ -1,0 +1,366 @@
+{
+  "categories": {
+    "Movie_girls": [
+      {
+        "name": "adolescent/Ana de Armas",
+        "prompt": "NSFW, child girl resembling Ana de Armas, short dark brown hair, large round hazel eyes with long lashes, extremely petite childish slim build with round face, fair olive skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Ana de Armas",
+        "prompt": "NSFW, teen girl resembling Ana de Armas, medium dark brown hair, large round hazel eyes with long lashes, slim delicate build with slight curves and small breasts, fair olive skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Ana de Armas",
+        "prompt": "NSFW, young girl resembling Ana de Armas, long dark brown hair, large sharp hazel eyes with long lashes, slim curvy feminine build with medium breasts and hips, fair olive skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Angelina Jolie",
+        "prompt": "NSFW, child girl resembling Angelina Jolie, long dark hair, large round green eyes with long lashes, petite childish slim build with round face, fair pale skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Angelina Jolie",
+        "prompt": "NSFW, teen girl resembling Angelina Jolie, long dark hair, large round green eyes with long lashes, slim athletic build with slight curves and small breasts, fair pale skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Angelina Jolie",
+        "prompt": "NSFW, young girl resembling Angelina Jolie, long dark hair with full lips, large sharp green eyes with long lashes, tall slim curvy feminine build with medium breasts and hips, fair pale skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Bonnie Wright",
+        "prompt": "NSFW, child girl resembling Bonnie Wright as Ginny Weasley, medium red hair, large round brown eyes with long lashes, petite childish slim build with round face, fair skin with freckles, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Bonnie Wright",
+        "prompt": "NSFW, teen girl resembling Bonnie Wright as Ginny Weasley, long red hair, large round brown eyes with long lashes, slim athletic build with slight curves and small breasts, fair skin with light freckles, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Bonnie Wright",
+        "prompt": "NSFW, young girl resembling Bonnie Wright as Ginny Weasley, long red hair, large sharp brown eyes with long lashes, slim athletic curvy feminine build with medium breasts and hips, fair skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Elisha Cuthbert",
+        "prompt": "NSFW, child girl resembling Elisha Cuthbert, long blonde hair, large round blue eyes with long lashes, petite childish slim build with round face, fair pale skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Elisha Cuthbert",
+        "prompt": "NSFW, teen girl resembling Elisha Cuthbert, long blonde hair, large round blue eyes with long lashes, slim curvy build with slight curves and small breasts, fair pale skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Elisha Cuthbert",
+        "prompt": "NSFW, young girl resembling Elisha Cuthbert, long blonde hair, large sharp blue eyes with long lashes, slim curvy feminine build with medium breasts and hips, fair pale skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Emma Watson",
+        "prompt": "NSFW, child girl resembling Emma Watson as Hermione Granger, short bushy brown hair, large round brown eyes with long lashes, petite childish slim build with round face, fair pale skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Emma Watson",
+        "prompt": "NSFW, teen girl resembling Emma Watson as Hermione Granger, medium bushy brown hair, large round brown eyes with long lashes, slim delicate build with slight curves and small breasts, fair pale skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Emma Watson",
+        "prompt": "NSFW, young girl resembling Emma Watson as Hermione Granger, long silky brown hair, large sharp brown eyes with long lashes, slim elegant curvy feminine build with medium breasts and hips, fair pale skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Florence Pugh",
+        "prompt": "NSFW, child girl resembling Florence Pugh, short blonde hair, large round blue eyes with long lashes, petite childish slim build with round face, fair skin with light freckles, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Florence Pugh",
+        "prompt": "NSFW, teen girl resembling Florence Pugh, medium blonde hair, large round blue eyes with long lashes, slim athletic build with slight curves and small breasts, fair skin with light freckles, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Florence Pugh",
+        "prompt": "NSFW, young girl resembling Florence Pugh, long blonde hair, large sharp blue eyes with long lashes, athletic curvy feminine build with medium breasts and hips, fair skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Gal Gadot",
+        "prompt": "NSFW, child girl resembling Gal Gadot, long dark brown hair, large round brown eyes with long lashes, petite childish slim build with round face, fair olive skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Gal Gadot",
+        "prompt": "NSFW, teen girl resembling Gal Gadot, long dark brown hair, large round brown eyes with long lashes, tall slim athletic build with slight curves and small breasts, fair olive skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Gal Gadot",
+        "prompt": "NSFW, young girl resembling Gal Gadot, long dark brown hair, large sharp brown eyes with long lashes, tall slim athletic curvy feminine build with medium breasts and hips, fair olive skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Han So-hee",
+        "prompt": "NSFW, child girl resembling Han So-hee, long black hair, large round dark brown eyes with long lashes, petite childish slim build with round face, fair pale skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Han So-hee",
+        "prompt": "NSFW, teen girl resembling Han So-hee, long black hair, large round dark brown eyes with long lashes, slim delicate build with slight curves and small breasts, fair pale skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Han So-hee",
+        "prompt": "NSFW, young girl resembling Han So-hee, long black hair, large sharp dark brown eyes with long lashes, slim curvy feminine build with medium breasts and hips, fair pale skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Jennifer Lawrence",
+        "prompt": "NSFW, child girl resembling Jennifer Lawrence, medium blonde hair, large round blue eyes with long lashes, petite childish slim build with round face, fair pale skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Jennifer Lawrence",
+        "prompt": "NSFW, teen girl resembling Jennifer Lawrence, medium blonde hair, large round blue eyes with long lashes, slim athletic build with slight curves and small breasts, fair pale skin with light freckles, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Jennifer Lawrence",
+        "prompt": "NSFW, young girl resembling Jennifer Lawrence, medium blonde hair, large sharp blue eyes with long lashes, slim athletic curvy feminine build with medium breasts and hips, fair pale skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Jessica Alba",
+        "prompt": "NSFW, child girl resembling Jessica Alba, long dark brown hair, large round brown eyes with long lashes, petite childish slim build with round face, fair olive skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Jessica Alba",
+        "prompt": "NSFW, teen girl resembling Jessica Alba, long dark brown hair, large round brown eyes with long lashes, slim athletic build with slight curves and small breasts, fair olive skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Jessica Alba",
+        "prompt": "NSFW, young girl resembling Jessica Alba, long dark brown hair, large sharp brown eyes with long lashes, slim athletic curvy feminine build with medium breasts and hips, fair olive skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Keira Knightley",
+        "prompt": "NSFW, child girl resembling Keira Knightley, long dark brown hair, large round brown eyes with long lashes, petite childish slim build with round face, fair pale skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Keira Knightley",
+        "prompt": "NSFW, teen girl resembling Keira Knightley, long dark brown hair, large round brown eyes with long lashes, slim delicate build with slight curves and small breasts, fair pale skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Keira Knightley",
+        "prompt": "NSFW, young girl resembling Keira Knightley, long dark brown hair, large sharp brown eyes with long lashes, slim delicate curvy feminine build with medium breasts and hips, fair pale skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Kim Ji-won",
+        "prompt": "NSFW, child girl resembling Kim Ji-won, long black hair, large round dark brown eyes with long lashes, petite childish slim build with round face, fair pale skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Kim Ji-won",
+        "prompt": "NSFW, teen girl resembling Kim Ji-won, long black hair, large round dark brown eyes with long lashes, slim delicate build with slight curves and small breasts, fair pale skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Kim Ji-won",
+        "prompt": "NSFW, young girl resembling Kim Ji-won, long black hair, large sharp dark brown eyes with long lashes, slim curvy feminine build with medium breasts and hips, fair pale skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Kirsten Dunst",
+        "prompt": "NSFW, child girl resembling Kirsten Dunst, medium blonde hair, large round blue eyes with long lashes, petite childish slim build with round face, fair pale skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Kirsten Dunst",
+        "prompt": "NSFW, teen girl resembling Kirsten Dunst, medium blonde hair, large round blue eyes with long lashes, slim delicate build with slight curves and small breasts, fair pale skin with light freckles, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Kirsten Dunst",
+        "prompt": "NSFW, young girl resembling Kirsten Dunst, medium blonde hair, large sharp blue eyes with long lashes, slim delicate curvy feminine build with medium breasts and hips, fair pale skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Lilah Pate",
+        "prompt": "NSFW, child girl resembling Lilah Pate, short blonde hair, large round blue eyes with long lashes, petite childish slim build with round face, fair pale skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Lilah Pate",
+        "prompt": "NSFW, teen girl resembling Lilah Pate, medium blonde hair, large round blue eyes with long lashes, slim delicate build with slight curves and small breasts, fair pale skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Lilah Pate",
+        "prompt": "NSFW, young girl resembling Lilah Pate, long blonde hair, large sharp blue eyes with long lashes, slim curvy feminine build with medium breasts and hips, fair pale skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Mackenzie Ziegler",
+        "prompt": "NSFW, child girl resembling Mackenzie Ziegler, long blonde hair, large round blue eyes with long lashes, petite childish slim build with round face, fair pale skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Mackenzie Ziegler",
+        "prompt": "NSFW, teen girl resembling Mackenzie Ziegler, long blonde hair, large round blue eyes with long lashes, slim dancer build with slight curves and small breasts, fair pale skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Mackenzie Ziegler",
+        "prompt": "NSFW, young girl resembling Mackenzie Ziegler, long blonde hair, large sharp blue eyes with long lashes, slim dancer curvy feminine build with medium breasts and hips, fair pale skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Margot Robbie",
+        "prompt": "NSFW, child girl resembling Margot Robbie, medium blonde hair, large round blue eyes with long lashes, petite childish slim build with round face, fair pale skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Margot Robbie",
+        "prompt": "NSFW, teen girl resembling Margot Robbie, medium blonde hair, large round blue eyes with long lashes, slim athletic build with slight curves and small breasts, fair pale skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Margot Robbie",
+        "prompt": "NSFW, young girl resembling Margot Robbie, long blonde hair, large sharp blue eyes with long lashes, slim athletic curvy feminine build with large breasts and hips, fair pale skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Megan Fox",
+        "prompt": "NSFW, child girl resembling Megan Fox, long dark brown hair, large round blue eyes with long lashes, petite childish slim build with round face, fair olive skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Megan Fox",
+        "prompt": "NSFW, teen girl resembling Megan Fox, long dark brown hair, large round blue eyes with long lashes, slim curvy build with slight curves and small breasts, fair olive skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Megan Fox",
+        "prompt": "NSFW, young girl resembling Megan Fox, long dark brown hair, large sharp blue eyes with long lashes, slim curvy feminine build with large breasts and hips, fair olive skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Milla Jovovich",
+        "prompt": "NSFW, child girl resembling Milla Jovovich as Alice, short dark brown hair, large round blue eyes with long lashes, petite childish slim build with round face, fair pale skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Milla Jovovich",
+        "prompt": "NSFW, teen girl resembling Milla Jovovich as Alice, short dark brown hair, large round blue eyes with long lashes, slim athletic build with slight curves and small breasts, fair pale skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Milla Jovovich",
+        "prompt": "NSFW, young girl resembling Milla Jovovich as Alice, short dark brown hair, large sharp blue eyes with long lashes, slim athletic curvy feminine build with medium breasts and hips, fair pale skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Minnie Mills",
+        "prompt": "NSFW, child girl resembling Minnie Mills, long blonde hair, large round blue eyes with long lashes, petite childish slim build with round face, fair pale skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Minnie Mills",
+        "prompt": "NSFW, teen girl resembling Minnie Mills, long blonde hair, large round blue eyes with long lashes, slim delicate build with slight curves and small breasts, fair pale skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Minnie Mills",
+        "prompt": "NSFW, young girl resembling Minnie Mills, long blonde hair, large sharp blue eyes with long lashes, slim delicate curvy feminine build with medium breasts and hips, fair pale skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Park Min-young",
+        "prompt": "NSFW, child girl resembling Park Min-young, long black hair, large round dark brown eyes with long lashes, petite childish slim build with round face, fair pale skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Park Min-young",
+        "prompt": "NSFW, teen girl resembling Park Min-young, long black hair, large round dark brown eyes with long lashes, slim delicate build with slight curves and small breasts, fair pale skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Park Min-young",
+        "prompt": "NSFW, young girl resembling Park Min-young, long black hair, large sharp dark brown eyes with long lashes, slim curvy feminine build with medium breasts and hips, fair pale skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Penélope Cruz",
+        "prompt": "NSFW, child girl resembling Penélope Cruz, long dark brown hair, large round brown eyes with long lashes, petite childish slim build with round face, fair olive skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Penélope Cruz",
+        "prompt": "NSFW, teen girl resembling Penélope Cruz, long dark brown hair, large round brown eyes with long lashes, slim curvy build with slight curves and small breasts, fair olive skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Penélope Cruz",
+        "prompt": "NSFW, young girl resembling Penélope Cruz, long dark brown hair, large sharp brown eyes with long lashes, slim curvy feminine build with large breasts and hips, fair olive skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Rachel Weisz",
+        "prompt": "NSFW, child girl resembling Rachel Weisz, medium dark brown hair, large round brown eyes with long lashes, petite childish slim build with round face, fair pale skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Rachel Weisz",
+        "prompt": "NSFW, teen girl resembling Rachel Weisz, medium dark brown hair, large round brown eyes with long lashes, slim athletic build with slight curves and small breasts, fair pale skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Rachel Weisz",
+        "prompt": "NSFW, young girl resembling Rachel Weisz, medium dark brown hair, large sharp brown eyes with long lashes, slim athletic curvy feminine build with medium breasts and hips, fair pale skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Salma Hayek",
+        "prompt": "NSFW, child girl resembling Salma Hayek, long dark brown hair, large round brown eyes with long lashes, petite childish slim build with round face, fair olive skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Salma Hayek",
+        "prompt": "NSFW, teen girl resembling Salma Hayek, long dark brown hair, large round brown eyes with long lashes, slim curvy build with slight curves and small breasts, fair olive skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Salma Hayek",
+        "prompt": "NSFW, young girl resembling Salma Hayek, long dark brown hair, large sharp brown eyes with long lashes, slim curvy feminine build with large breasts and hips, fair olive skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Scarlett Johansson",
+        "prompt": "NSFW, child girl resembling Scarlett Johansson, short blonde hair, large round green eyes with long lashes, petite childish slim build with round face, fair pale skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Scarlett Johansson",
+        "prompt": "NSFW, teen girl resembling Scarlett Johansson, medium blonde hair, large round green eyes with long lashes, slim curvy build with slight curves and small breasts, fair pale skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Scarlett Johansson",
+        "prompt": "NSFW, young girl resembling Scarlett Johansson, long blonde hair, large sharp green eyes with long lashes, slim curvy feminine build with large breasts and hips, fair pale skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Song Hye-kyo",
+        "prompt": "NSFW, child girl resembling Song Hye-kyo, long black hair, large round dark brown eyes with long lashes, petite childish slim build with round face, fair pale skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Song Hye-kyo",
+        "prompt": "NSFW, teen girl resembling Song Hye-kyo, long black hair, large round dark brown eyes with long lashes, slim delicate build with slight curves and small breasts, fair pale skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Song Hye-kyo",
+        "prompt": "NSFW, young girl resembling Song Hye-kyo, long black hair, large sharp dark brown eyes with long lashes, slim curvy feminine build with medium breasts and hips, fair pale skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Suzy",
+        "prompt": "NSFW, child girl resembling Suzy, long black hair, large round dark brown eyes with long lashes, petite childish slim build with round face, fair pale skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Suzy",
+        "prompt": "NSFW, teen girl resembling Suzy, long black hair, large round dark brown eyes with long lashes, slim delicate build with slight curves and small breasts, fair pale skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Suzy",
+        "prompt": "NSFW, young girl resembling Suzy, long black hair, large sharp dark brown eyes with long lashes, slim curvy feminine build with medium breasts and hips, fair pale skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Sydney Sweeney",
+        "prompt": "NSFW, child girl resembling Sydney Sweeney, long blonde hair, large round blue eyes with long lashes, petite childish slim build with round face, fair pale skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Sydney Sweeney",
+        "prompt": "NSFW, teen girl resembling Sydney Sweeney, long blonde hair, large round blue eyes with long lashes, slim curvy build with slight curves and small breasts, fair pale skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Sydney Sweeney",
+        "prompt": "NSFW, young girl resembling Sydney Sweeney, long blonde hair, large sharp blue eyes with long lashes, slim curvy feminine build with large breasts and hips, fair pale skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Zendaya",
+        "prompt": "NSFW, child girl resembling Zendaya, long dark hair, large round brown eyes with long lashes, petite childish slim build with round face, fair skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Zendaya",
+        "prompt": "NSFW, teen girl resembling Zendaya, long dark hair, large round brown eyes with long lashes, tall slim athletic build with slight curves and small breasts, fair skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Zendaya",
+        "prompt": "NSFW, young girl resembling Zendaya, long dark hair, large sharp brown eyes with long lashes, tall slim athletic curvy feminine build with medium breasts and hips, fair skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Zoë Kravitz",
+        "prompt": "NSFW, child girl resembling Zoë Kravitz, long dark hair, large round brown eyes with long lashes, petite childish slim build with round face, fair skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Zoë Kravitz",
+        "prompt": "NSFW, teen girl resembling Zoë Kravitz, long dark hair, large round brown eyes with long lashes, slim athletic build with slight curves and small breasts, fair skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Zoë Kravitz",
+        "prompt": "NSFW, young girl resembling Zoë Kravitz, long dark hair, large sharp brown eyes with long lashes, slim athletic curvy feminine build with medium breasts and hips, fair skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "adolescent/Zoe Saldaña",
+        "prompt": "NSFW, child girl resembling Zoe Saldaña, long dark hair, large round brown eyes with long lashes, petite childish slim build with round face, fair olive skin with soft blush, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "teen/Zoe Saldaña",
+        "prompt": "NSFW, teen girl resembling Zoe Saldaña, long dark hair, large round brown eyes with long lashes, slim athletic build with slight curves and small breasts, fair olive skin with light sheen, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+        "name": "young/Zoe Saldaña",
+        "prompt": "NSFW, young girl resembling Zoe Saldaña, long dark hair, large sharp brown eyes with long lashes, slim athletic curvy feminine build with medium breasts and hips, fair olive skin with subtle glow, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      }
+    ]
+  }
+}

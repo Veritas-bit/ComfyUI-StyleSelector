@@ -1,0 +1,46 @@
+{
+  "categories": {
+    "Fantasy": [
+      {
+        "name": "Epic Greg Rutkowski",
+        "prompt": "epic fantasy painterly style, intricate magical atmosphere, volumetric god rays through mist, mystical ambient glow, detailed fantasy illustration technique, greg rutkowski alphonse mucha frank frazetta influence, rich vibrant color palette, dramatic fantasy composition"
+      },
+      {
+        "name": "Dark Fantasy",
+        "prompt": "dark fantasy aesthetic, intricate atmospheric depth, ethereal volumetric lighting, ancient ruins with magical elements, concept art style rendering, greg rutkowski james gurney influence, hyper-detailed texture work, cinematic moody composition"
+      },
+      {
+        "name": "Whimsical Mucha",
+        "prompt": "whimsical fantasy illustration, soft magical ambient glow, detailed mythical creature elements, painterly brushstroke texture, alphonse mucha brian froud influence, enchanting pastel color palette, intricate decorative patterns, masterpiece fantasy art composition"
+      },
+      {
+        "name": "High Fantasy",
+        "prompt": "high fantasy style, majestic castle architecture, glowing magical rune details, ethereal mist atmosphere, detailed armor and weapon design, frank frazetta john howe influence, epic scale composition, dramatic directional lighting"
+      },
+      {
+        "name": "Mystical Forest",
+        "prompt": "mystical forest fantasy, glowing bioluminescent flora, ancient twisted tree details, floating fairy light particles, soft ambient bioluminescence, studio ghibli brian froud fantasy influence, dreamy atmospheric depth, magical color palette"
+      },
+      {
+        "name": "Steampunk Fantasy",
+        "prompt": "steampunk fantasy aesthetic, brass gear machinery details, airship silhouette elements, victorian magical technology, intricate mechanical design texture, jakub rozalski benjamin lacombe influence, warm copper-bronze color palette, adventurous composition"
+      },
+      {
+        "name": "Celtic Myth",
+        "prompt": "celtic fantasy style, intricate knotwork pattern details, druidic rune symbols, misty moorland atmosphere, ancient standing stone elements, john duncan alan lee influence, emerald-green forest palette, mystical atmospheric composition"
+      },
+      {
+        "name": "Eldritch Fantasy",
+        "prompt": "eldritch fantasy aesthetic, cosmic horror design elements, impossible geometry architecture, tentacle motif details, dark purple-crimson glow accents, h.r. giger zdzisław beksinski fantasy influence, surreal composition, unsettling atmospheric mood"
+      },
+      {
+        "name": "Heroic Fantasy",
+        "prompt": "heroic fantasy style, muscular warrior anatomy details, glowing magical weapon effects, dynamic battle composition poses, boris vallejo julie bell influence, vibrant heroic color palette, dramatic action lighting, epic scale framing"
+      },
+      {
+        "name": "Enchanted Fairy Tale",
+        "prompt": "enchanted fairy tale fantasy, sparkling magical particle effects, delicate fairy wing details, soft pastel ambient glow, arthur rackham kay nielsen illustration influence, dreamy whimsical composition, gentle atmospheric depth, storybook aesthetic"
+      }
+    ]
+  }
+}

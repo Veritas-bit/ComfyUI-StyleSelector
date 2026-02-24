@@ -1,0 +1,46 @@
+{
+  "categories": {
+    "SciFi": [
+      {
+        "name": "Neon Cyberpunk",
+        "prompt": "neon cyberpunk aesthetic, rainy night urban environment, holographic advertisement reflections, wet pavement mirror effect, pink-blue-cyan neon glow, blade runner 2049 lighting, high contrast chiaroscuro, atmospheric fog volumetric"
+      },
+      {
+        "name": "Retro-Futurism",
+        "prompt": "retro-futurism sci-fi, 1980s synthwave aesthetic, vaporwave color palette magenta-cyan, chrome reflective surfaces, grid line perspective, stranger things neon glow, soft bloom lighting, nostalgic futuristic mood"
+      },
+      {
+        "name": "High-Tech Low-Life",
+        "prompt": "high-tech low-life cyberpunk, crowded dystopian slums, flying vehicle silhouettes, augmented reality hud overlays, akira ghost in the shell aesthetic, gritty urban decay texture, dramatic rim lighting, desaturated base with neon accents"
+      },
+      {
+        "name": "Space Opera",
+        "prompt": "space opera sci-fi, massive starship scale, nebulae background with star fields, dramatic lens flare accents, star wars guardians of the galaxy aesthetic, epic cinematic composition, warm-cool color contrast, volumetric space dust"
+      },
+      {
+        "name": "Dystopian Future",
+        "prompt": "dystopian sci-fi aesthetic, ruined megacity architecture, oppressive surveillance drone silhouettes, muted gray-brown color palette, children of men elysium realism, gritty documentary lighting, high contrast shadows, bleak atmospheric mood"
+      },
+      {
+        "name": "Solarpunk",
+        "prompt": "solarpunk sci-fi, lush green vertical gardens, solar panel architecture integration, utopian eco-tech design, nausicaa studio ghibli futurism aesthetic, warm optimistic color palette, soft natural lighting, hopeful atmospheric mood"
+      },
+      {
+        "name": "Biomechanical",
+        "prompt": "biomechanical sci-fi, h.r. giger aesthetic influence, organic-machinery fusion design, alien anatomical details, dark metallic texture palette, eerie atmospheric lighting, surreal composition, unsettling mood"
+      },
+      {
+        "name": "Post-Apocalyptic",
+        "prompt": "post-apocalyptic sci-fi, rusted tech wasteland environment, weathered robot designs, dusty orange-brown color grade, mad max fury road aesthetic, harsh directional sunlight, high contrast shadows, gritty survival mood"
+      },
+      {
+        "name": "Hard Sci-Fi",
+        "prompt": "hard sci-fi realistic aesthetic, scientifically accurate spacecraft design, functional tech details, cold metallic lighting setup, the martian interstellar aesthetic, muted realistic color palette, documentary-style composition, serious tone"
+      },
+      {
+        "name": "Neon Noir",
+        "prompt": "neon noir cyberpunk, rain-slicked urban streets, detective aesthetic silhouette, dramatic chiaroscuro shadows, pink-purple neon accent lighting, cyberpunk edgerunners style, moody atmospheric fog, film noir composition"
+      }
+    ]
+  }
+}

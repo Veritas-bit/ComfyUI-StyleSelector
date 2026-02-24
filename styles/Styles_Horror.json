@@ -1,0 +1,46 @@
+{
+  "categories": {
+    "Horror": [
+      {
+        "name": "Soft",
+        "prompt": "soft horror atmosphere, eerie subtle dread mood, psychological unease composition, dim shadowy lighting setup, unsettling silence implication, creeping fog volumetric effect, pale ghostly color palette, distorted reflection elements, quiet tension framing, haunting presence suggestion"
+      },
+      {
+        "name": "Creepy",
+        "prompt": "creepy horror style, uncanny valley facial proportions, subtly distorted anatomy details, lurking shadow composition, pale skin with unnatural vein visibility, empty staring eye details, subtle body horror hints, flickering light effect, cold blue-green color palette"
+      },
+      {
+        "name": "Dark Gothic",
+        "prompt": "dark horror aesthetic, gothic shadow composition, subtle crimson blood accent details, demonic silhouette elements, inverted volumetric fog and god rays, twisted architecture details, possessed expression details, heavy desaturated red-black palette, oppressive atmospheric lighting"
+      },
+      {
+        "name": "Intense Visceral",
+        "prompt": "intense horror style, visceral body horror details, torn flesh texture elements subtle, exposed bone suggestion details, screaming agony facial expression, thick blood drip details, chaotic shadow composition, crimson accent lighting, grotesque mutation elements"
+      },
+      {
+        "name": "Extreme Gore",
+        "prompt": "extreme horror aesthetic, grotesque mutilation details, torn limb and organ elements, eldritch tentacle emergence suggestion, pools of blood and viscera, decayed rotting flesh texture, impossible anatomy distortion, cosmic horror void background, pitch-black with glowing red accents"
+      },
+      {
+        "name": "Psychological",
+        "prompt": "psychological horror style, distorted reality visual effects, mind-bending perspective composition, subtle paranoia atmosphere, flickering hallucination elements, desaturated muted color palette, eerie silence implication, creeping dread mood, unsettling normalcy contrast"
+      },
+      {
+        "name": "Supernatural",
+        "prompt": "supernatural horror style, ghostly apparition elements, ethereal glow accent details, cursed object prop details, demonic possession suggestion, volumetric mist effect, pale cold lighting setup, haunting presence composition, otherworldly terror atmosphere"
+      },
+      {
+        "name": "Body Horror",
+        "prompt": "body horror style, grotesque mutation progression details, melting flesh texture elements, parasitic growth suggestion, exposed internal anatomy subtle, visceral decay rendering, wet glistening texture details, disturbing biological distortion, clinical horror lighting"
+      },
+      {
+        "name": "Cosmic",
+        "prompt": "cosmic horror style, eldritch abomination design elements, impossible geometry architecture, void stare eye details, infinite blackness background, tentacle mass composition, sanity-shattering visual distortion, incomprehensible terror atmosphere, non-euclidean perspective"
+      },
+      {
+        "name": "Slaughter",
+        "prompt": "slaughter horror aesthetic, brutal violence composition, arterial spray detail elements, dismemberment suggestion, blood-soaked scene rendering, raw carnage texture details, high-contrast red-black palette, visceral gore rendering, unrelenting brutality mood"
+      }
+    ]
+  }
+}

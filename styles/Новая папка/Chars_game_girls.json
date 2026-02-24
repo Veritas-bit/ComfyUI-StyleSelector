@@ -1,0 +1,378 @@
+{
+  "categories": {
+    "Game_girls": [
+      {
+      "name": "adolescent/2B",
+      "prompt": "NSFW, child girl resembling 2B from NieR: Automata, short white bob hair with black blindfold accessory, large round intense blue eyes with long lashes, porcelain baby skin with subtle mechanical hints, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/2B",
+      "prompt": "NSFW, teen girl resembling 2B from NieR: Automata, short white bob hair with black blindfold accessory, large round intense blue eyes with long lashes, porcelain youthful skin with visible mechanical joints, slim delicate athletic build with slight feminine curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/2B",
+      "prompt": "NSFW, young girl resembling 2B from NieR: Automata, short white bob hair with black blindfold accessory, large sharp intense blue eyes with long lashes, porcelain smooth skin with visible mechanical joints, slim athletic curvy feminine build with medium breasts and toned hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Abby Anderson",
+      "prompt": "NSFW, child girl resembling Abby Anderson from The Last of Us Part II, short blonde hair in braid, large round blue eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Abby Anderson",
+      "prompt": "NSFW, teen girl resembling Abby Anderson from The Last of Us Part II, medium blonde hair in braid, large round blue eyes with long lashes, fair youthful skin with light sheen and small scars, slim athletic build with developing muscle tone and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Abby Anderson",
+      "prompt": "NSFW, young girl resembling Abby Anderson from The Last of Us Part II, long blonde hair in braid, large sharp blue eyes with long lashes, fair smooth skin with subtle glow and scars, extremely muscular athletic feminine build with medium breasts and defined abs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Ada Wong",
+      "prompt": "NSFW, child girl resembling Ada Wong from Resident Evil series, short black bob hair, large round dark brown eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Ada Wong",
+      "prompt": "NSFW, teen girl resembling Ada Wong from Resident Evil series, medium black bob hair, large round dark brown eyes with long lashes, fair youthful skin with light sheen, slim elegant build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Ada Wong",
+      "prompt": "NSFW, young girl resembling Ada Wong from Resident Evil series, long black bob hair, large sharp dark brown eyes with long lashes, fair smooth skin with subtle glow, slim elegant curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Aerith Gainsborough",
+      "prompt": "NSFW, child girl resembling Aerith Gainsborough from Final Fantasy VII, medium brown hair in braid, large round green eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Aerith Gainsborough",
+      "prompt": "NSFW, teen girl resembling Aerith Gainsborough from Final Fantasy VII, long brown hair in braid with ribbon, large round green eyes with long lashes, fair youthful skin with light sheen, slim delicate build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Aerith Gainsborough",
+      "prompt": "NSFW, young girl resembling Aerith Gainsborough from Final Fantasy VII, very long brown hair in braid with ribbon, large sharp green eyes with long lashes, fair smooth skin with subtle glow, slim delicate curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Aloy",
+      "prompt": "NSFW, child girl resembling Aloy from Horizon series, medium red hair in braids, large round green eyes with long lashes, fair baby skin with freckles, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Aloy",
+      "prompt": "NSFW, teen girl resembling Aloy from Horizon series, long red hair in braids with tribal accessories, large round green eyes with long lashes, sun-kissed fair youthful skin with freckles and small scars, slim athletic build with slight muscle tone and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Aloy",
+      "prompt": "NSFW, young girl resembling Aloy from Horizon series, long red hair in braids with tribal accessories, large sharp green eyes with long lashes, sun-kissed fair smooth skin with freckles and adventure scars, athletic toned muscular curvy feminine build with medium breasts and strong legs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Bayonetta",
+      "prompt": "NSFW, child girl resembling Bayonetta from Bayonetta series, medium black hair, large round gray eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Bayonetta",
+      "prompt": "NSFW, teen girl resembling Bayonetta from Bayonetta series, long black hair in beehive style with red ribbons, large round gray eyes with long lashes, fair youthful skin with light sheen, slim curvaceous build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Bayonetta",
+      "prompt": "NSFW, young girl resembling Bayonetta from Bayonetta series, very long black hair in elaborate beehive style with red ribbons and glasses, large sharp gray eyes with long lashes, fair smooth skin with subtle glow, voluptuous curvaceous feminine build with large breasts and wide hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Chun-Li",
+      "prompt": "NSFW, child girl resembling Chun-Li from Street Fighter series, short black hair, large round brown eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Chun-Li",
+      "prompt": "NSFW, teen girl resembling Chun-Li from Street Fighter series, medium black hair in ox horns with blue ribbons, large round brown eyes with long lashes, fair youthful skin with light sheen, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Chun-Li",
+      "prompt": "NSFW, young girl resembling Chun-Li from Street Fighter series, long black hair in ox horns with blue ribbons, large sharp brown eyes with long lashes, fair smooth skin with subtle glow, extremely athletic curvy feminine build with medium breasts and powerful legs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Ciri",
+      "prompt": "NSFW, child girl resembling Ciri from The Witcher series, short white hair, large round green eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Ciri",
+      "prompt": "NSFW, teen girl resembling Ciri from The Witcher series, medium white hair with scar on cheek, large round green eyes with long lashes, fair youthful skin with light sheen and small scars, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Ciri",
+      "prompt": "NSFW, young girl resembling Ciri from The Witcher series, long white hair with scar on cheek, large sharp green eyes with long lashes, fair smooth skin with subtle glow and scars, athletic toned curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Clementine",
+      "prompt": "NSFW, child girl resembling Clementine from The Walking Dead Telltale, short curly dark hair, large round brown eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Clementine",
+      "prompt": "NSFW, teen girl resembling Clementine from The Walking Dead Telltale, medium curly dark hair, large round brown eyes with long lashes, fair youthful skin with light sheen and faint scars, slim resilient build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Clementine",
+      "prompt": "NSFW, young girl resembling Clementine from The Walking Dead Telltale, long curly dark hair, large sharp brown eyes with long lashes, fair smooth skin with subtle glow and scars, slim resilient curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/D.Va",
+      "prompt": "NSFW, child girl resembling D.Va from Overwatch, short brown hair, large round brown eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/D.Va",
+      "prompt": "NSFW, teen girl resembling D.Va from Overwatch, medium brown hair in twin buns, large round brown eyes with long lashes, fair youthful skin with light sheen, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/D.Va",
+      "prompt": "NSFW, young girl resembling D.Va from Overwatch, long brown hair in twin buns, large sharp brown eyes with long lashes, fair smooth skin with subtle glow, slim athletic curvy feminine build with medium breasts and toned hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Eivor female",
+      "prompt": "NSFW, child girl resembling Eivor female from Assassin's Creed Valhalla, short blonde hair, large round blue eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Eivor female",
+      "prompt": "NSFW, teen girl resembling Eivor female from Assassin's Creed Valhalla, medium blonde hair in braids, large round blue eyes with long lashes, fair youthful skin with light sheen and small scars, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Eivor female",
+      "prompt": "NSFW, young girl resembling Eivor female from Assassin's Creed Valhalla, long blonde hair in braids with Viking accessories, large sharp blue eyes with long lashes, fair smooth skin with subtle glow and battle scars, strong athletic curvy feminine build with medium breasts and powerful legs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Ellie",
+      "prompt": "NSFW, child girl resembling Ellie from The Last of Us, short auburn hair, large round green eyes with long lashes, fair baby skin with freckles, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Ellie",
+      "prompt": "NSFW, teen girl resembling Ellie from The Last of Us, medium auburn hair with side undercut, large round green eyes with long lashes, fair youthful skin with freckles and small scars, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Ellie",
+      "prompt": "NSFW, young girl resembling Ellie from The Last of Us, long auburn hair with side undercut and tattoo on forearm, large sharp green eyes with long lashes, fair smooth skin with freckles and scars, slim athletic curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Eve",
+      "prompt": "NSFW, child girl resembling Eve from Stellar Blade, medium flowing silver-white hair, large round blue eyes with long lashes, fair baby skin with subtle cybernetic lines, extremely petite childish slim build with round face and small limbs, android-like perfection in features, photorealistic, ultra detailed, detailed skin texture with subtle metallic sheen, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Eve",
+      "prompt": "NSFW, teen girl resembling Eve from Stellar Blade, long flowing silver-white hair with slight wave, large round blue eyes with long lashes, fair youthful skin with light sheen and subtle cybernetic implants visible on body, slim athletic build with slight feminine curves small developing breasts narrow waist toned legs, android precision in movements and features, photorealistic, ultra detailed, detailed skin texture with metallic undertones and pores, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Eve",
+      "prompt": "NSFW, young girl resembling Eve from Stellar Blade, very long flowing silver-white hair with elegant waves, large sharp blue eyes with long lashes, fair smooth skin with subtle glow and cybernetic details like glowing lines on body, athletic toned muscular curvy feminine build with medium breasts defined abs narrow waist strong legs android-like flawless symmetry in features, photorealistic, ultra detailed, detailed skin texture with metallic sheen pores and natural highlights, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Faith Connors",
+      "prompt": "NSFW, child girl resembling Faith Connors from Mirror's Edge, short black hair with red streak, large round brown eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Faith Connors",
+      "prompt": "NSFW, teen girl resembling Faith Connors from Mirror's Edge, medium black hair with red streak, large round brown eyes with long lashes, fair youthful skin with light sheen, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Faith Connors",
+      "prompt": "NSFW, young girl resembling Faith Connors from Mirror's Edge, long black hair with red streak, large sharp brown eyes with long lashes, fair smooth skin with subtle glow, slim athletic curvy feminine build with medium breasts and toned legs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Jodie Holmes",
+      "prompt": "NSFW, child girl resembling Jodie Holmes from Beyond: Two Souls, short brown hair, large round blue eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Jodie Holmes",
+      "prompt": "NSFW, teen girl resembling Jodie Holmes from Beyond: Two Souls, medium brown hair, large round blue eyes with long lashes, fair youthful skin with light sheen, slim delicate build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Jodie Holmes",
+      "prompt": "NSFW, young girl resembling Jodie Holmes from Beyond: Two Souls, long brown hair, large sharp blue eyes with long lashes, fair smooth skin with subtle glow, slim delicate curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Jill Valentine",
+      "prompt": "NSFW, child girl resembling Jill Valentine from Resident Evil, short brown hair, large round blue eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Jill Valentine",
+      "prompt": "NSFW, teen girl resembling Jill Valentine from Resident Evil, medium brown hair, large round blue eyes with long lashes, fair youthful skin with light sheen, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Jill Valentine",
+      "prompt": "NSFW, young girl resembling Jill Valentine from Resident Evil, long brown hair, large sharp blue eyes with long lashes, fair smooth skin with subtle glow, athletic toned curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Kassandra",
+      "prompt": "NSFW, child girl resembling Kassandra from Assassin's Creed Odyssey, short dark curly hair, large round brown eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Kassandra",
+      "prompt": "NSFW, teen girl resembling Kassandra from Assassin's Creed Odyssey, medium dark curly hair, large round brown eyes with long lashes, fair youthful skin with light sheen, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Kassandra",
+      "prompt": "NSFW, young girl resembling Kassandra from Assassin's Creed Odyssey, long dark curly hair, large sharp brown eyes with long lashes, fair smooth skin with subtle glow, athletic toned curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Kasumi",
+      "prompt": "NSFW, child girl resembling Kasumi from Dead or Alive, medium chestnut-brown hair, large round brown eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Kasumi",
+      "prompt": "NSFW, teen girl resembling Kasumi from Dead or Alive, long chestnut-brown hair, large round brown eyes with long lashes, fair youthful skin with light sheen, slim elegant build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Kasumi",
+      "prompt": "NSFW, young girl resembling Kasumi from Dead or Alive, very long chestnut-brown hair, large sharp brown eyes with long lashes, fair smooth skin with subtle glow, slim elegant athletic curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Lara Croft",
+      "prompt": "NSFW, child girl resembling Lara Croft from Tomb Raider, short dark brown hair, large round brown eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Lara Croft",
+      "prompt": "NSFW, teen girl resembling Lara Croft from Tomb Raider, medium dark brown hair in ponytail, large round brown eyes with long lashes, fair youthful skin with light sheen and small scars, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Lara Croft",
+      "prompt": "NSFW, young girl resembling Lara Croft from Tomb Raider, long dark brown hair in ponytail, large sharp brown eyes with long lashes, fair smooth skin with subtle glow and adventure scars, athletic toned muscular curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Lightning",
+      "prompt": "NSFW, child girl resembling Lightning from Final Fantasy XIII, short pink hair, large round blue eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Lightning",
+      "prompt": "NSFW, teen girl resembling Lightning from Final Fantasy XIII, medium pink hair, large round blue eyes with long lashes, fair youthful skin with light sheen, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Lightning",
+      "prompt": "NSFW, young girl resembling Lightning from Final Fantasy XIII, long pink hair, large sharp blue eyes with long lashes, fair smooth skin with subtle glow, athletic toned curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Mai Shiranui",
+      "prompt": "NSFW, child girl resembling Mai Shiranui from Fatal Fury / King of Fighters, medium dark brown hair, large round amber eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Mai Shiranui",
+      "prompt": "NSFW, teen girl resembling Mai Shiranui from Fatal Fury / King of Fighters, long dark brown hair in high ponytail, large round amber eyes with long lashes, fair youthful skin with light sheen, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Mai Shiranui",
+      "prompt": "NSFW, young girl resembling Mai Shiranui from Fatal Fury / King of Fighters, very long dark brown hair in high ponytail with ribbons, large sharp amber eyes with long lashes, fair smooth skin with subtle glow, extremely curvy athletic feminine build with large breasts and toned legs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Max Caulfield",
+      "prompt": "NSFW, child girl resembling Max Caulfield from Life is Strange, short brown hair, large round blue eyes with long lashes, fair baby skin with freckles, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Max Caulfield",
+      "prompt": "NSFW, teen girl resembling Max Caulfield from Life is Strange, medium brown hair, large round blue eyes with long lashes, fair youthful skin with freckles, slim delicate build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Max Caulfield",
+      "prompt": "NSFW, young girl resembling Max Caulfield from Life is Strange, long brown hair, large sharp blue eyes with long lashes, fair smooth skin with freckles, slim delicate curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Kena",
+      "prompt": "NSFW, child girl resembling Kena from Bridge of Spirits, short dark brown hair with braids and leaves, large round hazel eyes with long lashes, sun-kissed baby skin with soft blush and natural glow, extremely petite childish slim build with round face and small limbs, tiny freckles on cheeks and nose, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Kena",
+      "prompt": "NSFW, teen girl resembling Kena from Bridge of Spirits, medium dark brown hair with intricate braids adorned with leaves and flowers, large round hazel eyes with long lashes and golden flecks, sun-kissed youthful skin with healthy glow and scattered freckles across cheeks and shoulders, slim athletic build with slight feminine curves and small developing breasts, defined arm muscles from archery, toned legs, visible determination in expression, photorealistic, ultra detailed, detailed skin texture with subtle sweat sheen, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Kena",
+      "prompt": "NSFW, young girl resembling Kena from Bridge of Spirits, long flowing dark brown hair with elaborate braids interwoven with leaves flowers and natural ornaments, large sharp hazel eyes with long lashes intense gaze and golden specks like sunlight through forest canopy, sun-kissed smooth skin with radiant natural glow prominent freckles across face shoulders and back, athletic toned muscular curvy feminine build with medium breasts narrow waist defined abdominal muscles powerful arms from wielding staff and bow strong legs from mountain climbing, visible spirit guide tattoos in glowing patterns on arms and back, photorealistic, ultra detailed, detailed skin texture with natural highlights and subtle scars from adventures, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Samus Aran",
+      "prompt": "NSFW, child girl resembling Samus Aran from Metroid series, medium blonde hair, large round blue eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Samus Aran",
+      "prompt": "NSFW, teen girl resembling Samus Aran from Metroid series, long blonde ponytail hair, large round blue eyes with long lashes, fair youthful skin with light sheen, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Samus Aran",
+      "prompt": "NSFW, young girl resembling Samus Aran from Metroid series, long blonde ponytail hair, large sharp blue eyes with long lashes, fair smooth skin with subtle glow, athletic toned curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Senua",
+      "prompt": "NSFW, child girl resembling Senua from Hellblade: Senua's Sacrifice, short dark hair, large round blue eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Senua",
+      "prompt": "NSFW, teen girl resembling Senua from Hellblade: Senua's Sacrifice, medium dark hair in braids, large round blue eyes with long lashes, fair youthful skin with light sheen and small tattoos, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Senua",
+      "prompt": "NSFW, young girl resembling Senua from Hellblade: Senua's Sacrifice, long dark hair in braids with spiral tattoos, large sharp blue eyes with long lashes, fair smooth skin with subtle glow and tattoos, athletic toned curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Tifa Lockhart",
+      "prompt": "NSFW, child girl resembling Tifa Lockhart from Final Fantasy VII, medium dark hair, large round red eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Tifa Lockhart",
+      "prompt": "NSFW, teen girl resembling Tifa Lockhart from Final Fantasy VII, long dark hair in low ponytail, large round red eyes with long lashes, fair youthful skin with light sheen, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Tifa Lockhart",
+      "prompt": "NSFW, young girl resembling Tifa Lockhart from Final Fantasy VII, very long dark hair in low ponytail, large sharp red eyes with long lashes, fair smooth skin with subtle glow, curvaceous athletic feminine build with large breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Tracer",
+      "prompt": "NSFW, child girl resembling Tracer from Overwatch, short spiky brown hair, large round brown eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Tracer",
+      "prompt": "NSFW, teen girl resembling Tracer from Overwatch, short spiky brown hair, large round brown eyes with long lashes, fair youthful skin with light sheen, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Tracer",
+      "prompt": "NSFW, young girl resembling Tracer from Overwatch, short spiky brown hair, large sharp brown eyes with long lashes, fair smooth skin with subtle glow, slim athletic curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Triss Merigold",
+      "prompt": "NSFW, child girl resembling Triss Merigold from The Witcher series, short auburn curly hair, large round green eyes with long lashes, fair baby skin with freckles, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Triss Merigold",
+      "prompt": "NSFW, teen girl resembling Triss Merigold from The Witcher series, medium auburn curly hair, large round green eyes with long lashes, fair youthful skin with freckles, slim delicate build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Triss Merigold",
+      "prompt": "NSFW, young girl resembling Triss Merigold from The Witcher series, long auburn curly hair, large sharp green eyes with long lashes, fair smooth skin with freckles and subtle glow, soft curvy feminine build with large breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/V female",
+      "prompt": "NSFW, child girl resembling V female from Cyberpunk 2077, short customizable hair, large round brown eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/V female",
+      "prompt": "NSFW, teen girl resembling V female from Cyberpunk 2077, medium customizable hair, large round brown eyes with long lashes, fair youthful skin with light sheen and cybernetic implants, slim athletic build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/V female",
+      "prompt": "NSFW, young girl resembling V female from Cyberpunk 2077, long customizable hair, large sharp brown eyes with long lashes, fair smooth skin with subtle glow and cybernetic implants, athletic toned curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Yennefer",
+      "prompt": "NSFW, child girl resembling Yennefer from The Witcher series, short raven-black hair, large round violet eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Yennefer",
+      "prompt": "NSFW, teen girl resembling Yennefer from The Witcher series, medium raven-black hair with white streak, large round violet eyes with long lashes, fair youthful skin with light sheen, slim delicate build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Yennefer",
+      "prompt": "NSFW, young girl resembling Yennefer from The Witcher series, long raven-black hair with white streak, large sharp violet eyes with long lashes, fair smooth skin with subtle glow, curvaceous elegant curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "adolescent/Yuna",
+      "prompt": "NSFW, child girl resembling Yuna from Final Fantasy X, medium dark hair, large round green eyes with long lashes, fair baby skin with soft blush, extremely petite childish slim build with round face and small limbs, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "teen/Yuna",
+      "prompt": "NSFW, teen girl resembling Yuna from Final Fantasy X, long dark hair with summoner beads, large round green eyes with long lashes, fair youthful skin with light sheen, slim delicate build with slight curves and small breasts, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      },
+      {
+      "name": "young/Yuna",
+      "prompt": "NSFW, young girl resembling Yuna from Final Fantasy X, very long dark hair with summoner beads, large sharp green eyes with long lashes, fair smooth skin with subtle glow, graceful slender curvy feminine build with medium breasts and hips, photorealistic, ultra detailed, detailed skin texture, (nude, artistic nude:0.6)"
+      }     
+    ]
+  }
+}

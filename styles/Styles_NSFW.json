@@ -1,0 +1,46 @@
+{
+  "categories": {
+    "NSFW": [
+      {
+        "name": "AgentRedGirl",
+        "prompt": "agentredgirl signature style, high-end 3d semi-realism fantasy aesthetic, glossy wet skin texture with realistic specular highlights, subsurface scattering skin rendering, hyper-detailed muscle definition and vein details, cinematic soft studio lighting with dramatic rim accent, high dynamic range hdr, hyper-realistic hair physics with individual strands, detailed facial micro-expressions, fantasy environment atmosphere, magical particle accents, professional 3d render quality"
+      },
+      {
+        "name": "Nyl",
+        "prompt": "nyl signature style, photorealistic 3d fantasy animation still, extremely detailed skin pores with subsurface scattering, hyper-realistic hair physics with flyaway strands, natural soft diffused studio lighting with subtle rim accent, realistic muscle tension and anatomical proportions, detailed facial micro-expressions, cinematic depth of field with creamy bokeh, fantasy magical atmosphere, ethereal glow accents, 8k ultra-sharp resolution"
+      },
+      {
+        "name": "ViciNeko",
+        "prompt": "vicineko signature style, glossy anime-realism fusion fantasy aesthetic, perfect porcelain skin with realistic specular highlights, ultra-sharp intricate micro-details, vibrant balanced modern color palette, soft cinematic bloom glow with god rays, high-contrast sparkling eyes with detailed iris reflections, hyper-detailed individual hair strands with glossy shine, intricate fabric textures with subsurface scattering, fantasy magical atmosphere, cinematic depth of field"
+      },
+      {
+        "name": "Wilder Studio",
+        "prompt": "wildeer studio signature style, ultra-cinematic photorealistic fantasy 3d, professional hollywood film still aesthetic, dramatic soft key light with subtle rim and fill, controlled cinematic shadows and highlights, high dynamic range hdr, subtle realistic 35mm film grain, extremely detailed skin pores with subsurface scattering, hyper-realistic individual hair strands, fantasy environment backdrop, cinematic teal-orange split-tone color grading"
+      },
+      {
+        "name": "Tabuley Anim",
+        "prompt": "tabuley anim signature style, smooth 3d fantasy animation frame, detailed realistic skin texture with pores and subsurface scattering, glossy highlights on body curves, soft cinematic rim lighting with natural shadow falloff, high dynamic range hdr, hyper-detailed hair and fabric physics movement, realistic anatomical proportions with muscle tension, fantasy magical atmosphere, cinematic depth of field with creamy bokeh"
+      },
+      {
+        "name": "Jazzon",
+        "prompt": "jazzon signature style, glossy hyper-detailed 3d fantasy render, perfect skin with realistic shine and subsurface scattering, ultra-sharp eyes and hair micro-details, soft bloom lighting with god rays, vibrant natural colors with high contrast, detailed anatomical expressions, fantasy environment elements, shallow depth of field cinematic bokeh, 8k ultra-sharp resolution"
+      },
+      {
+        "name": "Rigid3d",
+        "prompt": "rigid3d signature style, photorealistic 3d fantasy anatomical realism, extremely accurate muscle definition and vein details, detailed skin pores with subsurface scattering, natural soft studio lighting with subtle rim accent, high dynamic range hdr, hyper-realistic hair physics with individual strands, detailed facial micro-expressions, fantasy magical atmosphere, cinematic depth of field"
+      },
+      {
+        "name": "DesireSFM",
+        "prompt": "desiresfm signature style, high-quality sfm 3d fantasy animation frame, detailed realistic skin textures with subsurface scattering, glossy highlights, dramatic rim lighting with god rays, high dynamic range hdr, hyper-detailed hair physics with individual strands, accurate anatomical proportions with muscle tension, fantasy environment backdrop, cinematic bokeh depth of field"
+      },
+      {
+        "name": "Croove",
+        "prompt": "croove signature style, ultra-detailed 3d fantasy realism, perfect skin with pores and subsurface scattering, glossy natural highlights with specular detail, soft cinematic lighting with rim accent, high dynamic range hdr, hyper-realistic hair strands with physics, detailed anatomical expressions, fantasy magical atmosphere, shallow depth of field with creamy bokeh"
+      },
+      {
+        "name": "Nagoonimation",
+        "prompt": "nagoonimation signature style, photorealistic 3d fantasy animation still, extremely detailed skin textures with subsurface scattering, realistic hair physics with individual strands and flyaways, cinematic soft key and rim lighting setup, high dynamic range hdr, hyper-detailed anatomy with muscle tension, detailed facial micro-expressions, fantasy environment atmosphere, cinematic bokeh depth of field"
+      }
+    ]
+  }
+}

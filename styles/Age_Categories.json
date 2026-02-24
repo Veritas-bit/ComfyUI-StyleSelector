@@ -1,0 +1,26 @@
+{
+  "categories": {
+    "Age_Prompts": [
+      {
+        "name": "6-10 лет",
+        "prompt": "young child age 6-10 years old, youthful childish facial features, round soft face shape, large expressive eyes, small delicate nose, innocent pure expression, smooth youthful skin texture, petite small body frame, childlike proportions, adorable youthful appearance"
+      },
+      {
+        "name": "11-15 лет",
+        "prompt": "teenager age 11-15 years old, youthful adolescent facial features, soft developing face shape, bright expressive eyes, delicate nose, innocent teenage expression, smooth youthful skin texture, slender developing body frame, teenage proportions, youthful appearance"
+      },
+      {
+        "name": "16-19 лет",
+        "prompt": "young adult age 16-19 years old, mature youthful facial features, defined face shape, bright confident eyes, refined nose, confident young adult expression, smooth clear skin texture, slender athletic body frame, young adult proportions, vibrant youthful appearance"
+      },
+      {
+        "name": "20-24 лет",
+        "prompt": "adult age 20-24 years old, mature facial features, well-defined face shape, confident expressive eyes, refined nose, confident adult expression, smooth healthy skin texture, fit adult body frame, adult proportions, prime youthful appearance"
+      },
+      {
+        "name": "25-30 лет",
+        "prompt": "adult age 25-30 years old, fully mature facial features, defined face shape, experienced expressive eyes, refined nose, confident mature expression, healthy skin texture with subtle character, fit adult body frame, adult proportions, prime adult appearance"
+      }
+    ]
+  }
+}

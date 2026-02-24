@@ -1,0 +1,46 @@
+{
+  "categories": {
+    "Anime": [
+      {
+        "name": "90s Ghibli",
+        "prompt": "studio ghibli aesthetic, hayao miyazaki influence, hand-painted watercolor backgrounds, soft pastel color palette, whimsical magical atmosphere, organic flowing lineart, warm natural lighting, dreamy composition, detailed environmental storytelling"
+      },
+      {
+        "name": "90s Madhouse",
+        "prompt": "madhouse 90s anime style, sharp detailed ink lineart, cinematic film composition, retro cel-animation aesthetic, bold black outlines, vibrant saturated 90s color palette, dramatic shadow work, filmic grain texture"
+      },
+      {
+        "name": "90s Gainax",
+        "prompt": "gainax 90s style, evangelion aesthetic, surreal dynamic camera angles, bold high-contrast color blocking, traditional cel-shading technique, exaggerated expressive character design, psychological composition framing, neon accent lighting"
+      },
+      {
+        "name": "2000s KyoAni",
+        "prompt": "kyoto animation 2000s style, soft diffused lighting technique, detailed flowing hair animation, expressive large emotional eye design, gentle pastel color palette, clean crisp anime aesthetic, atmospheric depth of field, heartfelt composition"
+      },
+      {
+        "name": "2000s Bones",
+        "prompt": "bones studio 2000s style, fluid dynamic action animation, vibrant energetic color palette, detailed fight choreography composition, bold outline accent technique, full color saturation, dynamic pose framing, high-energy battle atmosphere"
+      },
+      {
+        "name": "2010s Ufotable",
+        "prompt": "ufotable 2010s style, demon slayer aesthetic, volumetric god rays effect, particle magic effect rendering, cinematic dramatic lighting setup, ultra-detailed digital shading technique, high-contrast color grading, epic action sequence composition"
+      },
+      {
+        "name": "2010s Wit Studio",
+        "prompt": "wit studio 2010s style, attack on titan aesthetic, gritty detailed texture rendering, dramatic high-contrast shadow composition, epic scale cinematic framing, 2010s high-budget animation polish, desaturated base with vibrant accent colors, intense atmospheric mood"
+      },
+      {
+        "name": "2010s Trigger",
+        "prompt": "studio trigger 2010s style, kill la kill aesthetic, exaggerated dynamic proportion design, explosive vibrant neon color palette, high-energy sakuga animation technique, bold graphic composition framing, dynamic action pose, pop-art energy aesthetic"
+      },
+      {
+        "name": "2020s MAPPA",
+        "prompt": "mappa 2020s style, jujutsu kaisen aesthetic, intense fluid action sequence rendering, detailed digital shading technique, dark vibrant modern color palette, contemporary high-detail animation polish, cinematic dramatic lighting setup, gritty atmospheric composition"
+      },
+      {
+        "name": "2020s CloverWorks",
+        "prompt": "cloverworks 2020s style, solo leveling aesthetic, clean modern digital anime rendering, expressive detailed facial design, dynamic cinematic pose composition, 2020s crisp animation technique, balanced professional color grading, polished studio finish"
+      }
+    ]
+  }
+}

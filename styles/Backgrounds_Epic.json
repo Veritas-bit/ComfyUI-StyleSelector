@@ -1,0 +1,518 @@
+{
+  "categories": {
+    "Epic_Backgrounds": [
+      {
+        "name": "Celestial Void Nexus / Небесная Бездна",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, celestial void nexus background, infinite cosmic abyss with swirling nebulae in violet-crimson-gold, floating crystalline shards refracting starlight, ethereal energy streams connecting distant galaxies, ancient rune circles glowing softly in foreground, dimensional portals shimmering with iridescent light, stardust particles drifting through space, mystical aurora waves cascading from above, sacred geometry patterns embedded in void, otherworldly atmosphere with divine luminescence, ultra detailed cosmic environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Ancient Dragon Sanctuary / Святилище Древних Драконов",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, ancient dragon sanctuary background, colossal stone temple ruins overgrown with bioluminescent vines, massive dragon bone archways framing the scene, molten lava rivers flowing through carved channels, floating stone platforms connected by ethereal bridges, ancient dragon statues with glowing gem eyes, misty atmospheric depth with golden god rays, magical firefly particles dancing in air, sacred altar with pulsing crystal core, weathered stone textures with moss and age, epic fantasy architecture scale, warm amber-crimson color palette, ultra detailed environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Crystalline Dimension Realm / Кристальное Измерение",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, crystalline dimension realm background, towering geometric crystal formations in prismatic colors, refracted light creating rainbow patterns across surfaces, floating crystal shards suspended in mid-air, luminous energy veins pulsing through crystal structures, mirror-like reflective pools showing alternate dimensions, ethereal fog with sparkling particle effects, impossible architecture defying physics, holographic projections of ancient symbols, ambient glow from within crystals, surreal dreamscape atmosphere, cyan-magenta-gold color scheme, ultra detailed crystalline environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Ethereal Moonlight Garden / Эфирный Лунный Сад",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, ethereal moonlight garden background, ancient Japanese-style torii gates covered in cherry blossoms, koi pond with glowing water lilies reflecting full moon, stone lanterns emitting soft blue-white light, weeping willow branches cascading with flower petals, misty atmosphere with floating spirit orbs, traditional wooden bridge arching over water, glowing fireflies creating light trails, sacred shrine with flowing silk banners, luminescent mushrooms at tree bases, serene tranquil mood with magical ambiance, silver-blue-pink color palette, ultra detailed garden environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Apocalyptic Tech Wasteland / Постапокалиптическая Пустошь",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, apocalyptic tech wasteland background, ruined cyberpunk megacity skyline in distance, twisted metal wreckage scattered across cracked earth, holographic advertisements flickering in decay, acidic rain creating reflective puddles on ground, abandoned mech suits half-buried in debris, neon signs broken but still glowing faintly, storm clouds with electric lightning bolts, industrial smoke stacks emitting colored vapor, scattered data terminals with corrupted displays, dystopian atmosphere with dramatic tension, orange-teal-purple color scheme, ultra detailed wasteland environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Aurora Borealis Peaks / Северное Сияние над Вершинами",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, aurora borealis mountain peaks background, majestic snow-capped mountains under dancing green-purple aurora, frozen waterfalls with crystalline ice formations, soft moonlight casting long dramatic shadows, ethereal mist rolling through valleys, northern lights reflecting on icy surfaces, star-filled sky with milky way visible, pine trees dusted with fresh snow, magical particle effects in air, serene arctic atmosphere with mystical glow, cool blue-green-purple color palette, ultra detailed arctic environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Floating Sky Islands / Парящие Небесные Острова",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, floating sky islands background, majestic floating landmasses suspended in clouds, waterfalls cascading from island edges into endless sky, ancient ruins with glowing magical runes, soft golden hour lighting with volumetric clouds, ethereal bridges of light connecting islands, magical flora with bioluminescent accents, birds and flying creatures in distance, dreamy atmospheric depth with soft focus background, fantasy adventure atmosphere with sense of wonder, warm gold-blue-white color palette, ultra detailed sky environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Underwater Crystal Cavern / Подводная Кристальная Пещера",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, underwater crystal cavern background, massive underwater cave with glowing crystal formations, shafts of sunlight piercing through water creating god rays, bioluminescent aquatic flora in vibrant colors, gentle water movement with floating bubbles and particles, ancient stone structures partially submerged, schools of luminescent fish in distance, ethereal blue-green ambient lighting, magical atmosphere with sense of mystery, detailed water refraction effects on crystals, ultra detailed underwater environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Forest Glade / Зачарованная Лесная Поляна",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted forest glade background, ancient towering trees with twisted roots and glowing bark, soft dappled sunlight filtering through canopy, magical flower meadow with luminescent petals, floating fairy lights and sparkles in air, moss-covered stones with ancient runes, gentle mist rolling through forest floor, ethereal atmosphere with sense of wonder and peace, vibrant green-gold-purple color palette, detailed natural textures with magical accents, ultra detailed forest environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Volcanic Dragon's Lair / Логово Дракона у Вулкана",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, volcanic dragon's lair background, massive volcanic cavern with molten lava pools, ancient stone throne carved from obsidian, glowing embers floating through smoky air, dramatic rim lighting from lava casting warm orange glow, twisted metal chains and treasure scattered around, smoke and steam rising from cracks in ground, epic scale with sense of danger and power, warm orange-red-black color palette, detailed volcanic textures with magical accents, ultra detailed cavern environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Starlit Desert Oasis / Звёздный Оазис в Пустыне",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, starlit desert oasis background, peaceful oasis with crystal-clear water reflecting starry sky, ancient palm trees with glowing fruit, soft moonlight casting gentle shadows on sand dunes, magical lanterns floating above water, ancient stone archways covered in vines, ethereal mist rising from water surface, star-filled sky with milky way and shooting stars, serene mystical atmosphere with sense of peace, warm gold-blue-silver color palette, ultra detailed desert environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Gothic Cathedral Interior / Интерьер Готического Собора",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, gothic cathedral interior background, towering stone arches with intricate stained glass windows, soft colored light filtering through stained glass creating rainbow patterns, floating dust particles in dramatic light beams, ancient stone pillars with carved gargoyles, candles flickering on ornate candelabras, ethereal mist near floor level, sense of reverence and mystery, rich crimson-gold-blue color palette, detailed gothic architecture with magical atmosphere, ultra detailed cathedral environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Library of Eternity / Волшебная Библиотека Вечности",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical library of eternity background, endless shelves of ancient glowing books floating in air, soft golden ambient lighting from magical orbs, floating scrolls and quills with sparkling particle trails, spiral staircases leading to impossible heights, ethereal mist with floating magical symbols, sense of infinite knowledge and wonder, warm gold-brown-purple color palette, detailed magical library environment with sense of scale, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Frozen Ice Palace Throne Room / Тронный Зал Ледяного Дворца",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, frozen ice palace throne room background, majestic ice throne carved from crystalline ice, walls of shimmering ice with embedded glowing crystals, soft blue-white ambient lighting with prism reflections, floating snowflakes and ice particles in air, elegant ice pillars with intricate frost patterns, ethereal mist near floor with magical glow, sense of regal power and cold beauty, cool blue-white-silver color palette, detailed ice textures with magical accents, ultra detailed palace environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Mountain Temple / Мистический Горный Храм",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical mountain temple background, ancient temple perched on mountain peak shrouded in clouds, stone steps leading up through mist with glowing lanterns, soft golden hour lighting with volumetric clouds below, ancient stone statues with glowing runes, floating prayer flags with magical symbols, ethereal atmosphere with sense of spiritual peace, warm gold-white-blue color palette, detailed mountain temple environment with magical elements, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Bioluminescent Jungle Night / Биолюминесцентные Джунгли Ночью",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, bioluminescent jungle night background, dense jungle with glowing flora in vibrant neon colors, soft ambient glow from bioluminescent plants and fungi, floating spores and magical particles in humid air, ancient stone ruins partially covered in glowing vines, gentle mist with ethereal quality, sense of mysterious beauty and wild magic, vibrant neon green-blue-purple-pink color palette, detailed jungle environment with magical bioluminescence, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Celestial Observatory at Dusk / Небесная Обсерватория на Закате",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, celestial observatory at dusk background, ancient stone observatory with brass telescopes and astrolabes, soft twilight sky with first stars appearing, warm golden sunset light casting long shadows, floating magical orbs with star charts, ancient scrolls and celestial maps scattered around, ethereal atmosphere with sense of cosmic wonder, warm gold-blue-purple color palette, detailed observatory environment with magical astronomy elements, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Waterfall Grotto / Зачарованный Грот с Водопадом",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted waterfall grotto background, hidden cave behind cascading waterfall with rainbow refractions, soft filtered light creating magical rainbow patterns on wet stone, glowing crystals embedded in cave walls, gentle mist from waterfall with floating sparkles, ancient stone altar with glowing runes, serene mystical atmosphere with sense of hidden sanctuary, vibrant rainbow-blue-green color palette, detailed waterfall grotto environment with magical accents, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Ancient Ruins at Sunset / Древние Руины на Закате",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, ancient ruins at sunset background, majestic stone ruins of lost civilization bathed in golden sunset light, crumbling pillars and archways with intricate carvings, soft volumetric lighting with dust particles in air, overgrown vines and flowers reclaiming stone, ethereal mist rolling through ruins, sense of history and melancholic beauty, warm gold-orange-purple color palette, detailed ancient ruins environment with magical atmosphere, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Workshop of Alchemy / Волшебная Алхимическая Мастерская",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical workshop of alchemy background, cluttered alchemist's workshop with glowing potions and bubbling cauldrons, soft warm lighting from magical flames and crystal orbs, floating magical ingredients with sparkling particle trails, ancient spellbooks with glowing runes open on tables, ethereal mist with floating magical symbols, sense of arcane knowledge and mystical creation, warm gold-purple-blue color palette, detailed alchemy workshop environment with magical elements, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Twilight Meadow with Fireflies / Сумеречный Луг со Светлячками",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, twilight meadow with fireflies background, peaceful wildflower meadow at twilight with soft purple-pink sky, thousands of glowing fireflies creating magical light trails, gentle breeze moving tall grass and flowers, ancient stone circle with glowing runes in distance, ethereal mist near ground with floating sparkles, serene romantic atmosphere with sense of gentle magic, soft purple-pink-gold color palette, detailed meadow environment with magical firefly effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Cosmic Nebula Garden / Сад Космической Туманности",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, cosmic nebula garden background, surreal garden floating in space with nebula backdrop, glowing crystalline flowers with cosmic energy, soft ethereal lighting from distant stars and nebulae, floating platforms of stone and crystal in zero gravity, magical particle effects with stardust trails, sense of cosmic wonder and impossible beauty, vibrant purple-blue-pink-gold color palette, detailed cosmic garden environment with magical space elements, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Ancient Elven City at Dawn / Древний Эльфийский Город на Рассвете",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, ancient elven city at dawn background, majestic elven city built into ancient trees with elegant architecture, soft golden dawn light filtering through canopy, glowing magical lanterns still lit from night, ethereal mist rolling through tree-lined streets, floating magical particles with soft sparkle, sense of ancient wisdom and peaceful elegance, warm gold-green-silver color palette, detailed elven city environment with magical architecture, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Foggy Swamp / Мистическое Туманное Болото",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical foggy swamp background, ancient swamp with twisted cypress trees draped in Spanish moss, soft diffused lighting through thick fog creating mysterious atmosphere, glowing will-o-wisps floating above dark water, ancient stone ruins half-submerged in murky water, ethereal mist with floating magical particles, sense of mysterious beauty and ancient magic, cool green-blue-gray color palette with subtle glowing accents, detailed swamp environment with magical fog effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Heavenly Cloud Palace / Небесный Облачный Дворец",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, heavenly cloud palace background, majestic palace built on clouds with elegant golden architecture, soft golden hour lighting with volumetric clouds below, floating platforms connected by bridges of light, ethereal mist with floating magical sparkles, ancient banners with glowing symbols fluttering in gentle breeze, sense of divine power and celestial beauty, warm gold-white-blue color palette, detailed cloud palace environment with magical heavenly elements, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Rose Garden / Зачарованный Розовый Сад",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted rose garden background, magical garden with glowing roses in vibrant colors, soft golden ambient lighting with floating pollen sparkles, ancient stone archways covered in blooming roses, gentle mist with floating magical particles, ethereal atmosphere with sense of romantic magic, vibrant pink-red-gold color palette with soft glowing accents, detailed rose garden environment with magical floral elements, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Ancient Dragon Bone Canyon / Каньон Древних Драконьих Костей",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, ancient dragon bone canyon background, massive canyon with ancient dragon skeletons embedded in rock walls, dramatic sunset lighting casting long dramatic shadows, swirling dust particles in golden light beams, ancient runes carved into canyon walls glowing softly, ethereal mist rolling through canyon floor, sense of epic history and primal power, warm orange-red-brown color palette with glowing magical accents, detailed canyon environment with ancient dragon elements, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Starfall Valley / Долина Звёздопада",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical starfall valley background, peaceful valley under meteor shower with glowing trails, soft moonlight illuminating wildflower meadow, ancient stone circle with glowing runes in center, ethereal mist with floating magical sparkles from fallen stars, sense of cosmic wonder and gentle magic, cool blue-purple-silver color palette with warm meteor accents, detailed valley environment with magical starfall effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Crystal Cave / Зачарованная Кристальная Пещера",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted crystal cave background, massive cave filled with glowing crystals in vibrant colors, soft ambient glow from crystals creating magical lighting, floating magical particles with sparkling trails, ancient stone altar with glowing runes in center, ethereal mist with prismatic light refractions, sense of hidden treasure and magical power, vibrant purple-blue-pink-gold color palette with glowing crystal accents, detailed crystal cave environment with magical lighting effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Moonlit Lake / Мистическое Озеро при Лунном Свете",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical moonlit lake background, peaceful lake reflecting full moon and starry sky, ancient willow trees with glowing leaves at water's edge, soft moonlight creating silver path on water surface, floating magical orbs with gentle glow, ethereal mist rising from water with floating sparkles, serene mystical atmosphere with sense of peaceful magic, cool silver-blue-purple color palette with soft glowing accents, detailed lake environment with magical moonlight effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Ancient Wizard's Tower Interior / Интерьер Башни Древнего Волшебника",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, ancient wizard's tower interior background, circular tower room with spiral staircase and floating books, soft warm lighting from magical orbs and candles, glowing spellbooks open on ancient wooden tables, floating magical ingredients with sparkling particle trails, ethereal mist with floating magical symbols, sense of arcane knowledge and mystical power, warm gold-purple-blue color palette with glowing magical accents, detailed wizard tower environment with magical study elements, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Butterfly Meadow / Зачарованный Луг Бабочек",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted butterfly meadow background, vibrant wildflower meadow with thousands of glowing magical butterflies, soft golden hour lighting with floating pollen sparkles, ancient stone fountain with glowing water in center, ethereal mist with floating magical particles, sense of gentle wonder and natural magic, vibrant pink-purple-gold color palette with glowing butterfly accents, detailed meadow environment with magical butterfly effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Cosmic Void Temple / Храм Космической Пустоты",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, cosmic void temple background, ancient temple floating in cosmic void with star-filled backdrop, soft ethereal lighting from embedded crystals and distant stars, floating stone platforms connected by bridges of light, ethereal mist with floating magical star particles, ancient runes glowing softly on temple walls, sense of cosmic mystery and ancient power, cool purple-blue-black color palette with glowing magical accents, detailed cosmic temple environment with magical space elements, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Autumn Forest / Волшебный Осенний Лес",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical autumn forest background, ancient forest with vibrant autumn foliage in gold-red-orange, soft golden hour lighting filtering through colorful canopy, floating magical leaves with sparkling particle trails, ancient stone path with glowing moss and runes, ethereal mist with floating magical sparkles, sense of peaceful transition and natural magic, warm gold-red-orange color palette with glowing magical accents, detailed autumn forest environment with magical foliage effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Ice Garden / Зачарованный Ледяной Сад",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted ice garden background, magical garden with crystalline ice flowers and frozen fountains, soft blue-white ambient lighting with prism reflections, floating snowflakes with magical sparkle trails, ancient ice statues with glowing runes, ethereal mist with floating magical ice particles, sense of serene beauty and frozen magic, cool blue-white-silver color palette with glowing magical accents, detailed ice garden environment with magical frozen elements, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Ancient Sky Temple Ruins / Руины Древнего Небесного Храма",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, ancient sky temple ruins background, majestic temple ruins floating among clouds with broken pillars, soft golden hour lighting with volumetric clouds below, glowing magical runes still active on broken stone, ethereal mist rolling through ruined corridors, floating magical particles with sparkling trails, sense of lost grandeur and ancient magic, warm gold-white-blue color palette with glowing magical accents, detailed sky temple ruins environment with magical floating elements, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Cherry Blossom Grove / Мистическая Роща Сакуры",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical cherry blossom grove background, ancient cherry blossom trees in full bloom with glowing pink petals, soft golden hour lighting with floating petal sparkles, ancient stone lanterns with gentle magical glow, ethereal mist with floating magical cherry blossom particles, sense of gentle beauty and ephemeral magic, soft pink-gold-white color palette with glowing magical accents, detailed cherry blossom grove environment with magical petal effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Desert Mirage / Зачарованный Пустынный Мираж",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted desert mirage background, surreal desert landscape with floating crystal oases, soft golden hour lighting with heat haze distortion effects, glowing magical water with rainbow refractions, ancient stone ruins half-buried in sand with glowing runes, ethereal mist with floating magical sand particles, sense of mysterious beauty and desert magic, warm gold-orange-purple color palette with glowing magical accents, detailed desert mirage environment with magical oasis elements, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Cosmic Aurora Forest / Лес Космического Сияния",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, cosmic aurora forest background, ancient forest under dancing cosmic aurora in vibrant colors, soft ethereal lighting from aurora and glowing flora, floating magical spores with sparkling particle trails, ancient stone circle with glowing cosmic runes, ethereal mist with floating magical star particles, sense of cosmic wonder and forest magic, vibrant purple-blue-green-pink color palette with glowing magical accents, detailed cosmic forest environment with magical aurora effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Mushroom Circle / Зачарованный Круг Грибов",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted mushroom circle background, magical circle of glowing mushrooms in vibrant colors, soft ambient glow from bioluminescent fungi creating magical lighting, floating magical spores with sparkling particle trails, ancient stone altar with glowing runes in center, ethereal mist with floating magical particles, sense of hidden fairy magic and natural wonder, vibrant green-blue-purple-pink color palette with glowing magical accents, detailed mushroom circle environment with magical bioluminescence, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Ancient Sunken City / Древний Затонувший Город",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, ancient sunken city background, majestic underwater ruins of lost civilization with stone buildings, soft filtered sunlight creating god rays through water, glowing magical crystals embedded in ancient stone, floating magical particles with sparkling trails in water, ethereal mist with floating magical water particles, sense of lost history and underwater magic, cool blue-green-purple color palette with glowing magical accents, detailed sunken city environment with magical underwater elements, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Twilight Canyon / Волшебный Сумеречный Каньон",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical twilight canyon background, majestic canyon at twilight with glowing crystal formations, soft purple-pink ambient lighting from magical crystals, floating magical particles with sparkling trails in canyon air, ancient stone bridges with glowing runes connecting canyon walls, ethereal mist with floating magical sparkles, sense of mysterious beauty and canyon magic, vibrant purple-pink-blue color palette with glowing magical accents, detailed twilight canyon environment with magical crystal effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Stormy Coast / Зачарованный Штормовой Берег",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted stormy coast background, dramatic rocky coastline under stormy sky with lightning, soft dramatic lighting from lightning illuminating crashing waves, glowing magical sea foam with sparkling particle trails, ancient stone lighthouse with glowing magical beacon, ethereal mist with floating magical storm particles, sense of dramatic power and coastal magic, cool blue-gray-purple color palette with glowing magical lightning accents, detailed stormy coast environment with magical storm effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Bamboo Forest / Мистический Бамбуковый Лес",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical bamboo forest background, ancient bamboo forest with towering glowing bamboo stalks, soft filtered sunlight creating dappled light patterns, floating magical bamboo leaves with sparkling particle trails, ancient stone path with glowing moss and runes, ethereal mist with floating magical bamboo particles, sense of peaceful wisdom and bamboo magic, soft green-gold-white color palette with glowing magical accents, detailed bamboo forest environment with magical bamboo effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Volcanic Spring / Зачарованный Вулканический Источник",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted volcanic spring background, magical hot spring with glowing mineral-rich water, soft warm lighting from volcanic activity and glowing crystals, floating magical steam with sparkling particle trails, ancient stone formations with glowing runes around spring, ethereal mist with floating magical mineral particles, sense of primal power and healing magic, warm orange-red-blue color palette with glowing magical accents, detailed volcanic spring environment with magical mineral effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Cosmic Desert of Stars / Космическая Пустыня Звёзд",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, cosmic desert of stars background, surreal desert landscape under star-filled cosmic sky, soft ethereal lighting from stars and glowing sand crystals, floating magical sand particles with sparkling trails, ancient stone monoliths with glowing cosmic runes, ethereal mist with floating magical star particles, sense of cosmic wonder and desert mystery, cool purple-blue-black color palette with glowing magical star accents, detailed cosmic desert environment with magical cosmic elements, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Lavender Fields / Зачарованные Лавандовые Поля",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted lavender fields background, endless fields of glowing lavender in soft purple hues, soft golden hour lighting with floating pollen sparkles, ancient stone windmill with glowing magical runes, ethereal mist with floating magical lavender particles, sense of peaceful romance and floral magic, soft purple-pink-gold color palette with glowing magical accents, detailed lavender fields environment with magical floral effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Glacier Cathedral / Мистический Ледниковый Собор",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical glacier cathedral background, majestic natural cathedral formed by glacier ice formations, soft blue-white ambient lighting with prism reflections from ice, floating magical ice particles with sparkling trails, ancient ice pillars with glowing runes carved into ice, ethereal mist with floating magical frost particles, sense of serene power and frozen magic, cool blue-white-silver color palette with glowing magical accents, detailed glacier cathedral environment with magical ice effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Sunset Cliffs / Зачарованные Закатные Утёсы",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted sunset cliffs background, dramatic coastal cliffs at sunset with golden-orange sky, soft warm lighting casting long dramatic shadows on rock, glowing magical sea spray with sparkling particle trails, ancient stone archways with glowing runes on cliff face, ethereal mist with floating magical sunset particles, sense of dramatic beauty and coastal magic, warm gold-orange-purple color palette with glowing magical accents, detailed sunset cliffs environment with magical coastal effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Floating Lantern Festival / Волшебный Фестиваль Парящих Фонарей",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical floating lantern festival background, peaceful night sky filled with thousands of glowing floating lanterns, soft warm lighting from lanterns creating magical ambiance, ancient temple silhouettes in distance with glowing accents, ethereal mist with floating magical lantern particles, sense of peaceful celebration and wish magic, warm gold-orange-purple color palette with glowing lantern accents, detailed lantern festival environment with magical floating effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Crystal Bridge / Зачарованный Кристальный Мост",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted crystal bridge background, majestic bridge made of glowing crystals spanning magical chasm, soft ambient glow from crystals creating prismatic lighting effects, floating magical particles with sparkling trails around bridge, ancient stone pillars with glowing runes supporting bridge, ethereal mist with floating magical crystal particles, sense of wonder and magical architecture, vibrant purple-blue-pink-gold color palette with glowing magical accents, detailed crystal bridge environment with magical prismatic effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Foggy Valley / Мистическая Туманная Долина",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical foggy valley background, peaceful valley shrouded in thick ethereal fog at dawn, soft diffused lighting creating mysterious atmospheric depth, glowing magical will-o-wisps floating above fog, ancient stone ruins emerging from fog with glowing runes, ethereal mist with floating magical fog particles, sense of mysterious peace and valley magic, cool blue-gray-purple color palette with glowing magical accents, detailed foggy valley environment with magical atmospheric effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Moonflower Garden / Сад Лунных Цветов",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted moonflower garden background, magical garden with glowing moonflowers that bloom only at night, soft moonlight creating silver ambient lighting with flower glow, floating magical pollen with sparkling particle trails, ancient stone fountain with glowing moon water in center, ethereal mist with floating magical flower particles, sense of nocturnal beauty and lunar magic, cool silver-blue-purple color palette with glowing magical flower accents, detailed moonflower garden environment with magical nocturnal effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Ancient Sky Whale Migration / Древняя Миграция Небесных Китов",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, ancient sky whale migration background, majestic sky whales swimming through clouds at sunset, soft golden hour lighting with volumetric clouds and whale silhouettes, glowing magical trails following whales with sparkling particle effects, ancient floating islands with glowing runes in distance, ethereal mist with floating magical cloud particles, sense of epic wonder and sky magic, warm gold-blue-purple color palette with glowing magical accents, detailed sky whale environment with magical migration effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Twilight Marsh / Зачарованное Сумеречное Болото",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted twilight marsh background, mysterious marsh at twilight with glowing bioluminescent flora, soft purple-pink ambient lighting with floating magical spores, ancient twisted trees with glowing runes carved into bark, ethereal mist with floating magical marsh particles, sense of mysterious beauty and swamp magic, vibrant purple-blue-green color palette with glowing magical accents, detailed twilight marsh environment with magical bioluminescence effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Starlight Meadow / Волшебный Луг Звёздного Света",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical starlight meadow background, peaceful meadow under brilliant starry sky with milky way, soft starlight creating gentle ambient lighting with flower glow, floating magical star particles with sparkling trails, ancient stone circle with glowing celestial runes in center, ethereal mist with floating magical star particles, sense of cosmic peace and meadow magic, cool blue-purple-silver color palette with glowing magical star accents, detailed starlight meadow environment with magical celestial effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Crystal Waterfall / Зачарованный Кристальный Водопад",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted crystal waterfall background, majestic waterfall flowing over glowing crystal formations, soft ambient glow from crystals creating rainbow refractions in water, floating magical water droplets with sparkling particle trails, ancient stone altar with glowing runes at waterfall base, ethereal mist with floating magical crystal particles, sense of serene power and water magic, vibrant rainbow-blue-green color palette with glowing magical accents, detailed crystal waterfall environment with magical refraction effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Ancient Oak Grove / Мистическая Роща Древних Дубов",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical ancient oak grove background, ancient oak trees with massive trunks and glowing magical bark, soft filtered sunlight creating dappled light with floating pollen, floating magical acorns with sparkling particle trails, ancient stone circle with glowing nature runes among roots, ethereal mist with floating magical leaf particles, sense of ancient wisdom and forest magic, warm green-gold-brown color palette with glowing magical accents, detailed oak grove environment with magical tree effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Aurora Lake / Зачарованное Озеро Северного Сияния",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted aurora lake background, peaceful lake reflecting dancing aurora borealis in vibrant colors, soft ethereal lighting from aurora creating magical water reflections, floating magical aurora particles with sparkling trails, ancient stone dock with glowing runes extending into lake, ethereal mist with floating magical aurora particles, sense of serene wonder and northern magic, vibrant green-purple-blue-pink color palette with glowing magical aurora accents, detailed aurora lake environment with magical reflection effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Floating Market / Волшебный Парящий Рынок",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical floating market background, bustling floating market with magical stalls suspended in clouds, soft golden hour lighting with glowing magical lanterns and goods, floating magical items with sparkling particle trails between stalls, ancient floating platforms with glowing runes supporting market, ethereal mist with floating magical market particles, sense of vibrant wonder and sky commerce magic, warm gold-purple-blue color palette with glowing magical accents, detailed floating market environment with magical commerce effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Desert Night Sky / Зачарованное Ночное Небо Пустыни",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted desert night sky background, vast desert under brilliant starry sky with meteor shower, soft starlight creating gentle ambient lighting on sand dunes, floating magical sand particles with sparkling trails in night air, ancient stone monoliths with glowing celestial runes in distance, ethereal mist with floating magical star particles, sense of cosmic wonder and desert night magic, cool blue-purple-black color palette with glowing magical star accents, detailed desert night environment with magical celestial effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Enchanted Library / Мистическая Зачарованная Библиотека",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical enchanted library background, endless library with floating books and glowing magical tomes, soft warm ambient lighting from magical orbs and candles, floating magical scrolls with sparkling particle trails between shelves, ancient wooden shelves with glowing runes carved into wood, ethereal mist with floating magical knowledge particles, sense of infinite wisdom and arcane magic, warm gold-purple-brown color palette with glowing magical accents, detailed enchanted library environment with magical knowledge effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Twilight River / Зачарованная Сумеречная Река",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted twilight river background, peaceful river at twilight with glowing magical water, soft purple-pink ambient lighting with floating magical water sparkles, ancient stone bridges with glowing runes spanning river, ethereal mist with floating magical river particles, sense of peaceful flow and water magic, vibrant purple-blue-pink color palette with glowing magical water accents, detailed twilight river environment with magical water effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Crystal Cavern Lake / Волшебное Озеро в Кристальной Пещере",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical crystal cavern lake background, serene underground lake surrounded by glowing crystal formations, soft ambient glow from crystals creating magical water reflections, floating magical water particles with sparkling trails on lake surface, ancient stone altar with glowing runes on lake island, ethereal mist with floating magical crystal particles, sense of hidden tranquility and crystal magic, vibrant purple-blue-pink-gold color palette with glowing magical accents, detailed crystal cavern lake environment with magical reflection effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Autumn Lake / Зачарованное Осеннее Озеро",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted autumn lake background, peaceful lake surrounded by vibrant autumn foliage in gold-red-orange, soft golden hour lighting creating magical water reflections, floating magical autumn leaves with sparkling particle trails on water, ancient stone dock with glowing runes extending into lake, ethereal mist with floating magical leaf particles, sense of peaceful transition and autumn magic, warm gold-red-orange color palette with glowing magical accents, detailed autumn lake environment with magical foliage effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Foggy Forest Path / Мистическая Туманная Лесная Тропа",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical foggy forest path background, ancient forest path shrouded in thick ethereal fog, soft diffused lighting creating mysterious atmospheric depth, glowing magical will-o-wisps floating along path, ancient stone markers with glowing runes along path edges, ethereal mist with floating magical forest particles, sense of mysterious journey and forest magic, cool blue-gray-green color palette with glowing magical accents, detailed foggy forest path environment with magical atmospheric effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Moonlit Garden / Зачарованный Лунный Сад",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted moonlit garden background, magical garden under full moon with glowing nocturnal flowers, soft moonlight creating silver ambient lighting with flower glow, floating magical moon petals with sparkling particle trails, ancient stone gazebo with glowing runes in garden center, ethereal mist with floating magical moon particles, sense of nocturnal romance and lunar magic, cool silver-blue-purple color palette with glowing magical flower accents, detailed moonlit garden environment with magical nocturnal effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Floating Island Sanctuary / Святилище Парящего Острова",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical floating island sanctuary background, peaceful floating island sanctuary with ancient temple and gardens, soft golden hour lighting with volumetric clouds below island, glowing magical flora with sparkling particle trails around sanctuary, ancient stone pathways with glowing runes connecting sacred sites, ethereal mist with floating magical sanctuary particles, sense of peaceful sanctuary and sky magic, warm gold-blue-purple color palette with glowing magical accents, detailed floating island environment with magical sanctuary effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Stormy Mountain Peak / Зачарованная Штормовая Горная Вершина",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted stormy mountain peak background, dramatic mountain peak under stormy sky with lightning and clouds, soft dramatic lighting from lightning illuminating rocky peak, glowing magical storm particles with sparkling trails in air, ancient stone shrine with glowing runes on peak summit, ethereal mist with floating magical storm particles, sense of epic power and mountain magic, cool blue-gray-purple color palette with glowing magical lightning accents, detailed stormy mountain environment with magical storm effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Enchanted Waterfall Pool / Мистический Зачарованный Водоём у Водопада",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical enchanted waterfall pool background, serene pool at base of magical waterfall with glowing water, soft ambient glow from magical water creating rainbow refractions, floating magical water droplets with sparkling particle trails, ancient stone altar with glowing runes at pool edge, ethereal mist with floating magical waterfall particles, sense of serene purification and water magic, vibrant rainbow-blue-green color palette with glowing magical accents, detailed waterfall pool environment with magical water effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Twilight Meadow / Зачарованный Сумеречный Луг",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted twilight meadow background, peaceful wildflower meadow at twilight with soft purple-pink sky, glowing magical flowers with sparkling particle trails, ancient stone circle with glowing runes in meadow center, ethereal mist with floating magical twilight particles, sense of peaceful transition and meadow magic, vibrant purple-pink-gold color palette with glowing magical accents, detailed twilight meadow environment with magical flower effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Crystal Forest / Волшебный Кристальный Лес",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical crystal forest background, ancient forest with trees made of glowing crystals in vibrant colors, soft ambient glow from crystals creating magical prismatic lighting, floating magical crystal particles with sparkling trails in forest air, ancient stone path with glowing runes through crystal forest, ethereal mist with floating magical crystal particles, sense of wonder and crystal forest magic, vibrant purple-blue-pink-gold color palette with glowing magical accents, detailed crystal forest environment with magical prismatic effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Moonlit Castle / Зачарованный Замок при Лунном Свете",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted moonlit castle background, majestic castle on cliff under full moon with glowing windows, soft moonlight creating silver ambient lighting on stone walls, floating magical castle particles with sparkling trails in night air, ancient stone courtyard with glowing runes and magical fountains, ethereal mist with floating magical moon particles, sense of regal mystery and castle magic, cool silver-blue-purple color palette with glowing magical accents, detailed moonlit castle environment with magical castle effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Enchanted Canyon River / Мистическая Зачарованная Речка в Каньоне",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical enchanted canyon river background, serene river flowing through canyon with glowing magical water, soft ambient glow from magical water creating prismatic reflections on canyon walls, floating magical water particles with sparkling trails on river surface, ancient stone bridges with glowing runes spanning canyon, ethereal mist with floating magical river particles, sense of peaceful flow and canyon magic, vibrant rainbow-blue-green color palette with glowing magical accents, detailed canyon river environment with magical water effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Starry Night Garden / Зачарованный Звёздный Ночной Сад",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted starry night garden background, magical garden under brilliant starry sky with glowing nocturnal flora, soft starlight creating gentle ambient lighting with flower glow, floating magical star petals with sparkling particle trails, ancient stone gazebo with glowing celestial runes in garden center, ethereal mist with floating magical star particles, sense of cosmic romance and garden magic, cool blue-purple-silver color palette with glowing magical star accents, detailed starry night garden environment with magical celestial effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Floating Cloud Temple / Волшебный Парящий Облачный Храм",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical floating cloud temple background, majestic temple floating on clouds with elegant golden architecture, soft golden hour lighting with volumetric clouds surrounding temple, glowing magical lanterns with sparkling particle trails floating around temple, ancient stone pathways with glowing runes connecting temple structures, ethereal mist with floating magical cloud particles, sense of divine peace and sky temple magic, warm gold-white-blue color palette with glowing magical accents, detailed floating cloud temple environment with magical sky effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Twilight Forest Lake / Зачарованное Сумеречное Лесное Озеро",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted twilight forest lake background, peaceful forest lake at twilight with glowing magical water, soft purple-pink ambient lighting with magical water reflections, floating magical water lilies with sparkling particle trails on lake surface, ancient stone dock with glowing runes extending into lake, ethereal mist with floating magical twilight particles, sense of peaceful transition and forest lake magic, vibrant purple-blue-pink color palette with glowing magical accents, detailed twilight forest lake environment with magical water effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Enchanted Mountain Spring / Мистический Зачарованный Горный Источник",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical enchanted mountain spring background, serene mountain spring with glowing magical water flowing from rocks, soft ambient glow from magical water creating sparkling reflections, floating magical water droplets with sparkling particle trails, ancient stone altar with glowing runes near spring source, ethereal mist with floating magical spring particles, sense of pure renewal and mountain magic, cool blue-green-silver color palette with glowing magical accents, detailed mountain spring environment with magical water effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Cosmic Garden / Зачарованный Космический Сад",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted cosmic garden background, surreal garden floating in cosmic space with glowing celestial flora, soft ethereal lighting from stars and nebulae creating magical ambiance, floating magical cosmic petals with sparkling particle trails, ancient stone structures with glowing cosmic runes among celestial plants, ethereal mist with floating magical star particles, sense of cosmic wonder and garden magic, vibrant purple-blue-pink-gold color palette with glowing magical cosmic accents, detailed cosmic garden environment with magical space effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Enchanted Waterfall Cave / Волшебная Зачарованная Пещера за Водопадом",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical enchanted waterfall cave background, hidden cave behind magical waterfall with glowing crystal formations, soft filtered light creating rainbow refractions through waterfall onto crystals, floating magical water droplets with sparkling particle trails in cave air, ancient stone altar with glowing runes in cave center, ethereal mist with floating magical crystal particles, sense of hidden sanctuary and waterfall magic, vibrant rainbow-blue-green color palette with glowing magical accents, detailed waterfall cave environment with magical refraction effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Moonlit Forest Path / Зачарованная Лунная Лесная Тропа",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted moonlit forest path background, ancient forest path under full moon with glowing magical flora, soft moonlight creating silver ambient lighting with dappled shadows, floating magical moon leaves with sparkling particle trails along path, ancient stone markers with glowing runes along path edges, ethereal mist with floating magical moon particles, sense of peaceful journey and forest moon magic, cool silver-blue-purple color palette with glowing magical accents, detailed moonlit forest path environment with magical moon effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Enchanted Desert Oasis / Мистический Зачарованный Пустынный Оазис",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical enchanted desert oasis background, peaceful oasis in desert with glowing magical water and flora, soft golden hour lighting with magical water reflections on sand, floating magical oasis particles with sparkling trails in desert air, ancient stone ruins with glowing runes around oasis edge, ethereal mist with floating magical oasis particles, sense of hidden sanctuary and desert magic, warm gold-blue-purple color palette with glowing magical accents, detailed desert oasis environment with magical water effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Twilight Mountain Lake / Зачарованное Сумеречное Горное Озеро",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted twilight mountain lake background, serene mountain lake at twilight with glowing magical water, soft purple-pink ambient lighting with magical mountain reflections, floating magical mountain flowers with sparkling particle trails on lake, ancient stone dock with glowing runes extending into lake, ethereal mist with floating magical twilight particles, sense of peaceful transition and mountain lake magic, vibrant purple-blue-pink color palette with glowing magical accents, detailed twilight mountain lake environment with magical reflection effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Enchanted Crystal Garden / Волшебный Зачарованный Кристальный Сад",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical enchanted crystal garden background, magical garden with glowing crystal flowers in vibrant colors, soft ambient glow from crystals creating magical prismatic lighting, floating magical crystal petals with sparkling particle trails, ancient stone gazebo with glowing runes in garden center, ethereal mist with floating magical crystal particles, sense of wonder and crystal garden magic, vibrant purple-blue-pink-gold color palette with glowing magical accents, detailed crystal garden environment with magical prismatic effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Starlit Canyon / Зачарованный Звёздный Каньон",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted starlit canyon background, majestic canyon under brilliant starry sky with glowing crystal formations, soft starlight creating gentle ambient lighting with crystal glow, floating magical star particles with sparkling trails in canyon air, ancient stone bridges with glowing celestial runes spanning canyon, ethereal mist with floating magical star particles, sense of cosmic wonder and canyon magic, cool blue-purple-black color palette with glowing magical star accents, detailed starlit canyon environment with magical celestial effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Enchanted Foggy Lake / Мистическое Зачарованное Туманное Озеро",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical enchanted foggy lake background, peaceful lake shrouded in thick ethereal fog at dawn, soft diffused lighting creating mysterious atmospheric depth on water, glowing magical will-o-wisps floating above foggy lake surface, ancient stone dock with glowing runes emerging from fog, ethereal mist with floating magical fog particles, sense of mysterious peace and lake magic, cool blue-gray-purple color palette with glowing magical accents, detailed foggy lake environment with magical atmospheric effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Moonlit Cliffside / Зачарованный Лунный Утёс",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted moonlit cliffside background, dramatic cliffside under full moon overlooking magical sea, soft moonlight creating silver ambient lighting on rock face, floating magical sea spray with sparkling particle trails, ancient stone shrine with glowing runes on cliff edge, ethereal mist with floating magical moon particles, sense of dramatic beauty and coastal moon magic, cool silver-blue-purple color palette with glowing magical accents, detailed moonlit cliffside environment with magical coastal effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Enchanted Twilight Forest / Волшебный Зачарованный Сумеречный Лес",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical enchanted twilight forest background, ancient forest at twilight with glowing magical flora in vibrant colors, soft purple-pink ambient lighting with floating magical pollen, floating magical twilight leaves with sparkling particle trails, ancient stone path with glowing runes through magical forest, ethereal mist with floating magical twilight particles, sense of peaceful transition and forest magic, vibrant purple-pink-gold color palette with glowing magical accents, detailed twilight forest environment with magical twilight effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Cosmic Waterfall / Зачарованный Космический Водопад",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted cosmic waterfall background, surreal waterfall flowing through cosmic space with glowing magical water, soft ethereal lighting from stars and nebulae creating magical water glow, floating magical cosmic water particles with sparkling trails, ancient stone altar with glowing cosmic runes at waterfall base, ethereal mist with floating magical cosmic particles, sense of cosmic wonder and waterfall magic, vibrant purple-blue-pink-gold color palette with glowing magical cosmic accents, detailed cosmic waterfall environment with magical space effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Enchanted Moonlit Valley / Мистическая Зачарованная Лунная Долина",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical enchanted moonlit valley background, peaceful valley under full moon with glowing magical flora, soft moonlight creating silver ambient lighting with valley glow, floating magical moon flowers with sparkling particle trails, ancient stone circle with glowing lunar runes in valley center, ethereal mist with floating magical moon particles, sense of peaceful lunar beauty and valley magic, cool silver-blue-purple color palette with glowing magical accents, detailed moonlit valley environment with magical lunar effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Starry Mountain Peak / Зачарованная Звёздная Горная Вершина",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted starry mountain peak background, majestic mountain peak under brilliant starry sky with glowing magical crystals, soft starlight creating gentle ambient lighting on rocky peak, floating magical star particles with sparkling trails in mountain air, ancient stone shrine with glowing celestial runes on peak summit, ethereal mist with floating magical star particles, sense of cosmic wonder and mountain magic, cool blue-purple-black color palette with glowing magical star accents, detailed starry mountain environment with magical celestial effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Enchanted Twilight Canyon / Волшебный Зачарованный Сумеречный Каньон",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical enchanted twilight canyon background, majestic canyon at twilight with glowing magical crystal formations, soft purple-pink ambient lighting with magical crystal glow, floating magical twilight particles with sparkling trails in canyon air, ancient stone bridges with glowing runes connecting canyon walls, ethereal mist with floating magical twilight particles, sense of mysterious beauty and canyon magic, vibrant purple-pink-blue color palette with glowing magical accents, detailed twilight canyon environment with magical crystal effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Cosmic Forest / Зачарованный Космический Лес",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted cosmic forest background, ancient forest floating in cosmic space with glowing celestial trees, soft ethereal lighting from stars and nebulae creating magical forest glow, floating magical cosmic leaves with sparkling particle trails, ancient stone path with glowing cosmic runes through celestial forest, ethereal mist with floating magical cosmic particles, sense of cosmic wonder and forest magic, vibrant purple-blue-pink-gold color palette with glowing magical cosmic accents, detailed cosmic forest environment with magical space effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Enchanted Starlit Lake / Мистическое Зачарованное Звёздное Озеро",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical enchanted starlit lake background, peaceful lake under brilliant starry sky with glowing magical water, soft starlight creating gentle ambient lighting with magical water reflections, floating magical star flowers with sparkling particle trails on lake surface, ancient stone dock with glowing celestial runes extending into lake, ethereal mist with floating magical star particles, sense of cosmic peace and lake magic, cool blue-purple-silver color palette with glowing magical star accents, detailed starlit lake environment with magical celestial effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Moonlit Waterfall / Зачарованный Лунный Водопад",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted moonlit waterfall background, majestic waterfall under full moon with glowing magical water, soft moonlight creating silver ambient lighting with water sparkle, floating magical moon droplets with sparkling particle trails, ancient stone altar with glowing lunar runes at waterfall base, ethereal mist with floating magical moon particles, sense of serene lunar beauty and waterfall magic, cool silver-blue-purple color palette with glowing magical accents, detailed moonlit waterfall environment with magical lunar effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Enchanted Cosmic Meadow / Волшебный Зачарованный Космический Луг",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical enchanted cosmic meadow background, surreal meadow floating in cosmic space with glowing celestial flowers, soft ethereal lighting from stars and nebulae creating magical meadow glow, floating magical cosmic petals with sparkling particle trails, ancient stone circle with glowing cosmic runes in meadow center, ethereal mist with floating magical cosmic particles, sense of cosmic wonder and meadow magic, vibrant purple-blue-pink-gold color palette with glowing magical cosmic accents, detailed cosmic meadow environment with magical space effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Twilight Cosmic Lake / Зачарованное Сумеречное Космическое Озеро",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted twilight cosmic lake background, serene cosmic lake at twilight with glowing magical celestial water, soft purple-pink ambient lighting with magical cosmic water reflections, floating magical cosmic water lilies with sparkling particle trails on lake, ancient stone dock with glowing celestial runes extending into cosmic lake, ethereal mist with floating magical cosmic particles, sense of peaceful transition and cosmic lake magic, vibrant purple-blue-pink color palette with glowing magical cosmic accents, detailed twilight cosmic lake environment with magical celestial effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Enchanted Starlit Forest / Мистический Зачарованный Звёздный Лес",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical enchanted starlit forest background, ancient forest under brilliant starry sky with glowing magical flora, soft starlight creating gentle ambient lighting with magical forest glow, floating magical star leaves with sparkling particle trails, ancient stone path with glowing celestial runes through starlit forest, ethereal mist with floating magical star particles, sense of cosmic peace and forest magic, cool blue-purple-silver color palette with glowing magical star accents, detailed starlit forest environment with magical celestial effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Cosmic Twilight Garden / Зачарованный Космический Сумеречный Сад",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted cosmic twilight garden background, surreal garden floating in cosmic space at twilight with glowing celestial flora, soft purple-pink ambient lighting from stars and nebulae creating magical garden glow, floating magical cosmic twilight petals with sparkling particle trails, ancient stone gazebo with glowing celestial runes in garden center, ethereal mist with floating magical cosmic particles, sense of cosmic wonder and twilight garden magic, vibrant purple-pink-blue-gold color palette with glowing magical cosmic accents, detailed cosmic twilight garden environment with magical space effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Enchanted Starlit Canyon / Волшебный Зачарованный Звёздный Каньон",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical enchanted starlit canyon background, majestic canyon under brilliant starry sky with glowing magical crystals and flora, soft starlight creating gentle ambient lighting with crystal and flower glow, floating magical star particles with sparkling trails in canyon air, ancient stone bridges with glowing celestial runes spanning starlit canyon, ethereal mist with floating magical star particles, sense of cosmic wonder and canyon magic, cool blue-purple-black color palette with glowing magical star accents, detailed starlit canyon environment with magical celestial effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Cosmic Moonlit Lake / Зачарованное Космическое Лунное Озеро",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted cosmic moonlit lake background, serene cosmic lake under full moon with glowing magical celestial water, soft moonlight creating silver ambient lighting with magical cosmic water reflections, floating magical cosmic moon flowers with sparkling particle trails on lake surface, ancient stone dock with glowing celestial lunar runes extending into cosmic lake, ethereal mist with floating magical cosmic moon particles, sense of peaceful lunar beauty and cosmic lake magic, cool silver-blue-purple color palette with glowing magical cosmic accents, detailed cosmic moonlit lake environment with magical celestial lunar effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Enchanted Cosmic Twilight Forest / Мистический Зачарованный Космический Сумеречный Лес",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical enchanted cosmic twilight forest background, ancient cosmic forest floating in space at twilight with glowing celestial flora, soft purple-pink ambient lighting from stars and nebulae creating magical forest glow, floating magical cosmic twilight leaves with sparkling particle trails, ancient stone path with glowing celestial runes through cosmic twilight forest, ethereal mist with floating magical cosmic particles, sense of cosmic wonder and twilight forest magic, vibrant purple-pink-blue-gold color palette with glowing magical cosmic accents, detailed cosmic twilight forest environment with magical space effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Cosmic Starlit Garden / Зачарованный Космический Звёздный Сад",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted cosmic starlit garden background, surreal garden floating in cosmic space under brilliant starry sky with glowing celestial flora, soft starlight creating gentle ambient lighting with magical cosmic flower glow, floating magical cosmic star petals with sparkling particle trails, ancient stone gazebo with glowing celestial runes in cosmic starlit garden center, ethereal mist with floating magical cosmic star particles, sense of cosmic wonder and starlit garden magic, cool blue-purple-silver color palette with glowing magical cosmic star accents, detailed cosmic starlit garden environment with magical celestial effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Enchanted Cosmic Moonlit Valley / Волшебная Зачарованная Космическая Лунная Долина",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical enchanted cosmic moonlit valley background, peaceful cosmic valley floating in space under full moon with glowing magical celestial flora, soft moonlight creating silver ambient lighting with magical cosmic valley glow, floating magical cosmic moon flowers with sparkling particle trails, ancient stone circle with glowing celestial lunar runes in cosmic valley center, ethereal mist with floating magical cosmic moon particles, sense of peaceful lunar beauty and cosmic valley magic, cool silver-blue-purple color palette with glowing magical cosmic accents, detailed cosmic moonlit valley environment with magical celestial lunar effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Cosmic Twilight Mountain Peak / Зачарованная Космическая Сумеречная Горная Вершина",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted cosmic twilight mountain peak background, majestic cosmic mountain peak floating in space at twilight with glowing magical celestial crystals, soft purple-pink ambient lighting from stars and nebulae creating magical peak glow, floating magical cosmic twilight particles with sparkling trails in cosmic mountain air, ancient stone shrine with glowing celestial runes on cosmic peak summit, ethereal mist with floating magical cosmic particles, sense of cosmic wonder and twilight mountain magic, vibrant purple-pink-blue-gold color palette with glowing magical cosmic accents, detailed cosmic twilight mountain environment with magical celestial effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Enchanted Cosmic Starlit Meadow / Мистический Зачарованный Космический Звёздный Луг",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical enchanted cosmic starlit meadow background, surreal cosmic meadow floating in space under brilliant starry sky with glowing celestial flowers, soft starlight creating gentle ambient lighting with magical cosmic meadow glow, floating magical cosmic star petals with sparkling particle trails, ancient stone circle with glowing celestial runes in cosmic starlit meadow center, ethereal mist with floating magical cosmic star particles, sense of cosmic peace and starlit meadow magic, cool blue-purple-silver color palette with glowing magical cosmic star accents, detailed cosmic starlit meadow environment with magical celestial effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Cosmic Moonlit Forest / Зачарованный Космический Лунный Лес",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted cosmic moonlit forest background, ancient cosmic forest floating in space under full moon with glowing magical celestial trees, soft moonlight creating silver ambient lighting with magical cosmic forest glow, floating magical cosmic moon leaves with sparkling particle trails, ancient stone path with glowing celestial lunar runes through cosmic moonlit forest, ethereal mist with floating magical cosmic moon particles, sense of peaceful lunar beauty and cosmic forest magic, cool silver-blue-purple color palette with glowing magical cosmic accents, detailed cosmic moonlit forest environment with magical celestial lunar effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Enchanted Cosmic Twilight Lake / Волшебное Зачарованное Космическое Сумеречное Озеро",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical enchanted cosmic twilight lake background, serene cosmic lake floating in space at twilight with glowing magical celestial water, soft purple-pink ambient lighting from stars and nebulae creating magical cosmic water glow, floating magical cosmic twilight water lilies with sparkling particle trails on cosmic lake surface, ancient stone dock with glowing celestial runes extending into cosmic twilight lake, ethereal mist with floating magical cosmic twilight particles, sense of peaceful transition and cosmic twilight lake magic, vibrant purple-pink-blue color palette with glowing magical cosmic accents, detailed cosmic twilight lake environment with magical celestial effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Cosmic Starlit Canyon / Зачарованный Космический Звёздный Каньон",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted cosmic starlit canyon background, majestic cosmic canyon floating in space under brilliant starry sky with glowing magical celestial crystals and flora, soft starlight creating gentle ambient lighting with magical cosmic crystal and flower glow, floating magical cosmic star particles with sparkling trails in cosmic canyon air, ancient stone bridges with glowing celestial runes spanning cosmic starlit canyon, ethereal mist with floating magical cosmic star particles, sense of cosmic wonder and cosmic canyon magic, cool blue-purple-black color palette with glowing magical cosmic star accents, detailed cosmic starlit canyon environment with magical celestial effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Enchanted Cosmic Moonlit Garden / Мистический Зачарованный Космический Лунный Сад",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical enchanted cosmic moonlit garden background, surreal cosmic garden floating in space under full moon with glowing magical celestial flora, soft moonlight creating silver ambient lighting with magical cosmic flower glow, floating magical cosmic moon petals with sparkling particle trails, ancient stone gazebo with glowing celestial lunar runes in cosmic moonlit garden center, ethereal mist with floating magical cosmic moon particles, sense of peaceful lunar beauty and cosmic garden magic, cool silver-blue-purple color palette with glowing magical cosmic accents, detailed cosmic moonlit garden environment with magical celestial lunar effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Cosmic Twilight Meadow / Зачарованный Космический Сумеречный Луг",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted cosmic twilight meadow background, surreal cosmic meadow floating in space at twilight with glowing magical celestial flowers, soft purple-pink ambient lighting from stars and nebulae creating magical cosmic meadow glow, floating magical cosmic twilight petals with sparkling particle trails, ancient stone circle with glowing celestial runes in cosmic twilight meadow center, ethereal mist with floating magical cosmic twilight particles, sense of peaceful transition and cosmic twilight meadow magic, vibrant purple-pink-blue-gold color palette with glowing magical cosmic accents, detailed cosmic twilight meadow environment with magical celestial effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Enchanted Cosmic Starlit Forest / Волшебный Зачарованный Космический Звёздный Лес",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical enchanted cosmic starlit forest background, ancient cosmic forest floating in space under brilliant starry sky with glowing magical celestial trees, soft starlight creating gentle ambient lighting with magical cosmic forest glow, floating magical cosmic star leaves with sparkling particle trails, ancient stone path with glowing celestial runes through cosmic starlit forest, ethereal mist with floating magical cosmic star particles, sense of cosmic peace and cosmic starlit forest magic, cool blue-purple-silver color palette with glowing magical cosmic star accents, detailed cosmic starlit forest environment with magical celestial effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Cosmic Moonlit Canyon / Зачарованный Космический Лунный Каньон",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted cosmic moonlit canyon background, majestic cosmic canyon floating in space under full moon with glowing magical celestial crystals and flora, soft moonlight creating silver ambient lighting with magical cosmic crystal and flower glow, floating magical cosmic moon particles with sparkling trails in cosmic canyon air, ancient stone bridges with glowing celestial lunar runes spanning cosmic moonlit canyon, ethereal mist with floating magical cosmic moon particles, sense of peaceful lunar beauty and cosmic canyon magic, cool silver-blue-purple color palette with glowing magical cosmic accents, detailed cosmic moonlit canyon environment with magical celestial lunar effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Enchanted Cosmic Twilight Valley / Мистическая Зачарованная Космическая Сумеречная Долина",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical enchanted cosmic twilight valley background, peaceful cosmic valley floating in space at twilight with glowing magical celestial flora, soft purple-pink ambient lighting from stars and nebulae creating magical cosmic valley glow, floating magical cosmic twilight flowers with sparkling particle trails, ancient stone circle with glowing celestial runes in cosmic twilight valley center, ethereal mist with floating magical cosmic twilight particles, sense of peaceful transition and cosmic twilight valley magic, vibrant purple-pink-blue-gold color palette with glowing magical cosmic accents, detailed cosmic twilight valley environment with magical celestial effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Cosmic Starlit Lake / Зачарованное Космическое Звёздное Озеро",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted cosmic starlit lake background, serene cosmic lake floating in space under brilliant starry sky with glowing magical celestial water, soft starlight creating gentle ambient lighting with magical cosmic water reflections, floating magical cosmic star flowers with sparkling particle trails on cosmic lake surface, ancient stone dock with glowing celestial runes extending into cosmic starlit lake, ethereal mist with floating magical cosmic star particles, sense of cosmic peace and cosmic starlit lake magic, cool blue-purple-silver color palette with glowing magical cosmic star accents, detailed cosmic starlit lake environment with magical celestial effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Enchanted Cosmic Moonlit Meadow / Волшебный Зачарованный Космический Лунный Луг",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical enchanted cosmic moonlit meadow background, surreal cosmic meadow floating in space under full moon with glowing magical celestial flowers, soft moonlight creating silver ambient lighting with magical cosmic meadow glow, floating magical cosmic moon petals with sparkling particle trails, ancient stone circle with glowing celestial lunar runes in cosmic moonlit meadow center, ethereal mist with floating magical cosmic moon particles, sense of peaceful lunar beauty and cosmic meadow magic, cool silver-blue-purple color palette with glowing magical cosmic accents, detailed cosmic moonlit meadow environment with magical celestial lunar effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Cosmic Twilight Forest / Зачарованный Космический Сумеречный Лес",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted cosmic twilight forest background, ancient cosmic forest floating in space at twilight with glowing magical celestial trees, soft purple-pink ambient lighting from stars and nebulae creating magical cosmic forest glow, floating magical cosmic twilight leaves with sparkling particle trails, ancient stone path with glowing celestial runes through cosmic twilight forest, ethereal mist with floating magical cosmic twilight particles, sense of peaceful transition and cosmic twilight forest magic, vibrant purple-pink-blue-gold color palette with glowing magical cosmic accents, detailed cosmic twilight forest environment with magical celestial effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Enchanted Cosmic Starlit Valley / Мистическая Зачарованная Космическая Звёздная Долина",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical enchanted cosmic starlit valley background, peaceful cosmic valley floating in space under brilliant starry sky with glowing magical celestial flora, soft starlight creating gentle ambient lighting with magical cosmic valley glow, floating magical cosmic star flowers with sparkling particle trails, ancient stone circle with glowing celestial runes in cosmic starlit valley center, ethereal mist with floating magical cosmic star particles, sense of cosmic peace and cosmic starlit valley magic, cool blue-purple-silver color palette with glowing magical cosmic star accents, detailed cosmic starlit valley environment with magical celestial effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Cosmic Moonlit Twilight Garden / Зачарованный Космический Лунно-Сумеречный Сад",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted cosmic moonlit twilight garden background, surreal cosmic garden floating in space at twilight under full moon with glowing magical celestial flora, soft purple-pink moonlight creating magical ambient lighting with cosmic flower glow, floating magical cosmic moon twilight petals with sparkling particle trails, ancient stone gazebo with glowing celestial lunar runes in cosmic moonlit twilight garden center, ethereal mist with floating magical cosmic moon twilight particles, sense of peaceful lunar twilight beauty and cosmic garden magic, cool silver-blue-purple color palette with glowing magical cosmic accents, detailed cosmic moonlit twilight garden environment with magical celestial lunar effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Enchanted Cosmic Starlit Twilight Meadow / Волшебный Зачарованный Космический Звёздно-Сумеречный Луг",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical enchanted cosmic starlit twilight meadow background, surreal cosmic meadow floating in space at twilight under brilliant starry sky with glowing magical celestial flowers, soft purple-pink starlight creating magical ambient lighting with cosmic meadow glow, floating magical cosmic star twilight petals with sparkling particle trails, ancient stone circle with glowing celestial runes in cosmic starlit twilight meadow center, ethereal mist with floating magical cosmic star twilight particles, sense of cosmic twilight peace and starlit meadow magic, vibrant purple-pink-blue-silver color palette with glowing magical cosmic star accents, detailed cosmic starlit twilight meadow environment with magical celestial effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Cosmic Moonlit Starlit Forest / Зачарованный Космический Лунно-Звёздный Лес",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted cosmic moonlit starlit forest background, ancient cosmic forest floating in space under full moon and brilliant starry sky with glowing magical celestial trees, soft moonlight and starlight creating magical ambient lighting with cosmic forest glow, floating magical cosmic moon star leaves with sparkling particle trails, ancient stone path with glowing celestial lunar runes through cosmic moonlit starlit forest, ethereal mist with floating magical cosmic moon star particles, sense of peaceful lunar stellar beauty and cosmic forest magic, cool silver-blue-purple color palette with glowing magical cosmic star accents, detailed cosmic moonlit starlit forest environment with magical celestial lunar effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Enchanted Cosmic Twilight Moonlit Valley / Мистическая Зачарованная Космическая Сумеречно-Лунная Долина",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical enchanted cosmic twilight moonlit valley background, peaceful cosmic valley floating in space at twilight under full moon with glowing magical celestial flora, soft purple-pink moonlight creating magical ambient lighting with cosmic valley glow, floating magical cosmic twilight moon flowers with sparkling particle trails, ancient stone circle with glowing celestial lunar runes in cosmic twilight moonlit valley center, ethereal mist with floating magical cosmic twilight moon particles, sense of peaceful lunar twilight beauty and cosmic valley magic, cool silver-blue-purple color palette with glowing magical cosmic accents, detailed cosmic twilight moonlit valley environment with magical celestial lunar effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Cosmic Starlit Moonlit Lake / Зачарованное Космическое Звёздно-Лунное Озеро",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted cosmic starlit moonlit lake background, serene cosmic lake floating in space under full moon and brilliant starry sky with glowing magical celestial water, soft moonlight and starlight creating magical ambient lighting with cosmic water reflections, floating magical cosmic star moon flowers with sparkling particle trails on cosmic lake surface, ancient stone dock with glowing celestial lunar runes extending into cosmic starlit moonlit lake, ethereal mist with floating magical cosmic star moon particles, sense of peaceful lunar stellar beauty and cosmic lake magic, cool silver-blue-purple color palette with glowing magical cosmic star accents, detailed cosmic starlit moonlit lake environment with magical celestial lunar effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Enchanted Cosmic Twilight Starlit Canyon / Волшебный Зачарованный Космический Сумеречно-Звёздный Каньон",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical enchanted cosmic twilight starlit canyon background, majestic cosmic canyon floating in space at twilight under brilliant starry sky with glowing magical celestial crystals and flora, soft purple-pink starlight creating magical ambient lighting with cosmic crystal and flower glow, floating magical cosmic twilight star particles with sparkling trails in cosmic canyon air, ancient stone bridges with glowing celestial runes spanning cosmic twilight starlit canyon, ethereal mist with floating magical cosmic twilight star particles, sense of cosmic twilight wonder and canyon magic, vibrant purple-pink-blue-silver color palette with glowing magical cosmic star accents, detailed cosmic twilight starlit canyon environment with magical celestial effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Cosmic Moonlit Twilight Meadow / Зачарованный Космический Лунно-Сумеречный Луг",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted cosmic moonlit twilight meadow background, surreal cosmic meadow floating in space at twilight under full moon with glowing magical celestial flowers, soft purple-pink moonlight creating magical ambient lighting with cosmic meadow glow, floating magical cosmic moon twilight petals with sparkling particle trails, ancient stone circle with glowing celestial lunar runes in cosmic moonlit twilight meadow center, ethereal mist with floating magical cosmic moon twilight particles, sense of peaceful lunar twilight beauty and cosmic meadow magic, cool silver-blue-purple color palette with glowing magical cosmic accents, detailed cosmic moonlit twilight meadow environment with magical celestial lunar effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Mystical Enchanted Cosmic Starlit Moonlit Garden / Мистический Зачарованный Космический Звёздно-Лунный Сад",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, mystical enchanted cosmic starlit moonlit garden background, surreal cosmic garden floating in space under full moon and brilliant starry sky with glowing magical celestial flora, soft moonlight and starlight creating magical ambient lighting with cosmic flower glow, floating magical cosmic star moon petals with sparkling particle trails, ancient stone gazebo with glowing celestial lunar runes in cosmic starlit moonlit garden center, ethereal mist with floating magical cosmic star moon particles, sense of peaceful lunar stellar beauty and cosmic garden magic, cool silver-blue-purple color palette with glowing magical cosmic star accents, detailed cosmic starlit moonlit garden environment with magical celestial lunar effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Enchanted Cosmic Twilight Starlit Moonlit Forest / Зачарованный Космический Сумеречно-Звёздно-Лунный Лес",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, enchanted cosmic twilight starlit moonlit forest background, ancient cosmic forest floating in space at twilight under full moon and brilliant starry sky with glowing magical celestial trees, soft purple-pink moonlight and starlight creating magical ambient lighting with cosmic forest glow, floating magical cosmic twilight star moon leaves with sparkling particle trails, ancient stone path with glowing celestial lunar runes through cosmic twilight starlit moonlit forest, ethereal mist with floating magical cosmic twilight star moon particles, sense of peaceful lunar stellar twilight beauty and cosmic forest magic, vibrant purple-pink-blue-silver color palette with glowing magical cosmic star accents, detailed cosmic twilight starlit moonlit forest environment with magical celestial lunar effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      },
+      {
+        "name": "Magical Enchanted Cosmic Ultimate Sanctuary / Волшебное Зачарованное Космическое Высшее Святилище",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, magical enchanted cosmic ultimate sanctuary background, ultimate cosmic sanctuary floating in space under full moon and brilliant starry sky at twilight with glowing magical celestial architecture and flora, soft purple-pink moonlight and starlight creating magical ambient lighting with cosmic sanctuary glow, floating magical cosmic twilight star moon particles with sparkling trails, ancient celestial structures with glowing divine runes in cosmic ultimate sanctuary center, ethereal mist with floating magical cosmic twilight star moon particles, sense of ultimate peaceful lunar stellar twilight beauty and cosmic sanctuary magic, vibrant purple-pink-blue-silver-gold color palette with glowing magical cosmic star accents, detailed cosmic ultimate sanctuary environment with magical celestial lunar effects, ultra detailed fantasy environment, 8k resolution, masterpiece background art"
+      }
+    ]
+  }
+}

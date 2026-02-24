@@ -1,0 +1,46 @@
+{
+  "categories": {
+    "Fantasy": [
+      {
+        "name": "Epic Greg Rutkowski",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, epic fantasy style, intricate magical atmosphere, painterly fantasy art, volumetric god rays, mystical glow, detailed fantasy illustration, in the style of greg rutkowski and alphonse mucha and frank frazetta, rich vibrant colors, dramatic fantasy scene"
+      },
+      {
+        "name": "Dark Fantasy",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, dark fantasy aesthetic, intricate details, atmospheric depth, ethereal lighting, ancient ruins and magic, concept art style, by greg rutkowski, james gurney, trending on artstation, hyperdetailed, cinematic"
+      },
+      {
+        "name": "Whimsical Mucha",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, whimsical fantasy illustration, soft magical glow, detailed mythical elements, painterly brushstrokes, in the style of alphonse mucha and brian froud, enchanting colors, intricate patterns, masterpiece fantasy art"
+      },
+      {
+        "name": "High Fantasy",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, high fantasy style, majestic castles, glowing runes, ethereal mist, detailed armor and weapons, in the style of frank frazetta and john howe, epic scale, dramatic lighting"
+      },
+      {
+        "name": "Mystical Forest",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, mystical forest fantasy, glowing flora, ancient trees, fairy lights, soft bioluminescence, in the style of studio ghibli fantasy and brian froud, dreamy atmosphere"
+      },
+      {
+        "name": "Steampunk Fantasy",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, steampunk fantasy, brass gears, airships, victorian magic, intricate machinery, in the style of jakub rozalski and benjamin lacombe, warm copper tones"
+      },
+      {
+        "name": "Celtic Myth",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, celtic fantasy, knotwork patterns, druidic runes, misty moors, ancient standing stones, in the style of john duncan and alan lee, emerald green palette"
+      },
+      {
+        "name": "Eldritch Fantasy",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, eldritch fantasy, cosmic horror elements, impossible geometry, tentacle motifs, dark purple glows, in the style of h.r. giger fantasy and zdzisław beksinski"
+      },
+      {
+        "name": "Heroic Fantasy",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, heroic fantasy, muscular warriors, glowing swords, epic battles, dynamic poses, in the style of boris vallejo and julie bell, vibrant heroic colors"
+      },
+      {
+        "name": "Enchanted Fairy Tale",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, enchanted fairy tale fantasy, sparkling magic, delicate wings, soft pastel glows, in the style of arthur rackham and kay nielsen, dreamy whimsical"
+      }
+    ]
+  }
+}

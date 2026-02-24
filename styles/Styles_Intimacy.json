@@ -1,0 +1,46 @@
+{
+  "categories": {
+    "Intimacy": [
+      {
+        "name": "Soft Romantic",
+        "prompt": "soft intimate atmosphere, tender emotional connection, warm candlelight glow lighting, gentle caress implication, romantic mood composition, soft focus bokeh background, blushing skin tone rendering, dreamy haze effect, delicate touch suggestion, loving embrace framing, warm amber color palette"
+      },
+      {
+        "name": "Sensual Teasing",
+        "prompt": "sensual intimacy style, passionate teasing atmosphere, slow building tension composition, heated kiss suggestion, glossy sweat skin rendering subtle, arched pose implication, warm golden hour lighting, intense eye contact detail, breathy whisper suggestion, velvet texture elements, building ecstasy mood"
+      },
+      {
+        "name": "Intense Passion",
+        "prompt": "intense passionate atmosphere, dynamic pose composition, heavy breathing suggestion, sweat-detailed skin rendering, dramatic rim lighting accent, red flushed skin tone, overwhelming rhythm implication, deep emotional connection framing, wild desire expression, high-contrast warm lighting"
+      },
+      {
+        "name": "Brutal Raw",
+        "prompt": "brutal raw intimacy atmosphere, aggressive pose suggestion, high-contrast dramatic lighting, intense expression rendering, sweat-detailed skin texture, dynamic motion blur subtle, dominant-submissive framing, feral lust mood, harsh directional lighting, desaturated base with accent tones"
+      },
+      {
+        "name": "Extreme Overload",
+        "prompt": "extreme intimate atmosphere, surreal composition framing, overwhelming emotion rendering, hyper-detailed expression focus, dramatic chiaroscuro lighting, trembling pose suggestion, absolute submission mood, feral primal energy, ecstatic overload expression, high-saturation accent lighting"
+      },
+      {
+        "name": "Gentle Primal",
+        "prompt": "intimate primal connection atmosphere, fur-texture detail rendering, warm breath suggestion, instinctive pose composition, glossy fur texture detail, heavy breathing implication, raw natural instinct mood, deep emotional bond framing, wild yet tender atmosphere, earthy color palette"
+      },
+      {
+        "name": "Alien Sensual",
+        "prompt": "alien sensual encounter atmosphere, otherworldly pose composition, bioluminescent skin glow effect, ethereal texture rendering, extraterrestrial warmth suggestion, pulsating organic detail, symbiotic connection framing, iridescent slime trail accent, cosmic erotic energy mood, neon-cyan-purple palette"
+      },
+      {
+        "name": "Huge Contrast",
+        "prompt": "extreme size contrast intimacy, dramatic scale composition, impossible proportion suggestion, hyper-detailed tension rendering, glistening stretched texture implication, intense pressure mood, overwhelming fullness framing, mind-breaking depth suggestion, absolute scale domination atmosphere, high-contrast dramatic lighting"
+      },
+      {
+        "name": "Tender Vanilla",
+        "prompt": "tender vanilla intimacy atmosphere, soft kiss suggestion, loving hug composition, gentle caress rendering, romantic whisper implication, warm embrace framing, blushing closeness detail, emotional connection focus, slow sensual rhythm mood, soft focus bokeh background, pastel warm palette"
+      },
+      {
+        "name": "Passionate Wild",
+        "prompt": "passionate wild intimacy atmosphere, heated embrace composition, intense dynamic pose, sweat-glistened skin rendering, loud expression suggestion, arched pleasure framing, feral desire mood, overwhelming ecstasy atmosphere, dynamic motion blur subtle, high-energy color palette"
+      }
+    ]
+  }
+}

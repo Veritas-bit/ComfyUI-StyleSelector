@@ -1,0 +1,46 @@
+{
+  "categories": {
+    "Realism": [
+      {
+        "name": "Raw DSLR",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, photorealistic, ultra realistic, raw photo, dslr shot, canon eos, 50mm lens, f/1.8, sharp focus, detailed skin pores and textures, realistic natural lighting, cinematic color grading, hyperdetailed, 8k resolution, film grain subtle"
+      },
+      {
+        "name": "Hyperreal Portrait",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, hyperrealistic portrait, lifelike details, soft diffused lighting, realistic shadows and highlights, detailed facial features, photoreal skin imperfections, depth of field, professional photography style, 8k hdr"
+      },
+      {
+        "name": "Candid Everyday",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, raw candid realism, everyday photo aesthetic, natural daylight, slight lens flare, realistic casual clothing textures, documentary style, high contrast subtle, ultra detailed, no filters"
+      },
+      {
+        "name": "Studio Pro",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, professional studio realism, sharp controlled lighting, detailed skin and hair, cinematic portrait, high dynamic range, 8k ultra sharp"
+      },
+      {
+        "name": "Natural Overcast",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, natural overcast realism, soft diffused daylight, subtle grain, realistic fabrics and skin, documentary feel, muted natural colors"
+      },
+      {
+        "name": "Cinematic Realism",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, cinematic photorealism, dramatic rim light, detailed textures, shallow depth of field, movie-like color grading, 8k hyperdetailed"
+      },
+      {
+        "name": "Street Photography",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, street realism, candid moment, urban lighting, slight motion blur, authentic textures, documentary vibe, high res"
+      },
+      {
+        "name": "Macro Detail",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, macro realism, extreme close-up detail, pores and hair strands, soft bokeh, ultra sharp focus, lifelike textures"
+      },
+      {
+        "name": "Golden Hour",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, golden hour realism, warm sunset lighting, long shadows, glowing skin, cinematic warmth, detailed environment"
+      },
+      {
+        "name": "Moody Low Light",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, moody low light realism, dramatic shadows, subtle highlights, film noir vibe, high contrast, ultra detailed"
+      }
+    ]
+  }
+}

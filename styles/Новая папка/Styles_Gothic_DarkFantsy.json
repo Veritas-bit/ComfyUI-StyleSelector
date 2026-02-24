@@ -1,0 +1,46 @@
+{
+  "categories": {
+    "Gothic / Dark Fantasy": [
+      {
+        "name": "Victorian Gothic",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, victorian gothic style, intricate lace and velvet, candlelit mansions, foggy moors, in the style of crimson peak and penny dreadful, deep crimson and black palette"
+      },
+      {
+        "name": "Dark Medieval",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, dark medieval fantasy, ruined cathedrals, armored knights, blood moon, in the style of berserk and dark souls, grimdark atmosphere"
+      },
+      {
+        "name": "Romantic Gothic",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, romantic gothic fantasy, pale vampires, moonlit graveyards, flowing capes, in the style of anne rice and castlevania, elegant dark beauty"
+      },
+      {
+        "name": "Eldritch Gothic",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, eldritch gothic horror, lovecraftian architecture, tentacle shadows, cosmic voids, in the style of beksinski and h.p. lovecraft"
+      },
+      {
+        "name": "Steampunk Gothic",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, steampunk gothic, brass machinery, gas lamps, victorian horror, in the style of van helsing and bloodborne, copper and crimson tones"
+      },
+      {
+        "name": "Celtic Dark Fantasy",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, celtic dark fantasy, ancient runes, misty forests, sidhe creatures, in the style of the hounds of the morrigan, emerald and obsidian"
+      },
+      {
+        "name": "Baroque Horror",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, baroque dark fantasy, opulent decay, golden filigree, demonic cherubs, in the style of guillermo del toro and crimson peak"
+      },
+      {
+        "name": "Witchcraft Gothic",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, witchcraft gothic style, cauldrons and grimoires, moonlit rituals, black cats, in the style of the witch and suspiria, deep forest greens"
+      },
+      {
+        "name": "Grimdark Fantasy",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, grimdark gothic fantasy, war-torn landscapes, bloodied armor, despairing heroes, in the style of warhammer fantasy and berserk"
+      },
+      {
+        "name": "Noir Gothic",
+        "prompt": "score_9, score_8_up, score_7_up, score_6_up, score_5_up, score_4_up, noir gothic fantasy, rain-slicked cobblestones, trench coats, shadowy figures, in the style of sin city meets dracula"
+      }
+    ]
+  }
+}
